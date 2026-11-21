@@ -1,0 +1,203 @@
+{
+  "limitation": "Concrete result candidates only; require independent handler validation.",
+  "opcodes": [
+    {
+      "opcode": 160,
+      "handler": "0x1400cba5a",
+      "candidates": [
+        {
+          "operation": "shr",
+          "width": 8,
+          "distinct_operands": 23,
+          "observations": 95
+        }
+      ]
+    },
+    {
+      "opcode": 215,
+      "handler": "0x1400cd229",
+      "candidates": [
+        {
+          "operation": "shr",
+          "width": 8,
+          "distinct_operands": 14,
+          "observations": 91
+        }
+      ]
+    },
+    {
+      "opcode": 75,
+      "handler": "0x1400c8f83",
+      "candidates": [
+        {
+          "operation": "shr",
+          "width": 8,
+          "distinct_operands": 14,
+          "observations": 86
+        }
+      ]
+    },
+    {
+      "opcode": 66,
+      "handler": "0x1400c8e90",
+      "candidates": [
+        {
+          "operation": "shr",
+          "width": 1,
+          "distinct_operands": 4,
+          "observations": 10
+        },
+        {
+          "operation": "shr",
+          "width": 2,
+          "distinct_operands": 4,
+          "observations": 10
+        },
+        {
+          "operation": "sar",
+          "width": 2,
+          "distinct_operands": 4,
+          "observations": 10
+        }
+      ]
+    },
+    {
+      "opcode": 233,
+      "handler": "0x1400cda58",
+      "candidates": [
+        {
+          "operation": "shr",
+          "width": 2,
+          "distinct_operands": 1,
+          "observations": 1
+        }
+      ]
+    },
+    {
+      "opcode": 42,
+      "handler": "0x1400c8e42",
+      "candidates": [
+        {
+          "operation": "shl",
+          "width": 8,
+          "distinct_operands": 7,
+          "observations": 28
+        },
+        {
+          "operation": "rol",
+          "width": 8,
+          "distinct_operands": 7,
+          "observations": 28
+        }
+      ]
+    },
+    {
+      "opcode": 149,
+      "handler": "0x1400cb093",
+      "candidates": [
+        {
+          "operation": "shr",
+          "width": 8,
+          "distinct_operands": 17,
+          "observations": 79
+        }
+      ]
+    },
+    {
+      "opcode": 52,
+      "handler": "0x1400c8ed8",
+      "candidates": [
+        {
+          "operation": "shr",
+          "width": 2,
+          "distinct_operands": 2,
+          "observations": 4
+        }
+      ]
+    },
+    {
+      "opcode": 131,
+      "handler": "0x1400cab70",
+      "candidates": [
+        {
+          "operation": "shl",
+          "width": 8,
+          "distinct_operands": 10,
+          "observations": 18
+        },
+        {
+          "operation": "rol",
+          "width": 8,
+          "distinct_operands": 10,
+          "observations": 18
+        }
+      ]
+    },
+    {
+      "opcode": 121,
+      "handler": "0x1400ca70b",
+      "candidates": [
+        {
+          "operation": "shr",
+          "width": 4,
+          "distinct_operands": 6,
+          "observations": 11
+        },
+        {
+          "operation": "sar",
+          "width": 4,
+          "distinct_operands": 6,
+          "observations": 11
+        }
+      ]
+    },
+    {
+      "opcode": 34,
+      "handler": "0x1400c8f35",
+      "candidates": [
+        {
+          "operation": "shr",
+          "width": 4,
+          "distinct_operands": 6,
+          "observations": 11
+        },
+        {
+          "operation": "sar",
+          "width": 4,
+          "distinct_operands": 6,
+          "observations": 11
+        }
+      ]
+    },
+    {
+      "opcode": 137,
+      "handler": "0x1400cad3b",
+      "candidates": [
+        {
+          "operation": "shl",
+          "width": 8,
+          "distinct_operands": 12,
+          "observations": 19
+        },
+        {
+          "operation": "rol",
+          "width": 8,
+          "distinct_operands": 12,
+          "observations": 19
+        }
+      ]
+    },
+    {
+      "opcode": 197,
+      "handler": "0x1400cc9c1",
+      "candidates": [
+        {
+          "operation": "shr",
+          "width": 2,
+          "distinct_operands": 2,
+          "observations": 5
+        }
+      ]
+    }
+  ]
+}

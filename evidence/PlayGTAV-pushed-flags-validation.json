@@ -1,0 +1,356 @@
+{
+  "limitation": "Defined arithmetic status bits checked; undefined bits and full-system privilege flags are outside this model.",
+  "operations": [
+    {
+      "opcode": 6,
+      "operation": "add",
+      "width": 8,
+      "verified_cases": 32,
+      "defined_status_mask": "0x8d5",
+      "flags_source": "final arithmetic/logical result",
+      "undefined_AF_excluded": false
+    },
+    {
+      "opcode": 27,
+      "operation": "nor",
+      "width": 1,
+      "verified_cases": 32,
+      "defined_status_mask": "0x8c5",
+      "flags_source": "final arithmetic/logical result",
+      "undefined_AF_excluded": true
+    },
+    {
+      "opcode": 33,
+      "operation": "sub_ab",
+      "width": 1,
+      "verified_cases": 32,
+      "defined_status_mask": "0x8d5",
+      "flags_source": "final arithmetic/logical result",
+      "undefined_AF_excluded": false
+    },
+    {
+      "opcode": 35,
+      "operation": "nor",
+      "width": 8,
+      "verified_cases": 32,
+      "defined_status_mask": "0x8c5",
+      "flags_source": "final arithmetic/logical result",
+      "undefined_AF_excluded": true
+    },
+    {
+      "opcode": 38,
+      "operation": "nor",
+      "width": 2,
+      "verified_cases": 32,
+      "defined_status_mask": "0x8c5",
+      "flags_source": "final arithmetic/logical result",
+      "undefined_AF_excluded": true
+    },
+    {
+      "opcode": 40,
+      "operation": "sub_ab",
+      "width": 2,
+      "verified_cases": 32,
+      "defined_status_mask": "0x8d5",
+      "flags_source": "final arithmetic/logical result",
+      "undefined_AF_excluded": false
+    },
+    {
+      "opcode": 41,
+      "operation": "nand",
+      "width": 4,
+      "verified_cases": 32,
+      "defined_status_mask": "0x8c5",
+      "flags_source": "final arithmetic/logical result",
+      "undefined_AF_excluded": true
+    },
+    {
+      "opcode": 48,
+      "operation": "nand",
+      "width": 1,
+      "verified_cases": 32,
+      "defined_status_mask": "0x8c5",
+      "flags_source": "final arithmetic/logical result",
+      "undefined_AF_excluded": true
+    },
+    {
+      "opcode": 59,
+      "operation": "add",
+      "width": 4,
+      "verified_cases": 32,
+      "defined_status_mask": "0x8d5",
+      "flags_source": "final arithmetic/logical result",
+      "undefined_AF_excluded": false
+    },
+    {
+      "opcode": 70,
+      "operation": "add",
+      "width": 1,
+      "verified_cases": 32,
+      "defined_status_mask": "0x8d5",
+      "flags_source": "final arithmetic/logical result",
+      "undefined_AF_excluded": false
+    },
+    {
+      "opcode": 71,
+      "operation": "sub_ab",
+      "width": 4,
+      "verified_cases": 32,
+      "defined_status_mask": "0x8d5",
+      "flags_source": "final arithmetic/logical result",
+      "undefined_AF_excluded": false
+    },
+    {
+      "opcode": 81,
+      "operation": "nor",
+      "width": 4,
+      "verified_cases": 32,
+      "defined_status_mask": "0x8c5",
+      "flags_source": "final arithmetic/logical result",
+      "undefined_AF_excluded": true
+    },
+    {
+      "opcode": 84,
+      "operation": "nand",
+      "width": 2,
+      "verified_cases": 32,
+      "defined_status_mask": "0x8c5",
+      "flags_source": "final arithmetic/logical result",
+      "undefined_AF_excluded": true
+    },
+    {
+      "opcode": 97,
+      "operation": "sub_ab",
+      "width": 8,
+      "verified_cases": 32,
+      "defined_status_mask": "0x8d5",
+      "flags_source": "final arithmetic/logical result",
+      "undefined_AF_excluded": false
+    },
+    {
+      "opcode": 98,
+      "operation": "nand",
+      "width": 8,
+      "verified_cases": 32,
+      "defined_status_mask": "0x8c5",
+      "flags_source": "final arithmetic/logical result",
+      "undefined_AF_excluded": true
+    },
+    {
+      "opcode": 99,
+      "operation": "add",
+      "width": 2,
+      "verified_cases": 32,
+      "defined_status_mask": "0x8d5",
+      "flags_source": "final arithmetic/logical result",
+      "undefined_AF_excluded": false
+    },
+    {
+      "opcode": 105,
+      "operation": "sub_ab",
+      "width": 4,
+      "verified_cases": 32,
+      "defined_status_mask": "0x8d5",
+      "flags_source": "final arithmetic/logical result",
+      "undefined_AF_excluded": false
+    },
+    {
+      "opcode": 114,
+      "operation": "nor",
+      "width": 8,
+      "verified_cases": 32,
+      "defined_status_mask": "0x8c5",
+      "flags_source": "final arithmetic/logical result",
+      "undefined_AF_excluded": true
+    },
+    {
+      "opcode": 118,
+      "operation": "nand",
+      "width": 4,
+      "verified_cases": 32,
+      "defined_status_mask": "0x8c5",
+      "flags_source": "final arithmetic/logical result",
+      "undefined_AF_excluded": true
+    },
+    {
+      "opcode": 130,
+      "operation": "nand",
+      "width": 4,
+      "verified_cases": 32,
+      "defined_status_mask": "0x8c5",
+      "flags_source": "final arithmetic/logical result",
+      "undefined_AF_excluded": true
+    },
+    {
+      "opcode": 139,
+      "operation": "add",
+      "width": 4,
+      "verified_cases": 32,
+      "defined_status_mask": "0x8d5",
+      "flags_source": "final arithmetic/logical result",
+      "undefined_AF_excluded": false
+    },
+    {
+      "opcode": 141,
+      "operation": "add",
+      "width": 2,
+      "verified_cases": 32,
+      "defined_status_mask": "0x8d5",
+      "flags_source": "final arithmetic/logical result",
+      "undefined_AF_excluded": false
+    },
+    {
+      "opcode": 148,
+      "operation": "add",
+      "width": 4,
+      "verified_cases": 32,
+      "defined_status_mask": "0x8d5",
+      "flags_source": "final arithmetic/logical result",
+      "undefined_AF_excluded": false
+    },
+    {
+      "opcode": 151,
+      "operation": "nor",
+      "width": 2,
+      "verified_cases": 32,
+      "defined_status_mask": "0x8c5",
+      "flags_source": "final arithmetic/logical result",
+      "undefined_AF_excluded": true
+    },
+    {
+      "opcode": 155,
+      "operation": "add",
+      "width": 2,
+      "verified_cases": 32,
+      "defined_status_mask": "0x8d5",
+      "flags_source": "final arithmetic/logical result",
+      "undefined_AF_excluded": false
+    },
+    {
+      "opcode": 176,
+      "operation": "sub_ab",
+      "width": 4,
+      "verified_cases": 32,
+      "defined_status_mask": "0x8d5",
+      "flags_source": "final arithmetic/logical result",
+      "undefined_AF_excluded": false
+    },
+    {
+      "opcode": 181,
+      "operation": "sub_ab",
+      "width": 2,
+      "verified_cases": 32,
+      "defined_status_mask": "0x8d5",
+      "flags_source": "final arithmetic/logical result",
+      "undefined_AF_excluded": false
+    },
+    {
+      "opcode": 182,
+      "operation": "sub_ab",
+      "width": 1,
+      "verified_cases": 32,
+      "defined_status_mask": "0x8d5",
+      "flags_source": "final arithmetic/logical result",
+      "undefined_AF_excluded": false
+    },
+    {
+      "opcode": 212,
+      "operation": "sub_ab",
+      "width": 1,
+      "verified_cases": 32,
+      "defined_status_mask": "0x8d5",
+      "flags_source": "final arithmetic/logical result",
+      "undefined_AF_excluded": false
+    },
+    {
+      "opcode": 217,
+      "operation": "sub_ab",
+      "width": 4,
+      "verified_cases": 32,
+      "defined_status_mask": "0x8d5",
+      "flags_source": "final arithmetic/logical result",
+      "undefined_AF_excluded": false
+    },
+    {
+      "opcode": 221,
+      "operation": "sub_ab",
+      "width": 8,
+      "verified_cases": 32,
+      "defined_status_mask": "0x8d5",
+      "flags_source": "final arithmetic/logical result",
+      "undefined_AF_excluded": false
+    },
+    {
+      "opcode": 222,
+      "operation": "nand",
+      "width": 2,
+      "verified_cases": 32,
+      "defined_status_mask": "0x8c5",
+      "flags_source": "final arithmetic/logical result",
+      "undefined_AF_excluded": true
+    },
+    {
+      "opcode": 227,
+      "operation": "nand",
+      "width": 8,
+      "verified_cases": 32,
+      "defined_status_mask": "0x8c5",
+      "flags_source": "final arithmetic/logical result",
+      "undefined_AF_excluded": true
+    },
+    {
+      "opcode": 230,
+      "operation": "nor",
+      "width": 2,
+      "verified_cases": 32,
+      "defined_status_mask": "0x8c5",
+      "flags_source": "final arithmetic/logical result",
+      "undefined_AF_excluded": true
+    },
+    {
+      "opcode": 231,
+      "operation": "add",
+      "width": 1,
+      "verified_cases": 32,
+      "defined_status_mask": "0x8d5",
+      "flags_source": "final arithmetic/logical result",
+      "undefined_AF_excluded": false
+    },
+    {
+      "opcode": 240,
+      "operation": "add",
+      "width": 2,
+      "verified_cases": 32,
+      "defined_status_mask": "0x8d5",
+      "flags_source": "final arithmetic/logical result",
+      "undefined_AF_excluded": false
+    },
+    {
+      "opcode": 243,
+      "operation": "sub_ab",
+      "width": 4,
+      "verified_cases": 32,
+      "defined_status_mask": "0x8d5",
+      "flags_source": "final arithmetic/logical result",
+      "undefined_AF_excluded": false
+    },
+    {
+      "opcode": 249,
+      "operation": "nand",
+      "width": 4,
+      "verified_cases": 32,
+      "defined_status_mask": "0x8c5",
+      "flags_source": "final arithmetic/logical result",
+      "undefined_AF_excluded": true
+    },
+    {
+      "opcode": 251,
+      "operation": "sub_ab",
+      "width": 1,
+      "verified_cases": 32,
+      "defined_status_mask": "0x8d5",
+      "flags_source": "final arithmetic/logical result",
+      "undefined_AF_excluded": false
+    }
+  ]
+}

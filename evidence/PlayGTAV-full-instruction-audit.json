@@ -1,0 +1,18 @@
+{
+  "raw_instructions": [
+    {
+      "raw_instruction": "SYSCALL",
+      "rip": "0x140202cf5",
+      "rax": "0x50",
+      "arguments": [
+        "0xffffffffffffffff",
+        "0x703fe8b0",
+        "0x703fe8d0",
+        "0x40",
+        "0xffffffffffffffff"
+      ]
+    }
+  ],
+  "cpuid_queries": [],
+  "stop": "unmodeled raw SYSCALL"
+}

@@ -1,0 +1,375 @@
+{
+  "limitation": "Concrete result/stack checks. Pushed flags only structurally checked. Undefined double-shift counts excluded.",
+  "matches": [
+    {
+      "opcode": 32,
+      "handler": "0x1400c8d1e",
+      "operation": "shl",
+      "width": 1,
+      "pushes_flags_qword": false,
+      "stack_delta": 2,
+      "verified_cases": 32,
+      "undefined_16bit_double_shift_counts_excluded": false
+    },
+    {
+      "opcode": 34,
+      "handler": "0x1400c8f35",
+      "operation": "shr",
+      "width": 4,
+      "pushes_flags_qword": false,
+      "stack_delta": 2,
+      "verified_cases": 32,
+      "undefined_16bit_double_shift_counts_excluded": false
+    },
+    {
+      "opcode": 36,
+      "handler": "0x1400c92e7",
+      "operation": "shrd",
+      "width": 4,
+      "pushes_flags_qword": false,
+      "stack_delta": 6,
+      "verified_cases": 32,
+      "undefined_16bit_double_shift_counts_excluded": false
+    },
+    {
+      "opcode": 42,
+      "handler": "0x1400c8e42",
+      "operation": "shl",
+      "width": 8,
+      "pushes_flags_qword": false,
+      "stack_delta": 2,
+      "verified_cases": 32,
+      "undefined_16bit_double_shift_counts_excluded": false
+    },
+    {
+      "opcode": 43,
+      "handler": "0x1400c9359",
+      "operation": "shrd",
+      "width": 8,
+      "pushes_flags_qword": false,
+      "stack_delta": 10,
+      "verified_cases": 32,
+      "undefined_16bit_double_shift_counts_excluded": false
+    },
+    {
+      "opcode": 44,
+      "handler": "0x1400c9216",
+      "operation": "shld",
+      "width": 8,
+      "pushes_flags_qword": false,
+      "stack_delta": 10,
+      "verified_cases": 32,
+      "undefined_16bit_double_shift_counts_excluded": false
+    },
+    {
+      "opcode": 52,
+      "handler": "0x1400c8ed8",
+      "operation": "shr",
+      "width": 2,
+      "pushes_flags_qword": false,
+      "stack_delta": 2,
+      "verified_cases": 32,
+      "undefined_16bit_double_shift_counts_excluded": false
+    },
+    {
+      "opcode": 56,
+      "handler": "0x1400c8de7",
+      "operation": "shl",
+      "width": 4,
+      "pushes_flags_qword": false,
+      "stack_delta": 2,
+      "verified_cases": 32,
+      "undefined_16bit_double_shift_counts_excluded": false
+    },
+    {
+      "opcode": 66,
+      "handler": "0x1400c8e90",
+      "operation": "shr",
+      "width": 1,
+      "pushes_flags_qword": false,
+      "stack_delta": 2,
+      "verified_cases": 32,
+      "undefined_16bit_double_shift_counts_excluded": false
+    },
+    {
+      "opcode": 69,
+      "handler": "0x1400c927c",
+      "operation": "shrd",
+      "width": 2,
+      "pushes_flags_qword": false,
+      "stack_delta": 4,
+      "verified_cases": 32,
+      "undefined_16bit_double_shift_counts_excluded": true
+    },
+    {
+      "opcode": 73,
+      "handler": "0x1400c9172",
+      "operation": "shld",
+      "width": 2,
+      "pushes_flags_qword": false,
+      "stack_delta": 4,
+      "verified_cases": 32,
+      "undefined_16bit_double_shift_counts_excluded": true
+    },
+    {
+      "opcode": 75,
+      "handler": "0x1400c8f83",
+      "operation": "shr",
+      "width": 8,
+      "pushes_flags_qword": false,
+      "stack_delta": 2,
+      "verified_cases": 32,
+      "undefined_16bit_double_shift_counts_excluded": false
+    },
+    {
+      "opcode": 93,
+      "handler": "0x1400c91bb",
+      "operation": "shld",
+      "width": 4,
+      "pushes_flags_qword": false,
+      "stack_delta": 6,
+      "verified_cases": 32,
+      "undefined_16bit_double_shift_counts_excluded": false
+    },
+    {
+      "opcode": 94,
+      "handler": "0x1400c8d78",
+      "operation": "shl",
+      "width": 2,
+      "pushes_flags_qword": false,
+      "stack_delta": 2,
+      "verified_cases": 32,
+      "undefined_16bit_double_shift_counts_excluded": false
+    },
+    {
+      "opcode": 102,
+      "handler": "0x1400c9e1e",
+      "operation": "shrd",
+      "width": 2,
+      "pushes_flags_qword": false,
+      "stack_delta": 4,
+      "verified_cases": 32,
+      "undefined_16bit_double_shift_counts_excluded": true
+    },
+    {
+      "opcode": 106,
+      "handler": "0x1400ca018",
+      "operation": "shrd",
+      "width": 4,
+      "pushes_flags_qword": false,
+      "stack_delta": 6,
+      "verified_cases": 32,
+      "undefined_16bit_double_shift_counts_excluded": false
+    },
+    {
+      "opcode": 111,
+      "handler": "0x1400ca273",
+      "operation": "shrd",
+      "width": 2,
+      "pushes_flags_qword": false,
+      "stack_delta": 4,
+      "verified_cases": 32,
+      "undefined_16bit_double_shift_counts_excluded": true
+    },
+    {
+      "opcode": 117,
+      "handler": "0x1400ca518",
+      "operation": "shld",
+      "width": 4,
+      "pushes_flags_qword": false,
+      "stack_delta": 6,
+      "verified_cases": 32,
+      "undefined_16bit_double_shift_counts_excluded": false
+    },
+    {
+      "opcode": 120,
+      "handler": "0x1400ca6c2",
+      "operation": "shld",
+      "width": 8,
+      "pushes_flags_qword": false,
+      "stack_delta": 10,
+      "verified_cases": 32,
+      "undefined_16bit_double_shift_counts_excluded": false
+    },
+    {
+      "opcode": 121,
+      "handler": "0x1400ca70b",
+      "operation": "shr",
+      "width": 4,
+      "pushes_flags_qword": false,
+      "stack_delta": 2,
+      "verified_cases": 32,
+      "undefined_16bit_double_shift_counts_excluded": false
+    },
+    {
+      "opcode": 122,
+      "handler": "0x1400ca747",
+      "operation": "shld",
+      "width": 4,
+      "pushes_flags_qword": false,
+      "stack_delta": 6,
+      "verified_cases": 32,
+      "undefined_16bit_double_shift_counts_excluded": false
+    },
+    {
+      "opcode": 128,
+      "handler": "0x1400caa40",
+      "operation": "shld",
+      "width": 4,
+      "pushes_flags_qword": false,
+      "stack_delta": 6,
+      "verified_cases": 32,
+      "undefined_16bit_double_shift_counts_excluded": false
+    },
+    {
+      "opcode": 131,
+      "handler": "0x1400cab70",
+      "operation": "shl",
+      "width": 8,
+      "pushes_flags_qword": false,
+      "stack_delta": 2,
+      "verified_cases": 32,
+      "undefined_16bit_double_shift_counts_excluded": false
+    },
+    {
+      "opcode": 137,
+      "handler": "0x1400cad3b",
+      "operation": "shl",
+      "width": 8,
+      "pushes_flags_qword": false,
+      "stack_delta": 2,
+      "verified_cases": 32,
+      "undefined_16bit_double_shift_counts_excluded": false
+    },
+    {
+      "opcode": 146,
+      "handler": "0x1400caf80",
+      "operation": "shl",
+      "width": 2,
+      "pushes_flags_qword": false,
+      "stack_delta": 2,
+      "verified_cases": 32,
+      "undefined_16bit_double_shift_counts_excluded": false
+    },
+    {
+      "opcode": 149,
+      "handler": "0x1400cb093",
+      "operation": "shr",
+      "width": 8,
+      "pushes_flags_qword": false,
+      "stack_delta": 2,
+      "verified_cases": 32,
+      "undefined_16bit_double_shift_counts_excluded": false
+    },
+    {
+      "opcode": 150,
+      "handler": "0x1400cb0e9",
+      "operation": "shrd",
+      "width": 8,
+      "pushes_flags_qword": false,
+      "stack_delta": 10,
+      "verified_cases": 32,
+      "undefined_16bit_double_shift_counts_excluded": false
+    },
+    {
+      "opcode": 160,
+      "handler": "0x1400cba5a",
+      "operation": "shr",
+      "width": 8,
+      "pushes_flags_qword": false,
+      "stack_delta": 2,
+      "verified_cases": 32,
+      "undefined_16bit_double_shift_counts_excluded": false
+    },
+    {
+      "opcode": 165,
+      "handler": "0x1400cbd0a",
+      "operation": "shrd",
+      "width": 4,
+      "pushes_flags_qword": false,
+      "stack_delta": 6,
+      "verified_cases": 32,
+      "undefined_16bit_double_shift_counts_excluded": false
+    },
+    {
+      "opcode": 168,
+      "handler": "0x1400cbe68",
+      "operation": "shld",
+      "width": 8,
+      "pushes_flags_qword": false,
+      "stack_delta": 10,
+      "verified_cases": 32,
+      "undefined_16bit_double_shift_counts_excluded": false
+    },
+    {
+      "opcode": 175,
+      "handler": "0x1400cc0cd",
+      "operation": "shl",
+      "width": 1,
+      "pushes_flags_qword": false,
+      "stack_delta": 2,
+      "verified_cases": 32,
+      "undefined_16bit_double_shift_counts_excluded": false
+    },
+    {
+      "opcode": 197,
+      "handler": "0x1400cc9c1",
+      "operation": "shr",
+      "width": 2,
+      "pushes_flags_qword": false,
+      "stack_delta": 2,
+      "verified_cases": 32,
+      "undefined_16bit_double_shift_counts_excluded": false
+    },
+    {
+      "opcode": 201,
+      "handler": "0x1400ccc1a",
+      "operation": "shrd",
+      "width": 2,
+      "pushes_flags_qword": false,
+      "stack_delta": 4,
+      "verified_cases": 32,
+      "undefined_16bit_double_shift_counts_excluded": true
+    },
+    {
+      "opcode": 215,
+      "handler": "0x1400cd229",
+      "operation": "shr",
+      "width": 8,
+      "pushes_flags_qword": false,
+      "stack_delta": 2,
+      "verified_cases": 32,
+      "undefined_16bit_double_shift_counts_excluded": false
+    },
+    {
+      "opcode": 218,
+      "handler": "0x1400cd330",
+      "operation": "shld",
+      "width": 4,
+      "pushes_flags_qword": false,
+      "stack_delta": 6,
+      "verified_cases": 32,
+      "undefined_16bit_double_shift_counts_excluded": false
+    },
+    {
+      "opcode": 233,
+      "handler": "0x1400cda58",
+      "operation": "shr",
+      "width": 2,
+      "pushes_flags_qword": false,
+      "stack_delta": 2,
+      "verified_cases": 32,
+      "undefined_16bit_double_shift_counts_excluded": false
+    },
+    {
+      "opcode": 242,
+      "handler": "0x1400cdd31",
+      "operation": "shrd",
+      "width": 8,
+      "pushes_flags_qword": false,
+      "stack_delta": 10,
+      "verified_cases": 32,
+      "undefined_16bit_double_shift_counts_excluded": false
+    }
+  ]
+}

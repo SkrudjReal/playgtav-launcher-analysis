@@ -1,0 +1,1320 @@
+{
+  "method": "Compare instruction addresses, mnemonics and operands after piecewise VM relocation; stop external tail jumps before adjacent embedded data.",
+  "matched_handlers": 254,
+  "instruction_counts_each": 6213,
+  "remaining_difference": "Only external protected-stub destinations of opcodes 21 and 170 differ.",
+  "handlers": [
+    {
+      "opcode": 0,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 1,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 2,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 3,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 4,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 5,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 6,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 7,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 8,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 9,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 10,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 11,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 12,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 13,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 14,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 15,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 16,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 17,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 18,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 19,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 20,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 21,
+      "same_after_address_translation": false,
+      "differences": [
+        {
+          "loader": {
+            "address": "0x1401a60dc",
+            "bytes": "e97e850200",
+            "mnemonic": "jmp",
+            "operands": "0x1401ce65f"
+          },
+          "application": {
+            "address": "0x1400c98c5",
+            "bytes": "e94998fdff",
+            "mnemonic": "jmp",
+            "operands": "0x1400a3113"
+          },
+          "translated_operands": "0x1401ce65f"
+        }
+      ]
+    },
+    {
+      "opcode": 22,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 23,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 24,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 25,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 26,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 27,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 28,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 29,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 30,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 31,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 32,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 33,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 34,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 35,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 36,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 37,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 38,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 39,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 40,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 41,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 42,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 43,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 44,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 45,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 46,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 47,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 48,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 49,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 50,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 51,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 52,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 53,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 54,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 55,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 56,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 57,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 58,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 59,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 60,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 61,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 62,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 63,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 64,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 65,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 66,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 67,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 68,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 69,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 70,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 71,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 72,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 73,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 74,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 75,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 76,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 77,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 78,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 79,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 80,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 81,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 82,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 83,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 84,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 85,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 86,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 87,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 88,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 89,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 90,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 91,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 92,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 93,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 94,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 95,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 96,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 97,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 98,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 99,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 100,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 101,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 102,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 103,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 104,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 105,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 106,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 107,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 108,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 109,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 110,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 111,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 112,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 113,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 114,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 115,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 116,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 117,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 118,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 119,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 120,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 121,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 122,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 123,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 124,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 125,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 126,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 127,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 128,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 129,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 130,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 131,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 132,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 133,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 134,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 135,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 136,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 137,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 138,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 139,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 140,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 141,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 142,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 143,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 144,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 145,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 146,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 147,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 148,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 149,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 150,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 151,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 152,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 153,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 154,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 155,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 156,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 157,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 158,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 159,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 160,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 161,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 162,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 163,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 164,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 165,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 166,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 167,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 168,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 169,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 170,
+      "same_after_address_translation": false,
+      "differences": [
+        {
+          "loader": {
+            "address": "0x1401a872e",
+            "bytes": "e997060300",
+            "mnemonic": "jmp",
+            "operands": "0x1401d8dca"
+          },
+          "application": {
+            "address": "0x1400cbf16",
+            "bytes": "e93be4fdff",
+            "mnemonic": "jmp",
+            "operands": "0x1400aa356"
+          },
+          "translated_operands": "0x1401d8dca"
+        }
+      ]
+    },
+    {
+      "opcode": 171,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 172,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 173,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 174,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 175,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 176,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 177,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 178,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 179,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 180,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 181,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 182,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 183,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 184,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 185,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 186,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 187,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 188,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 189,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 190,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 191,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 192,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 193,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 194,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 195,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 196,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 197,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 198,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 199,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 200,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 201,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 202,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 203,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 204,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 205,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 206,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 207,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 208,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 209,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 210,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 211,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 212,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 213,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 214,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 215,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 216,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 217,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 218,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 219,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 220,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 221,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 222,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 223,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 224,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 225,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 226,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 227,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 228,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 229,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 230,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 231,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 232,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 233,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 234,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 235,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 236,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 237,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 238,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 239,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 240,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 241,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 242,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 243,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 244,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 245,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 246,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 247,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 248,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 249,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 250,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 251,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 252,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 253,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 254,
+      "same_after_address_translation": true,
+      "differences": []
+    },
+    {
+      "opcode": 255,
+      "same_after_address_translation": true,
+      "differences": []
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "sha256": "3a3c712a350a06e83fd1380cf79d9d909f7ac23b8f5df61ed2b8ceb3b86364c6",
+  "machine": "0x8664",
+  "entry_rva": "0x210266",
+  "imagebase": "0x140000000",
+  "sections": [
+    {
+      "name": ".text",
+      "rva": "0x1000",
+      "size": 0,
+      "entropy": 0.0
+    },
+    {
+      "name": ".rdata",
+      "rva": "0x2f000",
+      "size": 0,
+      "entropy": 0.0
+    },
+    {
+      "name": ".data",
+      "rva": "0x43000",
+      "size": 0,
+      "entropy": 0.0
+    },
+    {
+      "name": ".pdata",
+      "rva": "0x46000",
+      "size": 0,
+      "entropy": 0.0
+    },
+    {
+      "name": ".fptable",
+      "rva": "0x49000",
+      "size": 0,
+      "entropy": 0.0
+    },
+    {
+      "name": "RNE0",
+      "rva": "0x4a000",
+      "size": 0,
+      "entropy": 0.0
+    },
+    {
+      "name": "RNE1",
+      "rva": "0x106000",
+      "size": 512,
+      "entropy": 0.1833387916558982
+    },
+    {
+      "name": "RNE2",
+      "rva": "0x107000",
+      "size": 1132544,
+      "entropy": 7.952260908587913
+    },
+    {
+      "name": ".rsrc",
+      "rva": "0x21c000",
+      "size": 79872,
+      "entropy": 7.9586352377621985
+    },
+    {
+      "name": ".reloc",
+      "rva": "0x230000",
+      "size": 512,
+      "entropy": 0.6429656102976371
+    }
+  ],
+  "imports": {
+    "KERNEL32.dll": [
+      "ReadFile"
+    ],
+    "SHELL32.dll": [
+      "CommandLineToArgvW"
+    ]
+  }
+}

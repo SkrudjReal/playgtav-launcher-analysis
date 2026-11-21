@@ -1,0 +1,42 @@
+{
+  "scenario": "synthetic no-argument process with missing external files",
+  "launch": {
+    "module": "kernel32.dll",
+    "api": "CreateProcessW",
+    "arguments": [
+      "0x14003c838",
+      "0x50068000",
+      "0x0",
+      "0x0"
+    ],
+    "hook_observations": 1,
+    "return_address": "0x140002b42",
+    "application": "GTA5_Enhanced.exe",
+    "command_line": "C:\\sample\\PlayGTAV.exe -nobattleye -scOfflineOnly -rglLanguage=en-US",
+    "inherit_handles": false,
+    "creation_flags": "0x0",
+    "environment_pointer": "0x0",
+    "current_directory": null,
+    "startupinfo_hex": "6800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "process_information": "0x703fdd08",
+    "model": "Captured launch request only; child process never created"
+  },
+  "file_requests": [
+    {
+      "module": "kernel32.dll",
+      "api": "CreateFileW",
+      "arguments": [
+        "0x50066000",
+        "0x80000000",
+        "0x3",
+        "0x703fd698"
+      ],
+      "hook_observations": 1,
+      "return_address": "0x14002add4",
+      "path": "socialclub_emu.ini",
+      "creation_disposition": 3,
+      "model": "explicit missing-file scenario; no host file access"
+    }
+  ],
+  "limitations": "Synthetic process/PEB and explicit API models. Only bounded character conversion/classification helpers use host routines on copied buffers; no sample file/process/network operations reach host. Not equivalent to real Windows behavior."
+}

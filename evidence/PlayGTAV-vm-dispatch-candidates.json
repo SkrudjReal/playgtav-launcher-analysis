@@ -1,0 +1,143 @@
+{
+  "pattern": "movsxd register,dword ptr [r9+index*4]; candidate only, other VM layouts may not match",
+  "candidates": [
+    {
+      "rva": "0xc6b6a",
+      "instructions": [
+        {
+          "address": "0x1400c6b6a",
+          "instruction": "movsxd rbp, dword ptr [r9 + rbx*4]"
+        },
+        {
+          "address": "0x1400c6b6e",
+          "instruction": "rol byte ptr [rsp + 0x1a], 0x65"
+        },
+        {
+          "address": "0x1400c6b73",
+          "instruction": "adc rbp, r9"
+        },
+        {
+          "address": "0x1400c6b76",
+          "instruction": "call 0x1400c6b7b"
+        },
+        {
+          "address": "0x1400c6b7b",
+          "instruction": "lea rsp, [rsp + 0x38]"
+        },
+        {
+          "address": "0x1400c6b80",
+          "instruction": "jmp rbp"
+        },
+        {
+          "address": "0x1400c6b82",
+          "instruction": "lea rbx, [rsp + 0x1a8]"
+        },
+        {
+          "address": "0x1400c6b8a",
+          "instruction": "push -0x4e70d8c4"
+        },
+        {
+          "address": "0x1400c6b8f",
+          "instruction": "cmp rsi, rbx"
+        },
+        {
+          "address": "0x1400c6b92",
+          "instruction": "jmp 0x1400c6b97"
+        },
+        {
+          "address": "0x1400c6b97",
+          "instruction": "jmp 0x1400c6b9c"
+        },
+        {
+          "address": "0x1400c6b9c",
+          "instruction": "jmp 0x1400c6ba1"
+        },
+        {
+          "address": "0x1400c6ba1",
+          "instruction": "lea rsp, [rsp + 8]"
+        },
+        {
+          "address": "0x1400c6ba6",
+          "instruction": "ja 0x1400c6ae9"
+        },
+        {
+          "address": "0x1400c6bac",
+          "instruction": "mov rbx, rsp"
+        },
+        {
+          "address": "0x1400c6baf",
+          "instruction": "call 0x1400c6bb4"
+        }
+      ]
+    },
+    {
+      "rva": "0x1a3381",
+      "instructions": [
+        {
+          "address": "0x1401a3381",
+          "instruction": "movsxd rbp, dword ptr [r9 + rbx*4]"
+        },
+        {
+          "address": "0x1401a3385",
+          "instruction": "rol byte ptr [rsp + 0x1a], 0x65"
+        },
+        {
+          "address": "0x1401a338a",
+          "instruction": "adc rbp, r9"
+        },
+        {
+          "address": "0x1401a338d",
+          "instruction": "call 0x1401a3392"
+        },
+        {
+          "address": "0x1401a3392",
+          "instruction": "lea rsp, [rsp + 0x38]"
+        },
+        {
+          "address": "0x1401a3397",
+          "instruction": "jmp rbp"
+        },
+        {
+          "address": "0x1401a3399",
+          "instruction": "lea rbx, [rsp + 0x1a8]"
+        },
+        {
+          "address": "0x1401a33a1",
+          "instruction": "push -0x4e70d8c4"
+        },
+        {
+          "address": "0x1401a33a6",
+          "instruction": "cmp rsi, rbx"
+        },
+        {
+          "address": "0x1401a33a9",
+          "instruction": "jmp 0x1401a33ae"
+        },
+        {
+          "address": "0x1401a33ae",
+          "instruction": "jmp 0x1401a33b3"
+        },
+        {
+          "address": "0x1401a33b3",
+          "instruction": "jmp 0x1401a33b8"
+        },
+        {
+          "address": "0x1401a33b8",
+          "instruction": "lea rsp, [rsp + 8]"
+        },
+        {
+          "address": "0x1401a33bd",
+          "instruction": "ja 0x1401a3300"
+        },
+        {
+          "address": "0x1401a33c3",
+          "instruction": "mov rbx, rsp"
+        },
+        {
+          "address": "0x1401a33c6",
+          "instruction": "call 0x1401a33cb"
+        }
+      ]
+    }
+  ]
+}

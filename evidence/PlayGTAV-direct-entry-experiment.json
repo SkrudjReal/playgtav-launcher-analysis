@@ -1,0 +1,249 @@
+[
+  {
+    "_view": {
+      "kind": "card"
+    },
+    "dependencies": 0,
+    "image_bytes": 1214464,
+    "operation": "open",
+    "process_id": "process_5",
+    "state": {
+      "architecture": "x64",
+      "capabilities": {
+        "captured_console": true,
+        "checkpoint": false,
+        "context_format": "windows_context",
+        "host_filesystem": false,
+        "native_runtime": true
+      },
+      "committed_bytes": 24748032,
+      "console": {
+        "stderr_pending": 0,
+        "stdin_pending": 0,
+        "stdout_pending": 0
+      },
+      "diagnostic": null,
+      "exit_code": null,
+      "mappings_count": 86,
+      "memory_limit_bytes": 268435456,
+      "modules_count": 11,
+      "personality": "windows",
+      "schema_version": 1,
+      "status": "ready",
+      "threads_count": 1
+    }
+  },
+  {
+    "_view": {
+      "kind": "card"
+    },
+    "items": [
+      {
+        "context_bytes": 1232,
+        "context_format": "windows_context",
+        "flags": 514,
+        "id": 8,
+        "pc": "0x7ffa9db0ff50",
+        "registers": [
+          "0x0",
+          "0x137fae0",
+          "0x7ffa9da30000",
+          "0x0",
+          "0x137fa98",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0"
+        ],
+        "sp": "0x137fa98",
+        "state": "ready",
+        "suspend_count": 0,
+        "teb": "0x7ffdd000"
+      }
+    ],
+    "next_offset": null,
+    "offset": 0,
+    "operation": "inspect",
+    "process_id": "process_5",
+    "section": "threads",
+    "state": {
+      "architecture": "x64",
+      "capabilities": {
+        "captured_console": true,
+        "checkpoint": false,
+        "context_format": "windows_context",
+        "host_filesystem": false,
+        "native_runtime": true
+      },
+      "committed_bytes": 24748032,
+      "console": {
+        "stderr_pending": 0,
+        "stdin_pending": 0,
+        "stdout_pending": 0
+      },
+      "diagnostic": null,
+      "exit_code": null,
+      "mappings_count": 86,
+      "memory_limit_bytes": 268435456,
+      "modules_count": 11,
+      "personality": "windows",
+      "schema_version": 1,
+      "status": "ready",
+      "threads_count": 1
+    },
+    "total": 1,
+    "truncated": false
+  },
+  {
+    "_view": {
+      "kind": "card"
+    },
+    "architecture": "x64",
+    "bytes": 1232,
+    "context_format": "windows_context",
+    "data_hex": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000f001000801f000033002b002b00000000002b00020200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000e0fa3701000000000000a39dfa7f0000000000000000000098fa3701000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000050ffb09dfa7f00007f0200000000000000000000000000000000000000000000801f0000ffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "operation": "read_context",
+    "process_id": "process_5",
+    "state": {
+      "architecture": "x64",
+      "capabilities": {
+        "captured_console": true,
+        "checkpoint": false,
+        "context_format": "windows_context",
+        "host_filesystem": false,
+        "native_runtime": true
+      },
+      "committed_bytes": 24748032,
+      "console": {
+        "stderr_pending": 0,
+        "stdin_pending": 0,
+        "stdout_pending": 0
+      },
+      "diagnostic": null,
+      "exit_code": null,
+      "mappings_count": 86,
+      "memory_limit_bytes": 268435456,
+      "modules_count": 11,
+      "personality": "windows",
+      "schema_version": 1,
+      "status": "ready",
+      "threads_count": 1
+    }
+  },
+  {
+    "_view": {
+      "kind": "card"
+    },
+    "bytes_written": 1232,
+    "operation": "write_context",
+    "process_id": "process_5",
+    "state": {
+      "architecture": "x64",
+      "capabilities": {
+        "captured_console": true,
+        "checkpoint": false,
+        "context_format": "windows_context",
+        "host_filesystem": false,
+        "native_runtime": true
+      },
+      "committed_bytes": 24748032,
+      "console": {
+        "stderr_pending": 0,
+        "stdin_pending": 0,
+        "stdout_pending": 0
+      },
+      "diagnostic": null,
+      "exit_code": null,
+      "mappings_count": 86,
+      "memory_limit_bytes": 268435456,
+      "modules_count": 11,
+      "personality": "windows",
+      "schema_version": 1,
+      "status": "ready",
+      "threads_count": 1
+    }
+  },
+  {
+    "_view": {
+      "kind": "card"
+    },
+    "operation": "run",
+    "process_id": "process_5",
+    "run": {
+      "elapsed_us": 28580,
+      "exit_code": 3221225477,
+      "reason": "exited",
+      "turns_started": 60
+    },
+    "state": {
+      "architecture": "x64",
+      "capabilities": {
+        "captured_console": true,
+        "checkpoint": false,
+        "context_format": "windows_context",
+        "host_filesystem": false,
+        "native_runtime": true
+      },
+      "committed_bytes": 23695360,
+      "console": {
+        "stderr_pending": 0,
+        "stdin_pending": 0,
+        "stdout_pending": 0
+      },
+      "diagnostic": "exited with status 0xc0000005 (STATUS_ACCESS_VIOLATION)",
+      "exit_code": 3221225477,
+      "mappings_count": 84,
+      "memory_limit_bytes": 268435456,
+      "modules_count": 11,
+      "personality": "windows",
+      "schema_version": 1,
+      "status": "exited",
+      "threads_count": 0
+    }
+  },
+  {
+    "_view": {
+      "kind": "card"
+    },
+    "items": [],
+    "next_offset": null,
+    "offset": 0,
+    "operation": "inspect",
+    "process_id": "process_5",
+    "section": "threads",
+    "state": {
+      "architecture": "x64",
+      "capabilities": {
+        "captured_console": true,
+        "checkpoint": false,
+        "context_format": "windows_context",
+        "host_filesystem": false,
+        "native_runtime": true
+      },
+      "committed_bytes": 23695360,
+      "console": {
+        "stderr_pending": 0,
+        "stdin_pending": 0,
+        "stdout_pending": 0
+      },
+      "diagnostic": "exited with status 0xc0000005 (STATUS_ACCESS_VIOLATION)",
+      "exit_code": 3221225477,
+      "mappings_count": 84,
+      "memory_limit_bytes": 268435456,
+      "modules_count": 11,
+      "personality": "windows",
+      "schema_version": 1,
+      "status": "exited",
+      "threads_count": 0
+    },
+    "total": 0,
+    "truncated": false
+  }
+]

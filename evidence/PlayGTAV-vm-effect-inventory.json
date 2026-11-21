@@ -1,0 +1,2986 @@
+[
+  {
+    "opcode": 0,
+    "handler": "0x1401a4396",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -8,
+    "bytecode_delta": -2,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 1,
+    "handler": "0x1401a4bed",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 4,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 2,
+    "handler": "0x1401a52fa",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 4,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 3,
+    "handler": "0x1401a41db",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -4,
+    "bytecode_delta": -4,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 4,
+    "handler": "0x1401a48aa",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 10,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 5,
+    "handler": "0x1401a4aff",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 0,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 6,
+    "handler": "0x1401a54f3",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 0,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 7,
+    "handler": "0x1401a4b27",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -65536,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 8,
+    "handler": "0x1401a3f79",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -2,
+    "bytecode_delta": -1,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 9,
+    "handler": "0x1401a347d",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -2,
+    "bytecode_delta": -1,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 10,
+    "handler": "0x1401a4f97",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 4,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 11,
+    "handler": "0x1401a471b",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 4,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 12,
+    "handler": "0x1401a4c3b",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 8,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 13,
+    "handler": "0x1401a3d77",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 4,
+    "bytecode_delta": -2,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 14,
+    "handler": "0x1401a4a6d",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -2,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 15,
+    "handler": "0x1401a4b3e",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 16,
+    "handler": "0x1401a3cd5",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": -2,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 17,
+    "handler": "0x1401a49c5",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 12,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 18,
+    "handler": "0x1401a65f4",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 8,
+    "bytecode_delta": -16744448,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 19,
+    "handler": "0x1401a36cd",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -2,
+    "bytecode_delta": -2,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 20,
+    "handler": "0x1401a5352",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 8,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 21,
+    "handler": "0x1401a60cd",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 65400,
+    "bytecode_delta": 3474936963,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 22,
+    "handler": "0x1401a3764",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -2,
+    "bytecode_delta": -2,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 23,
+    "handler": "0x1401a47d1",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 0,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 24,
+    "handler": "0x1401a4660",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 6,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 25,
+    "handler": "0x1401a3be8",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": -2,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 26,
+    "handler": "0x1401a52b8",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 27,
+    "handler": "0x1401a5052",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -6,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2,
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 28,
+    "handler": "0x1401a475e",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 4,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 29,
+    "handler": "0x1401a3ab2",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 4,
+    "bytecode_delta": -1,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 30,
+    "handler": "0x1401a5dc9",
+    "dispatcher_reached_both": false,
+    "stable_deltas": false,
+    "stack_delta": null,
+    "bytecode_delta": null,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 31,
+    "handler": "0x1401a4024",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -2,
+    "bytecode_delta": -2,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 32,
+    "handler": "0x1401a5535",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 33,
+    "handler": "0x1401a57fe",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -6,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2,
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 34,
+    "handler": "0x1401a574c",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 35,
+    "handler": "0x1401a51dd",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 0,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 36,
+    "handler": "0x1401a5afe",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 6,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 37,
+    "handler": "0x1401a45d3",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 6,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 38,
+    "handler": "0x1401a50d5",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -6,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2,
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 39,
+    "handler": "0x1401a40cd",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -4,
+    "bytecode_delta": -1,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 40,
+    "handler": "0x1401a5865",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -6,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2,
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 41,
+    "handler": "0x1401a4da3",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -4,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4,
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 42,
+    "handler": "0x1401a5659",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 43,
+    "handler": "0x1401a5b70",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 10,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 44,
+    "handler": "0x1401a5a2d",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 10,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 45,
+    "handler": "0x1401a42f2",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -8,
+    "bytecode_delta": -1,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 46,
+    "handler": "0x1401a46dd",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 6,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 47,
+    "handler": "0x1401a4509",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -8,
+    "bytecode_delta": -8,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 48,
+    "handler": "0x1401a4ca1",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -6,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2,
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 49,
+    "handler": "0x1401a4155",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -4,
+    "bytecode_delta": -2,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 50,
+    "handler": "0x1401a4ec8",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 51,
+    "handler": "0x1401a525e",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 52,
+    "handler": "0x1401a56ef",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 53,
+    "handler": "0x1401a3ef4",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -2,
+    "bytecode_delta": -1,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 54,
+    "handler": "0x1401a3b3e",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 8,
+    "bytecode_delta": -1,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 55,
+    "handler": "0x1401a4b07",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -65536,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 56,
+    "handler": "0x1401a55fe",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 57,
+    "handler": "0x1401a5c06",
+    "dispatcher_reached_both": false,
+    "stable_deltas": false,
+    "stack_delta": null,
+    "bytecode_delta": null,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 58,
+    "handler": "0x1401a5d0a",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -8,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 59,
+    "handler": "0x1401a5478",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -4,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4,
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 60,
+    "handler": "0x1401a37f2",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -4,
+    "bytecode_delta": -2,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 61,
+    "handler": "0x1401a3632",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -8,
+    "bytecode_delta": -1,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 62,
+    "handler": "0x1401a35aa",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -4,
+    "bytecode_delta": -1,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 63,
+    "handler": "0x1401a4806",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 0,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 64,
+    "handler": "0x1401a486c",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 10,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 65,
+    "handler": "0x1401a4a47",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 16,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 66,
+    "handler": "0x1401a56a7",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 67,
+    "handler": "0x1401a47a8",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 0,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 68,
+    "handler": "0x1401a469f",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 6,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 69,
+    "handler": "0x1401a5a93",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 4,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 70,
+    "handler": "0x1401a53b4",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -6,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2,
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 71,
+    "handler": "0x1401a58c7",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -4,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4,
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 72,
+    "handler": "0x1401a38ca",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -8,
+    "bytecode_delta": -2,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 73,
+    "handler": "0x1401a5989",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 4,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 74,
+    "handler": "0x1401a5bc0",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 0,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 75,
+    "handler": "0x1401a579a",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 76,
+    "handler": "0x1401a4433",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -8,
+    "bytecode_delta": -4,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 77,
+    "handler": "0x1401a4ff2",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 8,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 78,
+    "handler": "0x1401a461c",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 6,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 79,
+    "handler": "0x1401a4ad0",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -8,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 80,
+    "handler": "0x1401a493d",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 10,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 81,
+    "handler": "0x1401a516d",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -4,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4,
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 82,
+    "handler": "0x1401a3e4f",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 8,
+    "bytecode_delta": -2,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 83,
+    "handler": "0x1401a48ff",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 10,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 84,
+    "handler": "0x1401a4d24",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -6,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2,
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 85,
+    "handler": "0x1401a3a2f",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": -1,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 86,
+    "handler": "0x1401a5cc8",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 8,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 87,
+    "handler": "0x1401a4a11",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 16,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 88,
+    "handler": "0x1401a4833",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 10,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 89,
+    "handler": "0x1401a4aa1",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -4,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 90,
+    "handler": "0x1401a397d",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": -1,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 91,
+    "handler": "0x1401a5d4c",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -8,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 92,
+    "handler": "0x1401a351e",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -2,
+    "bytecode_delta": -1,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 93,
+    "handler": "0x1401a59d2",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 6,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 94,
+    "handler": "0x1401a558f",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 95,
+    "handler": "0x1401a4f29",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 96,
+    "handler": "0x1401a64e8",
+    "dispatcher_reached_both": false,
+    "stable_deltas": false,
+    "stack_delta": null,
+    "bytecode_delta": null,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 97,
+    "handler": "0x1401a5922",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 0,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 98,
+    "handler": "0x1401a4e3e",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 0,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 99,
+    "handler": "0x1401a541d",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -6,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2,
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 100,
+    "handler": "0x1401a4b92",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 101,
+    "handler": "0x1401a497f",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 12,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 102,
+    "handler": "0x1401a6636",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 4,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 103,
+    "handler": "0x1401a668d",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": -2,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 104,
+    "handler": "0x1401a674e",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -2,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 105,
+    "handler": "0x1401a6796",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -4,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4,
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 106,
+    "handler": "0x1401a6830",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 6,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 107,
+    "handler": "0x1401a689b",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -8,
+    "bytecode_delta": -2,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 108,
+    "handler": "0x1401a692f",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -4,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 109,
+    "handler": "0x1401a6976",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 6,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 110,
+    "handler": "0x1401a69c4",
+    "dispatcher_reached_both": false,
+    "stable_deltas": false,
+    "stack_delta": null,
+    "bytecode_delta": null,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 111,
+    "handler": "0x1401a6a8b",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 4,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 112,
+    "handler": "0x1401a6ae8",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 8,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 113,
+    "handler": "0x1401a6b25",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": -1,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 114,
+    "handler": "0x1401a6bd5",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 0,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 115,
+    "handler": "0x1401a6c39",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 0,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 116,
+    "handler": "0x1401a6c8f",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -2,
+    "bytecode_delta": -2,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 117,
+    "handler": "0x1401a6d30",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 6,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 118,
+    "handler": "0x1401a6d9d",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -4,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4,
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 119,
+    "handler": "0x1401a6e37",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -2,
+    "bytecode_delta": -2,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 120,
+    "handler": "0x1401a6eda",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 10,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 121,
+    "handler": "0x1401a6f23",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 122,
+    "handler": "0x1401a6f5f",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 6,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 123,
+    "handler": "0x1401a6fb3",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 6,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 124,
+    "handler": "0x1401a6fea",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 8,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 125,
+    "handler": "0x1401a704a",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 8,
+    "bytecode_delta": -2,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 126,
+    "handler": "0x1401a713f",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 4,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 127,
+    "handler": "0x1401a718d",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 4,
+    "bytecode_delta": -2,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 128,
+    "handler": "0x1401a7258",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 6,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 129,
+    "handler": "0x1401a72c0",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 0,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 130,
+    "handler": "0x1401a72fe",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -4,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4,
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 131,
+    "handler": "0x1401a7388",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 132,
+    "handler": "0x1401a73cf",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -8,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 133,
+    "handler": "0x1401a73f5",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 8,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 134,
+    "handler": "0x1401a7447",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -4,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 135,
+    "handler": "0x1401a7482",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -8,
+    "bytecode_delta": -1,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 136,
+    "handler": "0x1401a74f8",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 0,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 137,
+    "handler": "0x1401a7553",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 138,
+    "handler": "0x1401a7587",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 6,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 139,
+    "handler": "0x1401a75b4",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -4,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4,
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 140,
+    "handler": "0x1401a7623",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 141,
+    "handler": "0x1401a7669",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -6,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2,
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 142,
+    "handler": "0x1401a76dd",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 143,
+    "handler": "0x1401a7735",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 0,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 144,
+    "handler": "0x1401a7766",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 0,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 145,
+    "handler": "0x1401a7786",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -65536,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 146,
+    "handler": "0x1401a7798",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 147,
+    "handler": "0x1401a780c",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -2,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 148,
+    "handler": "0x1401a7859",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -4,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4,
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 149,
+    "handler": "0x1401a78ab",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 150,
+    "handler": "0x1401a7901",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 10,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 151,
+    "handler": "0x1401a7960",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -6,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2,
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 152,
+    "handler": "0x1401a79eb",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": -2,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 153,
+    "handler": "0x1401a7e90",
+    "dispatcher_reached_both": false,
+    "stable_deltas": false,
+    "stack_delta": null,
+    "bytecode_delta": null,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 154,
+    "handler": "0x1401a7fae",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -8,
+    "bytecode_delta": -1,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 155,
+    "handler": "0x1401a8045",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -6,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2,
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 156,
+    "handler": "0x1401a80b6",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": -2,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 157,
+    "handler": "0x1401a8193",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 4,
+    "bytecode_delta": -1,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 158,
+    "handler": "0x1401a820c",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 159,
+    "handler": "0x1401a825b",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 0,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 160,
+    "handler": "0x1401a8272",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 161,
+    "handler": "0x1401a82b2",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 4,
+    "bytecode_delta": -2,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 162,
+    "handler": "0x1401a8388",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -8,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 163,
+    "handler": "0x1401a83f3",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -2,
+    "bytecode_delta": -2,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 164,
+    "handler": "0x1401a8494",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -2,
+    "bytecode_delta": -2,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 165,
+    "handler": "0x1401a8522",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 6,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 166,
+    "handler": "0x1401a8588",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": -2,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 167,
+    "handler": "0x1401a8662",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -8,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 168,
+    "handler": "0x1401a8680",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 10,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 169,
+    "handler": "0x1401a86d6",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 10,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 170,
+    "handler": "0x1401a872e",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 65400,
+    "bytecode_delta": 3474936963,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 171,
+    "handler": "0x1401a8733",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -8,
+    "bytecode_delta": -1,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 172,
+    "handler": "0x1401a87be",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": -1,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 173,
+    "handler": "0x1401a8870",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 10,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 174,
+    "handler": "0x1401a88b4",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 16,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 175,
+    "handler": "0x1401a88e5",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 176,
+    "handler": "0x1401a8940",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -4,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4,
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 177,
+    "handler": "0x1401a89c6",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 12,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 178,
+    "handler": "0x1401a8a22",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 6,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 179,
+    "handler": "0x1401a8a5d",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -4,
+    "bytecode_delta": -2,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 180,
+    "handler": "0x1401a8b0d",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 8,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 181,
+    "handler": "0x1401a8b69",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -6,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2,
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 182,
+    "handler": "0x1401a8bf3",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -6,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2,
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 183,
+    "handler": "0x1401a8c95",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 12,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 184,
+    "handler": "0x1401a8cc4",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 16,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 185,
+    "handler": "0x1401a8d09",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 8,
+    "bytecode_delta": -2,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 186,
+    "handler": "0x1401a8da1",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 16,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 187,
+    "handler": "0x1401a8dd6",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 0,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 188,
+    "handler": "0x1401a8e1b",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -4,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 189,
+    "handler": "0x1401a8e40",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -4,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 190,
+    "handler": "0x1401a8e73",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -8,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 191,
+    "handler": "0x1401a8ea8",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -4,
+    "bytecode_delta": -1,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 192,
+    "handler": "0x1401a8f3f",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -2,
+    "bytecode_delta": -1,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 193,
+    "handler": "0x1401a8ff3",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 16,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 194,
+    "handler": "0x1401a9037",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -8,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 195,
+    "handler": "0x1401a9058",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -4,
+    "bytecode_delta": -2,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 196,
+    "handler": "0x1401a9122",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -2,
+    "bytecode_delta": -1,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 197,
+    "handler": "0x1401a91d9",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 198,
+    "handler": "0x1401a9218",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -4,
+    "bytecode_delta": -2,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 199,
+    "handler": "0x1401a92c4",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -4,
+    "bytecode_delta": -2,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 200,
+    "handler": "0x1401a9342",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -4,
+    "bytecode_delta": -4,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 201,
+    "handler": "0x1401a9432",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 4,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 202,
+    "handler": "0x1401a949e",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -8,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 203,
+    "handler": "0x1401a94ff",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 204,
+    "handler": "0x1401a9574",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 205,
+    "handler": "0x1401a95cd",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -2,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 206,
+    "handler": "0x1401a960d",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -65536,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 207,
+    "handler": "0x1401a9637",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -8,
+    "bytecode_delta": -1,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 208,
+    "handler": "0x1401a96d4",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -2,
+    "bytecode_delta": -2,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 209,
+    "handler": "0x1401a9775",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 4,
+    "bytecode_delta": -1,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 210,
+    "handler": "0x1401a97fc",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -2,
+    "bytecode_delta": -1,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 211,
+    "handler": "0x1401a98a4",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 8,
+    "bytecode_delta": -1,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 212,
+    "handler": "0x1401a9954",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -6,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2,
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 213,
+    "handler": "0x1401a99d9",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 214,
+    "handler": "0x1401a9a28",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 0,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 215,
+    "handler": "0x1401a9a41",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 216,
+    "handler": "0x1401a9a81",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 6,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 217,
+    "handler": "0x1401a9ac8",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -4,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4,
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 218,
+    "handler": "0x1401a9b48",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 6,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 219,
+    "handler": "0x1401a9baa",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 220,
+    "handler": "0x1401a9bee",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -4,
+    "bytecode_delta": -4,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 221,
+    "handler": "0x1401a9cd0",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 0,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 222,
+    "handler": "0x1401a9d35",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -6,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2,
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 223,
+    "handler": "0x1401a9db7",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -2,
+    "bytecode_delta": -1,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 224,
+    "handler": "0x1401a9e44",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -4,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 225,
+    "handler": "0x1401a9e90",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -2,
+    "bytecode_delta": -2,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 226,
+    "handler": "0x1401a9f39",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -8,
+    "bytecode_delta": -1,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 227,
+    "handler": "0x1401a9fcf",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 0,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 228,
+    "handler": "0x1401aa04b",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 4,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 229,
+    "handler": "0x1401aa090",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -8,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 230,
+    "handler": "0x1401aa0ce",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -6,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2,
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 231,
+    "handler": "0x1401aa163",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -6,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2,
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 232,
+    "handler": "0x1401aa1dc",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -8,
+    "bytecode_delta": -1,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 233,
+    "handler": "0x1401aa270",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 234,
+    "handler": "0x1401aa2cf",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 0,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 235,
+    "handler": "0x1401aa2f0",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 10,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 236,
+    "handler": "0x1401aa33e",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 12,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 237,
+    "handler": "0x1401aa382",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -4,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 238,
+    "handler": "0x1401aa3c5",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 4,
+    "bytecode_delta": -2,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 239,
+    "handler": "0x1401aa484",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 10,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 240,
+    "handler": "0x1401aa4b8",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -6,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2,
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 241,
+    "handler": "0x1401aa515",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 10,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 242,
+    "handler": "0x1401aa549",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 10,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 243,
+    "handler": "0x1401aa5b0",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -4,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4,
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 244,
+    "handler": "0x1401aa610",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": -1,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 245,
+    "handler": "0x1401aa6bb",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -8,
+    "bytecode_delta": -1,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 246,
+    "handler": "0x1401aa741",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 6,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 247,
+    "handler": "0x1401aa786",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 4,
+    "bytecode_delta": -2,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 248,
+    "handler": "0x1401aa85e",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -8,
+    "bytecode_delta": -8,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 249,
+    "handler": "0x1401aa8e9",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -4,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      4,
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 250,
+    "handler": "0x1401aa974",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -4,
+    "bytecode_delta": -1,
+    "observed_stack_write_sizes": [
+      4
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 251,
+    "handler": "0x1401aaa00",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": -6,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2,
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 252,
+    "handler": "0x1401aaa78",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 253,
+    "handler": "0x1401aaab4",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 8,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      8
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 254,
+    "handler": "0x1401aab0c",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": 0,
+    "observed_stack_write_sizes": [
+      2
+    ],
+    "semantic_status": "unproven; candidate effect only"
+  },
+  {
+    "opcode": 255,
+    "handler": "0x1401aab70",
+    "dispatcher_reached_both": true,
+    "stable_deltas": true,
+    "stack_delta": 2,
+    "bytecode_delta": -1,
+    "observed_stack_write_sizes": [],
+    "semantic_status": "unproven; candidate effect only"
+  }
+]

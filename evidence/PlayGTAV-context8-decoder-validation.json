@@ -1,0 +1,536 @@
+{
+  "limitation": "Concrete decoder/key/stack/one context access checks, with random initial flags; no proof of all caller paths.",
+  "operations": [
+    {
+      "opcode": 9,
+      "operation": "push_context",
+      "value_width": 1,
+      "stack_width": 2,
+      "encoded_offset_width": 1,
+      "verified_cases": 32,
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 8
+        },
+        {
+          "op": "ror",
+          "bits": 8,
+          "value": 1
+        },
+        {
+          "op": "xor",
+          "bits": 8,
+          "value": 138
+        },
+        {
+          "op": "rol",
+          "bits": 8,
+          "value": 1
+        },
+        {
+          "op": "dec",
+          "bits": 8
+        },
+        {
+          "op": "rol",
+          "bits": 8,
+          "value": 1
+        },
+        {
+          "op": "sbb",
+          "bits": 8,
+          "value": 146,
+          "carry": 0
+        }
+      ]
+    },
+    {
+      "opcode": 29,
+      "operation": "pop_context",
+      "value_width": 4,
+      "stack_width": 4,
+      "encoded_offset_width": 1,
+      "verified_cases": 32,
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 8
+        },
+        {
+          "op": "add",
+          "bits": 8,
+          "value": 49
+        },
+        {
+          "op": "xor",
+          "bits": 8,
+          "value": 51
+        },
+        {
+          "op": "dec",
+          "bits": 8
+        },
+        {
+          "op": "neg",
+          "bits": 8
+        }
+      ]
+    },
+    {
+      "opcode": 54,
+      "operation": "pop_context",
+      "value_width": 8,
+      "stack_width": 8,
+      "encoded_offset_width": 1,
+      "verified_cases": 32,
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 8
+        },
+        {
+          "op": "sub",
+          "bits": 8,
+          "value": 34
+        },
+        {
+          "op": "not",
+          "bits": 8
+        },
+        {
+          "op": "neg",
+          "bits": 8
+        },
+        {
+          "op": "add",
+          "bits": 8,
+          "value": 129
+        }
+      ]
+    },
+    {
+      "opcode": 61,
+      "operation": "push_context",
+      "value_width": 8,
+      "stack_width": 8,
+      "encoded_offset_width": 1,
+      "verified_cases": 32,
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 8
+        },
+        {
+          "op": "dec",
+          "bits": 8
+        },
+        {
+          "op": "xor",
+          "bits": 8,
+          "value": 147
+        },
+        {
+          "op": "sub",
+          "bits": 8,
+          "value": 255
+        },
+        {
+          "op": "xor",
+          "bits": 8,
+          "value": 144
+        }
+      ]
+    },
+    {
+      "opcode": 62,
+      "operation": "push_context",
+      "value_width": 4,
+      "stack_width": 4,
+      "encoded_offset_width": 1,
+      "verified_cases": 32,
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 8
+        },
+        {
+          "op": "ror",
+          "bits": 8,
+          "value": 129
+        },
+        {
+          "op": "add",
+          "bits": 8,
+          "value": 42
+        },
+        {
+          "op": "xor",
+          "bits": 8,
+          "value": 185
+        },
+        {
+          "op": "inc",
+          "bits": 8
+        },
+        {
+          "op": "neg",
+          "bits": 8
+        }
+      ]
+    },
+    {
+      "opcode": 90,
+      "operation": "pop_context",
+      "value_width": 1,
+      "stack_width": 2,
+      "encoded_offset_width": 1,
+      "verified_cases": 32,
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 8
+        },
+        {
+          "op": "not",
+          "bits": 8
+        },
+        {
+          "op": "neg",
+          "bits": 8
+        },
+        {
+          "op": "ror",
+          "bits": 8,
+          "value": 1
+        },
+        {
+          "op": "xor",
+          "bits": 8,
+          "value": 45
+        },
+        {
+          "op": "inc",
+          "bits": 8
+        },
+        {
+          "op": "rol",
+          "bits": 8,
+          "value": 1
+        }
+      ]
+    },
+    {
+      "opcode": 135,
+      "operation": "push_context",
+      "value_width": 8,
+      "stack_width": 8,
+      "encoded_offset_width": 1,
+      "verified_cases": 32,
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 8
+        },
+        {
+          "op": "dec",
+          "bits": 8
+        },
+        {
+          "op": "xor",
+          "bits": 8,
+          "value": 147
+        },
+        {
+          "op": "inc",
+          "bits": 8
+        },
+        {
+          "op": "xor",
+          "bits": 8,
+          "value": 144
+        }
+      ]
+    },
+    {
+      "opcode": 157,
+      "operation": "pop_context",
+      "value_width": 4,
+      "stack_width": 4,
+      "encoded_offset_width": 1,
+      "verified_cases": 32,
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 8
+        },
+        {
+          "op": "add",
+          "bits": 8,
+          "value": 49
+        },
+        {
+          "op": "xor",
+          "bits": 8,
+          "value": 51
+        },
+        {
+          "op": "dec",
+          "bits": 8
+        },
+        {
+          "op": "neg",
+          "bits": 8
+        }
+      ]
+    },
+    {
+      "opcode": 191,
+      "operation": "push_context",
+      "value_width": 4,
+      "stack_width": 4,
+      "encoded_offset_width": 1,
+      "verified_cases": 32,
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 8
+        },
+        {
+          "op": "ror",
+          "bits": 8,
+          "value": 1
+        },
+        {
+          "op": "adc",
+          "bits": 8,
+          "value": 42,
+          "carry": 0
+        },
+        {
+          "op": "xor",
+          "bits": 8,
+          "value": 185
+        },
+        {
+          "op": "inc",
+          "bits": 8
+        },
+        {
+          "op": "neg",
+          "bits": 8
+        }
+      ]
+    },
+    {
+      "opcode": 207,
+      "operation": "push_context",
+      "value_width": 8,
+      "stack_width": 8,
+      "encoded_offset_width": 1,
+      "verified_cases": 32,
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 8
+        },
+        {
+          "op": "dec",
+          "bits": 8
+        },
+        {
+          "op": "xor",
+          "bits": 8,
+          "value": 147
+        },
+        {
+          "op": "inc",
+          "bits": 8
+        },
+        {
+          "op": "xor",
+          "bits": 8,
+          "value": 144
+        }
+      ]
+    },
+    {
+      "opcode": 209,
+      "operation": "pop_context",
+      "value_width": 4,
+      "stack_width": 4,
+      "encoded_offset_width": 1,
+      "verified_cases": 32,
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 8
+        },
+        {
+          "op": "add",
+          "bits": 8,
+          "value": 49
+        },
+        {
+          "op": "xor",
+          "bits": 8,
+          "value": 51
+        },
+        {
+          "op": "dec",
+          "bits": 8
+        },
+        {
+          "op": "neg",
+          "bits": 8
+        }
+      ]
+    },
+    {
+      "opcode": 211,
+      "operation": "pop_context",
+      "value_width": 8,
+      "stack_width": 8,
+      "encoded_offset_width": 1,
+      "verified_cases": 32,
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 8
+        },
+        {
+          "op": "sbb",
+          "bits": 8,
+          "value": 34,
+          "carry": 0
+        },
+        {
+          "op": "not",
+          "bits": 8
+        },
+        {
+          "op": "neg",
+          "bits": 8
+        },
+        {
+          "op": "add",
+          "bits": 8,
+          "value": 129
+        }
+      ]
+    },
+    {
+      "opcode": 232,
+      "operation": "push_context",
+      "value_width": 8,
+      "stack_width": 8,
+      "encoded_offset_width": 1,
+      "verified_cases": 32,
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 8
+        },
+        {
+          "op": "sub",
+          "bits": 8,
+          "value": 1
+        },
+        {
+          "op": "xor",
+          "bits": 8,
+          "value": 147
+        },
+        {
+          "op": "add",
+          "bits": 8,
+          "value": 1
+        },
+        {
+          "op": "xor",
+          "bits": 8,
+          "value": 144
+        }
+      ]
+    },
+    {
+      "opcode": 250,
+      "operation": "push_context",
+      "value_width": 4,
+      "stack_width": 4,
+      "encoded_offset_width": 1,
+      "verified_cases": 32,
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 8
+        },
+        {
+          "op": "ror",
+          "bits": 8,
+          "value": 1
+        },
+        {
+          "op": "adc",
+          "bits": 8,
+          "value": 41,
+          "carry": 1
+        },
+        {
+          "op": "xor",
+          "bits": 8,
+          "value": 185
+        },
+        {
+          "op": "inc",
+          "bits": 8
+        },
+        {
+          "op": "neg",
+          "bits": 8
+        }
+      ]
+    },
+    {
+      "opcode": 255,
+      "operation": "pop_context",
+      "value_width": 1,
+      "stack_width": 2,
+      "encoded_offset_width": 1,
+      "verified_cases": 32,
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 8
+        },
+        {
+          "op": "not",
+          "bits": 8
+        },
+        {
+          "op": "neg",
+          "bits": 8
+        },
+        {
+          "op": "ror",
+          "bits": 8,
+          "value": 1
+        },
+        {
+          "op": "xor",
+          "bits": 8,
+          "value": 45
+        },
+        {
+          "op": "inc",
+          "bits": 8
+        },
+        {
+          "op": "rol",
+          "bits": 8,
+          "value": 1
+        }
+      ]
+    }
+  ]
+}

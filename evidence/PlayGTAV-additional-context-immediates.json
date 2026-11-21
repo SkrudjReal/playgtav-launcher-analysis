@@ -1,0 +1,1301 @@
+{
+  "limitation": "Concrete decoder/key/stack/context classification with random data and flags; full path reachability remains separate.",
+  "operations": [
+    {
+      "opcode": 13,
+      "operation": "pop_context",
+      "value_width": 4,
+      "stack_width": 4,
+      "encoded_width": 2,
+      "extension_candidates": [],
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 16
+        },
+        {
+          "op": "rol",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "xor",
+          "bits": 16,
+          "value": 3730
+        },
+        {
+          "op": "inc",
+          "bits": 16
+        },
+        {
+          "op": "ror",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "dec",
+          "bits": 16
+        },
+        {
+          "op": "not",
+          "bits": 16
+        }
+      ],
+      "verified_cases": 32
+    },
+    {
+      "opcode": 16,
+      "operation": "pop_context",
+      "value_width": 2,
+      "stack_width": 2,
+      "encoded_width": 2,
+      "extension_candidates": [],
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 16
+        },
+        {
+          "op": "ror",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "not",
+          "bits": 16
+        },
+        {
+          "op": "xor",
+          "bits": 16,
+          "value": 20910
+        },
+        {
+          "op": "inc",
+          "bits": 16
+        }
+      ],
+      "verified_cases": 32
+    },
+    {
+      "opcode": 19,
+      "operation": "push_context",
+      "value_width": 1,
+      "stack_width": 2,
+      "encoded_width": 2,
+      "extension_candidates": [
+        "zero"
+      ],
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 16
+        },
+        {
+          "op": "not",
+          "bits": 16
+        },
+        {
+          "op": "adc",
+          "bits": 16,
+          "value": 0,
+          "carry": 1
+        },
+        {
+          "op": "xor",
+          "bits": 16,
+          "value": 33592
+        },
+        {
+          "op": "inc",
+          "bits": 16
+        }
+      ],
+      "verified_cases": 32
+    },
+    {
+      "opcode": 22,
+      "operation": "push_context",
+      "value_width": 2,
+      "stack_width": 2,
+      "encoded_width": 2,
+      "extension_candidates": [
+        "sign",
+        "zero"
+      ],
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 16
+        },
+        {
+          "op": "adc",
+          "bits": 16,
+          "value": 3092,
+          "carry": 0
+        },
+        {
+          "op": "neg",
+          "bits": 16
+        },
+        {
+          "op": "rol",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "inc",
+          "bits": 16
+        }
+      ],
+      "verified_cases": 32
+    },
+    {
+      "opcode": 25,
+      "operation": "pop_context",
+      "value_width": 1,
+      "stack_width": 2,
+      "encoded_width": 2,
+      "extension_candidates": [],
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 16
+        },
+        {
+          "op": "sub",
+          "bits": 16,
+          "value": 60588
+        },
+        {
+          "op": "ror",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "sbb",
+          "bits": 16,
+          "value": 58552,
+          "carry": 1
+        },
+        {
+          "op": "ror",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "adc",
+          "bits": 16,
+          "value": 50589,
+          "carry": 0
+        },
+        {
+          "op": "ror",
+          "bits": 16,
+          "value": 1
+        }
+      ],
+      "verified_cases": 32
+    },
+    {
+      "opcode": 49,
+      "operation": "push_decoded_immediate",
+      "value_width": 2,
+      "stack_width": 4,
+      "encoded_width": 2,
+      "extension_candidates": [
+        "zero"
+      ],
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 16
+        },
+        {
+          "op": "rol",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "sbb",
+          "bits": 16,
+          "value": 64552,
+          "carry": 1
+        },
+        {
+          "op": "ror",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "dec",
+          "bits": 16
+        },
+        {
+          "op": "neg",
+          "bits": 16
+        }
+      ],
+      "verified_cases": 32
+    },
+    {
+      "opcode": 60,
+      "operation": "push_context",
+      "value_width": 4,
+      "stack_width": 4,
+      "encoded_width": 2,
+      "extension_candidates": [
+        "sign",
+        "zero"
+      ],
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 16
+        },
+        {
+          "op": "ror",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "add",
+          "bits": 16,
+          "value": 28290
+        },
+        {
+          "op": "neg",
+          "bits": 16
+        },
+        {
+          "op": "rol",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "neg",
+          "bits": 16
+        },
+        {
+          "op": "dec",
+          "bits": 16
+        },
+        {
+          "op": "not",
+          "bits": 16
+        },
+        {
+          "op": "dec",
+          "bits": 16
+        },
+        {
+          "op": "ror",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "adc",
+          "bits": 16,
+          "value": 14905,
+          "carry": 0
+        },
+        {
+          "op": "not",
+          "bits": 16
+        },
+        {
+          "op": "dec",
+          "bits": 16
+        }
+      ],
+      "verified_cases": 32
+    },
+    {
+      "opcode": 72,
+      "operation": "push_context",
+      "value_width": 8,
+      "stack_width": 8,
+      "encoded_width": 2,
+      "extension_candidates": [
+        "sign",
+        "zero"
+      ],
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 16
+        },
+        {
+          "op": "inc",
+          "bits": 16
+        },
+        {
+          "op": "xor",
+          "bits": 16,
+          "value": 64054
+        },
+        {
+          "op": "dec",
+          "bits": 16
+        },
+        {
+          "op": "ror",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "xor",
+          "bits": 16,
+          "value": 57089
+        }
+      ],
+      "verified_cases": 32
+    },
+    {
+      "opcode": 85,
+      "operation": "pop_context",
+      "value_width": 2,
+      "stack_width": 2,
+      "encoded_width": 1,
+      "extension_candidates": [],
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 8
+        },
+        {
+          "op": "dec",
+          "bits": 8
+        },
+        {
+          "op": "rol",
+          "bits": 8,
+          "value": 1
+        },
+        {
+          "op": "dec",
+          "bits": 8
+        },
+        {
+          "op": "ror",
+          "bits": 8,
+          "value": 1
+        }
+      ],
+      "verified_cases": 32
+    },
+    {
+      "opcode": 92,
+      "operation": "push_context",
+      "value_width": 2,
+      "stack_width": 2,
+      "encoded_width": 1,
+      "extension_candidates": [
+        "sign",
+        "zero"
+      ],
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 8
+        },
+        {
+          "op": "not",
+          "bits": 8
+        },
+        {
+          "op": "dec",
+          "bits": 8
+        },
+        {
+          "op": "xor",
+          "bits": 8,
+          "value": 6
+        },
+        {
+          "op": "adc",
+          "bits": 8,
+          "value": 188,
+          "carry": 0
+        }
+      ],
+      "verified_cases": 32
+    },
+    {
+      "opcode": 103,
+      "operation": "pop_context",
+      "value_width": 1,
+      "stack_width": 2,
+      "encoded_width": 2,
+      "extension_candidates": [],
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 16
+        },
+        {
+          "op": "sub",
+          "bits": 16,
+          "value": 60588
+        },
+        {
+          "op": "ror",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "sub",
+          "bits": 16,
+          "value": 58553
+        },
+        {
+          "op": "ror",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "add",
+          "bits": 16,
+          "value": 50589
+        },
+        {
+          "op": "ror",
+          "bits": 16,
+          "value": 1
+        }
+      ],
+      "verified_cases": 32
+    },
+    {
+      "opcode": 113,
+      "operation": "pop_context",
+      "value_width": 2,
+      "stack_width": 2,
+      "encoded_width": 1,
+      "extension_candidates": [],
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 8
+        },
+        {
+          "op": "dec",
+          "bits": 8
+        },
+        {
+          "op": "rol",
+          "bits": 8,
+          "value": 1
+        },
+        {
+          "op": "dec",
+          "bits": 8
+        },
+        {
+          "op": "ror",
+          "bits": 8,
+          "value": 1
+        }
+      ],
+      "verified_cases": 32
+    },
+    {
+      "opcode": 116,
+      "operation": "push_context",
+      "value_width": 1,
+      "stack_width": 2,
+      "encoded_width": 2,
+      "extension_candidates": [
+        "zero"
+      ],
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 16
+        },
+        {
+          "op": "not",
+          "bits": 16
+        },
+        {
+          "op": "inc",
+          "bits": 16
+        },
+        {
+          "op": "xor",
+          "bits": 16,
+          "value": 33592
+        },
+        {
+          "op": "inc",
+          "bits": 16
+        }
+      ],
+      "verified_cases": 32
+    },
+    {
+      "opcode": 119,
+      "operation": "push_context",
+      "value_width": 2,
+      "stack_width": 2,
+      "encoded_width": 2,
+      "extension_candidates": [
+        "sign",
+        "zero"
+      ],
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 16
+        },
+        {
+          "op": "adc",
+          "bits": 16,
+          "value": 3092,
+          "carry": 0
+        },
+        {
+          "op": "neg",
+          "bits": 16
+        },
+        {
+          "op": "rol",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "inc",
+          "bits": 16
+        }
+      ],
+      "verified_cases": 32
+    },
+    {
+      "opcode": 127,
+      "operation": "pop_context",
+      "value_width": 4,
+      "stack_width": 4,
+      "encoded_width": 2,
+      "extension_candidates": [],
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 16
+        },
+        {
+          "op": "rol",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "xor",
+          "bits": 16,
+          "value": 3730
+        },
+        {
+          "op": "inc",
+          "bits": 16
+        },
+        {
+          "op": "ror",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "dec",
+          "bits": 16
+        },
+        {
+          "op": "not",
+          "bits": 16
+        }
+      ],
+      "verified_cases": 32
+    },
+    {
+      "opcode": 152,
+      "operation": "pop_context",
+      "value_width": 2,
+      "stack_width": 2,
+      "encoded_width": 2,
+      "extension_candidates": [],
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 16
+        },
+        {
+          "op": "ror",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "not",
+          "bits": 16
+        },
+        {
+          "op": "xor",
+          "bits": 16,
+          "value": 20910
+        },
+        {
+          "op": "inc",
+          "bits": 16
+        }
+      ],
+      "verified_cases": 32
+    },
+    {
+      "opcode": 156,
+      "operation": "pop_context",
+      "value_width": 1,
+      "stack_width": 2,
+      "encoded_width": 2,
+      "extension_candidates": [],
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 16
+        },
+        {
+          "op": "sub",
+          "bits": 16,
+          "value": 60588
+        },
+        {
+          "op": "ror",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "sbb",
+          "bits": 16,
+          "value": 58553,
+          "carry": 0
+        },
+        {
+          "op": "ror",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "adc",
+          "bits": 16,
+          "value": 50589,
+          "carry": 0
+        },
+        {
+          "op": "ror",
+          "bits": 16,
+          "value": 1
+        }
+      ],
+      "verified_cases": 32
+    },
+    {
+      "opcode": 161,
+      "operation": "pop_context",
+      "value_width": 4,
+      "stack_width": 4,
+      "encoded_width": 2,
+      "extension_candidates": [],
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 16
+        },
+        {
+          "op": "rol",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "xor",
+          "bits": 16,
+          "value": 3730
+        },
+        {
+          "op": "inc",
+          "bits": 16
+        },
+        {
+          "op": "ror",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "dec",
+          "bits": 16
+        },
+        {
+          "op": "not",
+          "bits": 16
+        }
+      ],
+      "verified_cases": 32
+    },
+    {
+      "opcode": 163,
+      "operation": "push_context",
+      "value_width": 1,
+      "stack_width": 2,
+      "encoded_width": 2,
+      "extension_candidates": [
+        "zero"
+      ],
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 16
+        },
+        {
+          "op": "not",
+          "bits": 16
+        },
+        {
+          "op": "inc",
+          "bits": 16
+        },
+        {
+          "op": "xor",
+          "bits": 16,
+          "value": 33592
+        },
+        {
+          "op": "inc",
+          "bits": 16
+        }
+      ],
+      "verified_cases": 32
+    },
+    {
+      "opcode": 166,
+      "operation": "pop_context",
+      "value_width": 1,
+      "stack_width": 2,
+      "encoded_width": 2,
+      "extension_candidates": [],
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 16
+        },
+        {
+          "op": "sbb",
+          "bits": 16,
+          "value": 60587,
+          "carry": 1
+        },
+        {
+          "op": "ror",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "sub",
+          "bits": 16,
+          "value": 58553
+        },
+        {
+          "op": "ror",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "add",
+          "bits": 16,
+          "value": 50589
+        },
+        {
+          "op": "ror",
+          "bits": 16,
+          "value": 1
+        }
+      ],
+      "verified_cases": 32
+    },
+    {
+      "opcode": 172,
+      "operation": "pop_context",
+      "value_width": 2,
+      "stack_width": 2,
+      "encoded_width": 1,
+      "extension_candidates": [],
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 8
+        },
+        {
+          "op": "dec",
+          "bits": 8
+        },
+        {
+          "op": "rol",
+          "bits": 8,
+          "value": 1
+        },
+        {
+          "op": "dec",
+          "bits": 8
+        },
+        {
+          "op": "ror",
+          "bits": 8,
+          "value": 1
+        }
+      ],
+      "verified_cases": 32
+    },
+    {
+      "opcode": 179,
+      "operation": "push_decoded_immediate",
+      "value_width": 2,
+      "stack_width": 4,
+      "encoded_width": 2,
+      "extension_candidates": [
+        "zero"
+      ],
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 16
+        },
+        {
+          "op": "rol",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "sub",
+          "bits": 16,
+          "value": 64553
+        },
+        {
+          "op": "ror",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "dec",
+          "bits": 16
+        },
+        {
+          "op": "neg",
+          "bits": 16
+        }
+      ],
+      "verified_cases": 32
+    },
+    {
+      "opcode": 195,
+      "operation": "push_context",
+      "value_width": 4,
+      "stack_width": 4,
+      "encoded_width": 2,
+      "extension_candidates": [
+        "sign",
+        "zero"
+      ],
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 16
+        },
+        {
+          "op": "ror",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "add",
+          "bits": 16,
+          "value": 28290
+        },
+        {
+          "op": "neg",
+          "bits": 16
+        },
+        {
+          "op": "rol",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "neg",
+          "bits": 16
+        },
+        {
+          "op": "dec",
+          "bits": 16
+        },
+        {
+          "op": "not",
+          "bits": 16
+        },
+        {
+          "op": "dec",
+          "bits": 16
+        },
+        {
+          "op": "ror",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "add",
+          "bits": 16,
+          "value": 14905
+        },
+        {
+          "op": "not",
+          "bits": 16
+        },
+        {
+          "op": "dec",
+          "bits": 16
+        }
+      ],
+      "verified_cases": 32
+    },
+    {
+      "opcode": 196,
+      "operation": "push_context",
+      "value_width": 2,
+      "stack_width": 2,
+      "encoded_width": 1,
+      "extension_candidates": [
+        "sign",
+        "zero"
+      ],
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 8
+        },
+        {
+          "op": "not",
+          "bits": 8
+        },
+        {
+          "op": "dec",
+          "bits": 8
+        },
+        {
+          "op": "xor",
+          "bits": 8,
+          "value": 6
+        },
+        {
+          "op": "add",
+          "bits": 8,
+          "value": 188
+        }
+      ],
+      "verified_cases": 32
+    },
+    {
+      "opcode": 198,
+      "operation": "push_decoded_immediate",
+      "value_width": 2,
+      "stack_width": 4,
+      "encoded_width": 2,
+      "extension_candidates": [
+        "zero"
+      ],
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 16
+        },
+        {
+          "op": "rol",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "sub",
+          "bits": 16,
+          "value": 64553
+        },
+        {
+          "op": "ror",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "dec",
+          "bits": 16
+        },
+        {
+          "op": "neg",
+          "bits": 16
+        }
+      ],
+      "verified_cases": 32
+    },
+    {
+      "opcode": 199,
+      "operation": "push_decoded_immediate",
+      "value_width": 2,
+      "stack_width": 4,
+      "encoded_width": 2,
+      "extension_candidates": [
+        "zero"
+      ],
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 16
+        },
+        {
+          "op": "rol",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "sub",
+          "bits": 16,
+          "value": 64553
+        },
+        {
+          "op": "ror",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "dec",
+          "bits": 16
+        },
+        {
+          "op": "neg",
+          "bits": 16
+        }
+      ],
+      "verified_cases": 32
+    },
+    {
+      "opcode": 208,
+      "operation": "push_context",
+      "value_width": 1,
+      "stack_width": 2,
+      "encoded_width": 2,
+      "extension_candidates": [
+        "zero"
+      ],
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 16
+        },
+        {
+          "op": "not",
+          "bits": 16
+        },
+        {
+          "op": "inc",
+          "bits": 16
+        },
+        {
+          "op": "xor",
+          "bits": 16,
+          "value": 33592
+        },
+        {
+          "op": "inc",
+          "bits": 16
+        }
+      ],
+      "verified_cases": 32
+    },
+    {
+      "opcode": 223,
+      "operation": "push_context",
+      "value_width": 2,
+      "stack_width": 2,
+      "encoded_width": 1,
+      "extension_candidates": [
+        "sign",
+        "zero"
+      ],
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 8
+        },
+        {
+          "op": "not",
+          "bits": 8
+        },
+        {
+          "op": "dec",
+          "bits": 8
+        },
+        {
+          "op": "xor",
+          "bits": 8,
+          "value": 6
+        },
+        {
+          "op": "add",
+          "bits": 8,
+          "value": 188
+        }
+      ],
+      "verified_cases": 32
+    },
+    {
+      "opcode": 225,
+      "operation": "push_context",
+      "value_width": 2,
+      "stack_width": 2,
+      "encoded_width": 2,
+      "extension_candidates": [
+        "sign",
+        "zero"
+      ],
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 16
+        },
+        {
+          "op": "adc",
+          "bits": 16,
+          "value": 3092,
+          "carry": 0
+        },
+        {
+          "op": "neg",
+          "bits": 16
+        },
+        {
+          "op": "rol",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "inc",
+          "bits": 16
+        }
+      ],
+      "verified_cases": 32
+    },
+    {
+      "opcode": 238,
+      "operation": "pop_context",
+      "value_width": 4,
+      "stack_width": 4,
+      "encoded_width": 2,
+      "extension_candidates": [],
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 16
+        },
+        {
+          "op": "rol",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "xor",
+          "bits": 16,
+          "value": 3730
+        },
+        {
+          "op": "inc",
+          "bits": 16
+        },
+        {
+          "op": "ror",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "dec",
+          "bits": 16
+        },
+        {
+          "op": "not",
+          "bits": 16
+        }
+      ],
+      "verified_cases": 32
+    },
+    {
+      "opcode": 244,
+      "operation": "pop_context",
+      "value_width": 2,
+      "stack_width": 2,
+      "encoded_width": 1,
+      "extension_candidates": [],
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 8
+        },
+        {
+          "op": "dec",
+          "bits": 8
+        },
+        {
+          "op": "rol",
+          "bits": 8,
+          "value": 1
+        },
+        {
+          "op": "dec",
+          "bits": 8
+        },
+        {
+          "op": "ror",
+          "bits": 8,
+          "value": 1
+        }
+      ],
+      "verified_cases": 32
+    },
+    {
+      "opcode": 247,
+      "operation": "pop_context",
+      "value_width": 4,
+      "stack_width": 4,
+      "encoded_width": 2,
+      "extension_candidates": [],
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 16
+        },
+        {
+          "op": "rol",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "xor",
+          "bits": 16,
+          "value": 3730
+        },
+        {
+          "op": "inc",
+          "bits": 16
+        },
+        {
+          "op": "ror",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "dec",
+          "bits": 16
+        },
+        {
+          "op": "not",
+          "bits": 16
+        }
+      ],
+      "verified_cases": 32
+    }
+  ]
+}

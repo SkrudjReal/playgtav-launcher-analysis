@@ -1,0 +1,177 @@
+[
+  {
+    "string": "KERNEL32.dll",
+    "file_offset": "0xa494c",
+    "encoding": "xor index + rol32(1552757272,index)"
+  },
+  {
+    "string": "KERNEL32.dll",
+    "file_offset": "0xabd05",
+    "encoding": "xor index + rol32(1552757272,index)"
+  },
+  {
+    "string": "KERNEL32.dll",
+    "file_offset": "0xd6548",
+    "encoding": "xor index + rol32(1552757272,index)"
+  },
+  {
+    "string": "LoadLibraryA",
+    "file_offset": "0xe0534",
+    "encoding": "xor index + rol32(1552757272,index)"
+  },
+  {
+    "string": "LoadLibraryA",
+    "file_offset": "0x10f94c",
+    "encoding": "xor index + rol32(1552757272,index)"
+  },
+  {
+    "string": "LoadLibraryW",
+    "file_offset": "0xaf07b",
+    "encoding": "xor index + rol32(1552757272,index)"
+  },
+  {
+    "string": "GetProcAddress",
+    "file_offset": "0x1dde",
+    "encoding": "xor index + rol32(1552757272,index)"
+  },
+  {
+    "string": "GetProcAddress",
+    "file_offset": "0xc6768",
+    "encoding": "xor index + rol32(1552757272,index)"
+  },
+  {
+    "string": "GetProcAddress",
+    "file_offset": "0xc875a",
+    "encoding": "xor index + rol32(1552757272,index)"
+  },
+  {
+    "string": "GetModuleHandleA",
+    "file_offset": "0xdf5a4",
+    "encoding": "xor index + rol32(1552757272,index)"
+  },
+  {
+    "string": "GetModuleHandleA",
+    "file_offset": "0x10f0af",
+    "encoding": "xor index + rol32(1552757272,index)"
+  },
+  {
+    "string": "VirtualAlloc",
+    "file_offset": "0xaaf52",
+    "encoding": "xor index + rol32(1552757272,index)"
+  },
+  {
+    "string": "VirtualProtect",
+    "file_offset": "0xa945a",
+    "encoding": "xor index + rol32(1552757272,index)"
+  },
+  {
+    "string": "VirtualProtect",
+    "file_offset": "0xabb33",
+    "encoding": "xor index + rol32(1552757272,index)"
+  },
+  {
+    "string": "VirtualFree",
+    "file_offset": "0xf42ab",
+    "encoding": "xor index + rol32(1552757272,index)"
+  },
+  {
+    "string": "CreateProcessW",
+    "file_offset": "0xee726",
+    "encoding": "xor index + rol32(1552757272,index)"
+  },
+  {
+    "string": "WriteProcessMemory",
+    "file_offset": "0xaa2a1",
+    "encoding": "xor index + rol32(1552757272,index)"
+  },
+  {
+    "string": "CreateFileA",
+    "file_offset": "0xf80ae",
+    "encoding": "xor index + rol32(1552757272,index)"
+  },
+  {
+    "string": "CreateFileW",
+    "file_offset": "0xa515a",
+    "encoding": "xor index + rol32(1552757272,index)"
+  },
+  {
+    "string": "CreateFileW",
+    "file_offset": "0xd7dd6",
+    "encoding": "xor index + rol32(1552757272,index)"
+  },
+  {
+    "string": "WriteFile",
+    "file_offset": "0xd12d3",
+    "encoding": "xor index + rol32(1552757272,index)"
+  },
+  {
+    "string": "WriteFile",
+    "file_offset": "0xe8c76",
+    "encoding": "xor index + rol32(1552757272,index)"
+  },
+  {
+    "string": "ReadFile",
+    "file_offset": "0xd5d6e",
+    "encoding": "xor index + rol32(1552757272,index)"
+  },
+  {
+    "string": "IsDebuggerPresent",
+    "file_offset": "0x817b",
+    "encoding": "xor index + rol32(1552757272,index)"
+  },
+  {
+    "string": "IsDebuggerPresent",
+    "file_offset": "0xac696",
+    "encoding": "xor index + rol32(1552757272,index)"
+  },
+  {
+    "string": "GetSystemTimeAsFileTime",
+    "file_offset": "0x52e9",
+    "encoding": "xor index + rol32(1552757272,index)"
+  },
+  {
+    "string": "GetSystemTimeAsFileTime",
+    "file_offset": "0xeff54",
+    "encoding": "xor index + rol32(1552757272,index)"
+  },
+  {
+    "string": "GetTickCount",
+    "file_offset": "0xcba0f",
+    "encoding": "xor index + rol32(1552757272,index)"
+  },
+  {
+    "string": "QueryPerformanceCounter",
+    "file_offset": "0x5e48",
+    "encoding": "xor index + rol32(1552757272,index)"
+  },
+  {
+    "string": "QueryPerformanceCounter",
+    "file_offset": "0xecc8f",
+    "encoding": "xor index + rol32(1552757272,index)"
+  },
+  {
+    "string": "GetModuleFileNameA",
+    "file_offset": "0xddb3c",
+    "encoding": "xor index + rol32(1552757272,index)"
+  },
+  {
+    "string": "GetCommandLineW",
+    "file_offset": "0xfdd67",
+    "encoding": "xor index + rol32(1552757272,index)"
+  },
+  {
+    "string": "ExitProcess",
+    "file_offset": "0xa95ff",
+    "encoding": "xor index + rol32(1552757272,index)"
+  },
+  {
+    "string": "ExitProcess",
+    "file_offset": "0xe1917",
+    "encoding": "xor index + rol32(1552757272,index)"
+  },
+  {
+    "string": "ExitProcess",
+    "file_offset": "0x109dc7",
+    "encoding": "xor index + rol32(1552757272,index)"
+  }
+]

@@ -1,0 +1,73 @@
+{
+  "function": "0x14000e004",
+  "recognized_code": "0xe06d7363",
+  "accepted_magic": [
+    "0x19930520",
+    "0x19930521",
+    "0x19930522",
+    "0x1994000"
+  ],
+  "cases": [
+    {
+      "exception_code": "0xc0000005",
+      "parameter_count": 4,
+      "magic": "0x19930520",
+      "stop": "returned"
+    },
+    {
+      "exception_code": "0xe06d7363",
+      "parameter_count": 3,
+      "magic": "0x19930520",
+      "stop": "returned"
+    },
+    {
+      "exception_code": "0xe06d7363",
+      "parameter_count": 5,
+      "magic": "0x19930520",
+      "stop": "returned"
+    },
+    {
+      "exception_code": "0xe06d7363",
+      "parameter_count": 4,
+      "magic": "0x0",
+      "stop": "returned"
+    },
+    {
+      "exception_code": "0xe06d7363",
+      "parameter_count": 4,
+      "magic": "0x1993051f",
+      "stop": "returned"
+    },
+    {
+      "exception_code": "0xe06d7363",
+      "parameter_count": 4,
+      "magic": "0x19930523",
+      "stop": "returned"
+    },
+    {
+      "exception_code": "0xe06d7363",
+      "parameter_count": 4,
+      "magic": "0x19930520",
+      "stop": "termination routine reached"
+    },
+    {
+      "exception_code": "0xe06d7363",
+      "parameter_count": 4,
+      "magic": "0x19930521",
+      "stop": "termination routine reached"
+    },
+    {
+      "exception_code": "0xe06d7363",
+      "parameter_count": 4,
+      "magic": "0x19930522",
+      "stop": "termination routine reached"
+    },
+    {
+      "exception_code": "0xe06d7363",
+      "parameter_count": 4,
+      "magic": "0x1994000",
+      "stop": "termination routine reached"
+    }
+  ],
+  "limitation": "The two storage helpers and terminal routine are substituted; this validates filter guards and stores, not full CRT termination."
+}

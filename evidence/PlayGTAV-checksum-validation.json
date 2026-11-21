@@ -1,0 +1,29 @@
+{
+  "limitation": "Bounded buffer checks; full integrity-check caller coverage remains separate.",
+  "operations": [
+    {
+      "opcode": 96,
+      "operation": "crc32_reflected",
+      "polynomial": "0xedb88320",
+      "initial": 0,
+      "final_xor": "0xffffffff",
+      "stack_inputs": "pointer64, length64",
+      "stack_delta": 12,
+      "output_width": 4,
+      "verified_cases": 32,
+      "known_vector_123456789": "0xd202d277"
+    },
+    {
+      "opcode": 153,
+      "operation": "crc32_reflected",
+      "polynomial": "0xedb88320",
+      "initial": 0,
+      "final_xor": "0xffffffff",
+      "stack_inputs": "pointer64, length64",
+      "stack_delta": 12,
+      "output_width": 4,
+      "verified_cases": 32,
+      "known_vector_123456789": "0xd202d277"
+    }
+  ]
+}

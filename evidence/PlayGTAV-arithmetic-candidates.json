@@ -1,0 +1,341 @@
+{
+  "limitation": "Result-only candidate matching; flags and unseen inputs are not proven.",
+  "opcodes": [
+    {
+      "opcode": 20,
+      "handler": "0x1400c8b3b",
+      "candidates": [
+        {
+          "operation": "add",
+          "width": 8,
+          "distinct_operands": 83,
+          "observations": 259
+        }
+      ]
+    },
+    {
+      "opcode": 228,
+      "handler": "0x1400cd833",
+      "candidates": [
+        {
+          "operation": "nand",
+          "width": 4,
+          "distinct_operands": 139,
+          "observations": 385
+        }
+      ]
+    },
+    {
+      "opcode": 10,
+      "handler": "0x1400c8780",
+      "candidates": [
+        {
+          "operation": "nor",
+          "width": 4,
+          "distinct_operands": 255,
+          "observations": 854
+        }
+      ]
+    },
+    {
+      "opcode": 2,
+      "handler": "0x1400c8ae3",
+      "candidates": [
+        {
+          "operation": "add",
+          "width": 4,
+          "distinct_operands": 42,
+          "observations": 131
+        }
+      ]
+    },
+    {
+      "opcode": 1,
+      "handler": "0x1400c83d6",
+      "candidates": [
+        {
+          "operation": "nand",
+          "width": 4,
+          "distinct_operands": 125,
+          "observations": 388
+        }
+      ]
+    },
+    {
+      "opcode": 253,
+      "handler": "0x1400ce29c",
+      "candidates": [
+        {
+          "operation": "nand",
+          "width": 8,
+          "distinct_operands": 29,
+          "observations": 102
+        }
+      ]
+    },
+    {
+      "opcode": 77,
+      "handler": "0x1400c87db",
+      "candidates": [
+        {
+          "operation": "nor",
+          "width": 8,
+          "distinct_operands": 94,
+          "observations": 498
+        }
+      ]
+    },
+    {
+      "opcode": 124,
+      "handler": "0x1400ca7d2",
+      "candidates": [
+        {
+          "operation": "add",
+          "width": 8,
+          "distinct_operands": 86,
+          "observations": 255
+        }
+      ]
+    },
+    {
+      "opcode": 180,
+      "handler": "0x1400cc2f5",
+      "candidates": [
+        {
+          "operation": "add",
+          "width": 8,
+          "distinct_operands": 90,
+          "observations": 257
+        }
+      ]
+    },
+    {
+      "opcode": 203,
+      "handler": "0x1400ccce7",
+      "candidates": [
+        {
+          "operation": "nand",
+          "width": 1,
+          "distinct_operands": 9,
+          "observations": 14
+        }
+      ]
+    },
+    {
+      "opcode": 15,
+      "handler": "0x1400c8327",
+      "candidates": [
+        {
+          "operation": "nand",
+          "width": 1,
+          "distinct_operands": 6,
+          "observations": 9
+        }
+      ]
+    },
+    {
+      "opcode": 142,
+      "handler": "0x1400caec5",
+      "candidates": [
+        {
+          "operation": "nand",
+          "width": 1,
+          "distinct_operands": 4,
+          "observations": 10
+        }
+      ]
+    },
+    {
+      "opcode": 158,
+      "handler": "0x1400cb9f4",
+      "candidates": [
+        {
+          "operation": "nand",
+          "width": 1,
+          "distinct_operands": 6,
+          "observations": 10
+        }
+      ]
+    },
+    {
+      "opcode": 204,
+      "handler": "0x1400ccd5c",
+      "candidates": [
+        {
+          "operation": "nand",
+          "width": 1,
+          "distinct_operands": 8,
+          "observations": 16
+        },
+        {
+          "operation": "nand",
+          "width": 2,
+          "distinct_operands": 8,
+          "observations": 16
+        }
+      ]
+    },
+    {
+      "opcode": 100,
+      "handler": "0x1400c837b",
+      "candidates": [
+        {
+          "operation": "nand",
+          "width": 1,
+          "distinct_operands": 6,
+          "observations": 11
+        },
+        {
+          "operation": "nand",
+          "width": 2,
+          "distinct_operands": 6,
+          "observations": 11
+        }
+      ]
+    },
+    {
+      "opcode": 95,
+      "handler": "0x1400c8712",
+      "candidates": [
+        {
+          "operation": "nand",
+          "width": 1,
+          "distinct_operands": 2,
+          "observations": 5
+        },
+        {
+          "operation": "nor",
+          "width": 1,
+          "distinct_operands": 2,
+          "observations": 5
+        },
+        {
+          "operation": "nand",
+          "width": 2,
+          "distinct_operands": 2,
+          "observations": 5
+        },
+        {
+          "operation": "nor",
+          "width": 2,
+          "distinct_operands": 2,
+          "observations": 5
+        }
+      ]
+    },
+    {
+      "opcode": 112,
+      "handler": "0x1400ca2d0",
+      "candidates": [
+        {
+          "operation": "nand",
+          "width": 8,
+          "distinct_operands": 38,
+          "observations": 100
+        }
+      ]
+    },
+    {
+      "opcode": 254,
+      "handler": "0x1400ce2f4",
+      "candidates": [
+        {
+          "operation": "nand",
+          "width": 1,
+          "distinct_operands": 2,
+          "observations": 5
+        },
+        {
+          "operation": "nor",
+          "width": 1,
+          "distinct_operands": 2,
+          "observations": 5
+        },
+        {
+          "operation": "nand",
+          "width": 2,
+          "distinct_operands": 2,
+          "observations": 5
+        },
+        {
+          "operation": "nor",
+          "width": 2,
+          "distinct_operands": 2,
+          "observations": 5
+        }
+      ]
+    },
+    {
+      "opcode": 133,
+      "handler": "0x1400cabdd",
+      "candidates": [
+        {
+          "operation": "nand",
+          "width": 8,
+          "distinct_operands": 33,
+          "observations": 114
+        }
+      ]
+    },
+    {
+      "opcode": 12,
+      "handler": "0x1400c8424",
+      "candidates": [
+        {
+          "operation": "nand",
+          "width": 8,
+          "distinct_operands": 27,
+          "observations": 89
+        }
+      ]
+    },
+    {
+      "opcode": 50,
+      "handler": "0x1400c86b1",
+      "candidates": [
+        {
+          "operation": "nand",
+          "width": 1,
+          "distinct_operands": 1,
+          "observations": 7
+        },
+        {
+          "operation": "nor",
+          "width": 1,
+          "distinct_operands": 1,
+          "observations": 7
+        }
+      ]
+    },
+    {
+      "opcode": 140,
+      "handler": "0x1400cae0b",
+      "candidates": [
+        {
+          "operation": "nand",
+          "width": 1,
+          "distinct_operands": 2,
+          "observations": 3
+        },
+        {
+          "operation": "nor",
+          "width": 1,
+          "distinct_operands": 2,
+          "observations": 3
+        },
+        {
+          "operation": "nand",
+          "width": 2,
+          "distinct_operands": 2,
+          "observations": 3
+        },
+        {
+          "operation": "nor",
+          "width": 2,
+          "distinct_operands": 2,
+          "observations": 3
+        }
+      ]
+    }
+  ]
+}

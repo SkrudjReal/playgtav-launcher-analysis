@@ -1,0 +1,95 @@
+{
+  "limitation": "Concrete bounded operation tests; CPUID/RDTSC use controlled instruction models. Tail-stub destinations still require reachability analysis.",
+  "operations": [
+    {
+      "opcode": 74,
+      "operation": "unsigned_multiply_64_to_128",
+      "output_order": "high64, low64",
+      "verified_cases": 32
+    },
+    {
+      "opcode": 115,
+      "operation": "unsigned_multiply_64_to_128",
+      "output_order": "high64, low64",
+      "verified_cases": 32
+    },
+    {
+      "opcode": 136,
+      "operation": "unsigned_multiply_64_to_128",
+      "output_order": "high64, low64",
+      "verified_cases": 32
+    },
+    {
+      "opcode": 58,
+      "operation": "read_timestamp_counter",
+      "output_order": "EDX/high32, EAX/low32",
+      "stack_delta": -8,
+      "verified_cases": 32,
+      "test_model": "RDTSC instruction replaced with chosen counter value"
+    },
+    {
+      "opcode": 190,
+      "operation": "read_timestamp_counter",
+      "output_order": "EDX/high32, EAX/low32",
+      "stack_delta": -8,
+      "verified_cases": 32,
+      "test_model": "RDTSC instruction replaced with chosen counter value"
+    },
+    {
+      "opcode": 229,
+      "operation": "read_timestamp_counter",
+      "output_order": "EDX/high32, EAX/low32",
+      "stack_delta": -8,
+      "verified_cases": 32,
+      "test_model": "RDTSC instruction replaced with chosen counter value"
+    },
+    {
+      "opcode": 91,
+      "operation": "cpuid",
+      "input_order": "leaf32, subleaf32",
+      "output_order": "EDX, ECX, EBX, EAX",
+      "stack_delta": -8,
+      "verified_cases": 32,
+      "test_model": "CPUID instruction replaced with chosen output registers"
+    },
+    {
+      "opcode": 162,
+      "operation": "cpuid",
+      "input_order": "leaf32, subleaf32",
+      "output_order": "EDX, ECX, EBX, EAX",
+      "stack_delta": -8,
+      "verified_cases": 32,
+      "test_model": "CPUID instruction replaced with chosen output registers"
+    },
+    {
+      "opcode": 202,
+      "operation": "cpuid",
+      "input_order": "leaf32, subleaf32",
+      "output_order": "EDX, ECX, EBX, EAX",
+      "stack_delta": -8,
+      "verified_cases": 32,
+      "test_model": "CPUID instruction replaced with chosen output registers"
+    },
+    {
+      "opcode": 86,
+      "operation": "pop_native_rflags",
+      "stack_delta": 8,
+      "verified_cases": 32,
+      "status_mask": "0xad5"
+    },
+    {
+      "opcode": 21,
+      "operation": "tail_jump_to_protected_stub",
+      "target": "0x1400a3113",
+      "verified_cases": 32,
+      "scratch_stack_writes_allowed": true
+    },
+    {
+      "opcode": 170,
+      "operation": "tail_jump_to_protected_stub",
+      "target": "0x1400aa356",
+      "verified_cases": 32,
+      "scratch_stack_writes_allowed": true
+    }
+  ]
+}

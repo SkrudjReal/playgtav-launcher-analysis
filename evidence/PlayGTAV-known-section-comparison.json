@@ -1,0 +1,5 @@
+{
+  "changed_bytes": 0,
+  "first_offsets": [],
+  "limitation": "Guest NTDLL compared with original image relocated to same base. No difference does not establish purpose of section mapping."
+}

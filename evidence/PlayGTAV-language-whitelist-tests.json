@@ -1,0 +1,66 @@
+[
+  {
+    "input": "en-US",
+    "selected": "en-US"
+  },
+  {
+    "input": "es-ES",
+    "selected": "es-ES"
+  },
+  {
+    "input": "fr-FR",
+    "selected": "fr-FR"
+  },
+  {
+    "input": "de-DE",
+    "selected": "de-DE"
+  },
+  {
+    "input": "it-IT",
+    "selected": "it-IT"
+  },
+  {
+    "input": "ja-JP",
+    "selected": "ja-JP"
+  },
+  {
+    "input": "ru-RU",
+    "selected": "ru-RU"
+  },
+  {
+    "input": "pt-PT",
+    "selected": "pt-PT"
+  },
+  {
+    "input": "pl-PL",
+    "selected": "pl-PL"
+  },
+  {
+    "input": "ko-KR",
+    "selected": "ko-KR"
+  },
+  {
+    "input": "zh-CHT",
+    "selected": "zh-CHT"
+  },
+  {
+    "input": "zh-CN",
+    "selected": "zh-CN"
+  },
+  {
+    "input": "es-MX",
+    "selected": "es-MX"
+  },
+  {
+    "input": "FR-fr",
+    "selected": "en-US"
+  },
+  {
+    "input": "fr-fr",
+    "selected": "en-US"
+  },
+  {
+    "input": "xx-YY",
+    "selected": "en-US"
+  }
+]

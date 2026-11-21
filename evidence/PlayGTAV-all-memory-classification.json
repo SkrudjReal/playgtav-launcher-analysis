@@ -1,0 +1,1277 @@
+{
+  "limitation": "Bounded private memory value/stack checks; decoder, flags and unseen side effects still require analysis.",
+  "results": [
+    {
+      "opcode": 1,
+      "handler": "0x1400c83d6",
+      "operation": "load",
+      "width": 4,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "ffffffff",
+        "expected": "00000000",
+        "stack_delta": 4
+      }
+    },
+    {
+      "opcode": 2,
+      "handler": "0x1400c8ae3",
+      "operation": "load",
+      "width": 4,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "00000170",
+        "expected": "00000000",
+        "stack_delta": 4
+      }
+    },
+    {
+      "opcode": 4,
+      "handler": "0x1400c8093",
+      "operation": "store",
+      "width": 1,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 4,
+      "handler": "0x1400c8093",
+      "operation": "store",
+      "width": 2,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "00a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "expected": "0000a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "stack_delta": 10
+      }
+    },
+    {
+      "opcode": 5,
+      "handler": "0x1400c82e8",
+      "operation": "load",
+      "width": 8,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "0000017000000000",
+        "expected": "0000000000000000",
+        "stack_delta": 0
+      }
+    },
+    {
+      "opcode": 6,
+      "handler": "0x1400c8cdc",
+      "operation": "load",
+      "width": 8,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "8602000000000000",
+        "expected": "0000000000000000",
+        "stack_delta": 0
+      }
+    },
+    {
+      "opcode": 10,
+      "handler": "0x1400c8780",
+      "operation": "load",
+      "width": 4,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "fffffe8f",
+        "expected": "00000000",
+        "stack_delta": 4
+      }
+    },
+    {
+      "opcode": 11,
+      "handler": "0x1400c7f04",
+      "operation": "load",
+      "width": 4,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 17,
+      "handler": "0x1400c81ae",
+      "operation": "store",
+      "width": 4,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 23,
+      "handler": "0x1400c7fba",
+      "operation": "load",
+      "width": 8,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 24,
+      "handler": "0x1400c7e49",
+      "operation": "load",
+      "width": 1,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "00a5",
+        "expected": "0000",
+        "stack_delta": 6
+      }
+    },
+    {
+      "opcode": 24,
+      "handler": "0x1400c7e49",
+      "operation": "load",
+      "width": 2,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 28,
+      "handler": "0x1400c7f47",
+      "operation": "load",
+      "width": 4,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 35,
+      "handler": "0x1400c89c6",
+      "operation": "load",
+      "width": 8,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "0602000000000000",
+        "expected": "0000000000000000",
+        "stack_delta": 0
+      }
+    },
+    {
+      "opcode": 36,
+      "handler": "0x1400c92e7",
+      "operation": "load",
+      "width": 1,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "0008",
+        "expected": "0000",
+        "stack_delta": 6
+      }
+    },
+    {
+      "opcode": 36,
+      "handler": "0x1400c92e7",
+      "operation": "load",
+      "width": 2,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "0008",
+        "expected": "0000",
+        "stack_delta": 6
+      }
+    },
+    {
+      "opcode": 37,
+      "handler": "0x1400c7dbc",
+      "operation": "load",
+      "width": 1,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 37,
+      "handler": "0x1400c7dbc",
+      "operation": "load",
+      "width": 2,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0xffff",
+        "actual": "ff00",
+        "expected": "ffff",
+        "stack_delta": 6
+      }
+    },
+    {
+      "opcode": 43,
+      "handler": "0x1400c9359",
+      "operation": "store",
+      "width": 1,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "expected": "00a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "stack_delta": 10
+      }
+    },
+    {
+      "opcode": 43,
+      "handler": "0x1400c9359",
+      "operation": "store",
+      "width": 2,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "expected": "0000a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "stack_delta": 10
+      }
+    },
+    {
+      "opcode": 44,
+      "handler": "0x1400c9216",
+      "operation": "store",
+      "width": 1,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "expected": "00a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "stack_delta": 10
+      }
+    },
+    {
+      "opcode": 44,
+      "handler": "0x1400c9216",
+      "operation": "store",
+      "width": 2,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "expected": "0000a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "stack_delta": 10
+      }
+    },
+    {
+      "opcode": 46,
+      "handler": "0x1400c7ec6",
+      "operation": "load",
+      "width": 1,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "00a5",
+        "expected": "0000",
+        "stack_delta": 6
+      }
+    },
+    {
+      "opcode": 46,
+      "handler": "0x1400c7ec6",
+      "operation": "load",
+      "width": 2,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 63,
+      "handler": "0x1400c7fef",
+      "operation": "load",
+      "width": 8,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 64,
+      "handler": "0x1400c8055",
+      "operation": "store",
+      "width": 1,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 64,
+      "handler": "0x1400c8055",
+      "operation": "store",
+      "width": 2,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "00a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "expected": "0000a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "stack_delta": 10
+      }
+    },
+    {
+      "opcode": 65,
+      "handler": "0x1400c8230",
+      "operation": "store",
+      "width": 8,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 67,
+      "handler": "0x1400c7f91",
+      "operation": "load",
+      "width": 8,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 68,
+      "handler": "0x1400c7e88",
+      "operation": "load",
+      "width": 1,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "00a5",
+        "expected": "0000",
+        "stack_delta": 6
+      }
+    },
+    {
+      "opcode": 68,
+      "handler": "0x1400c7e88",
+      "operation": "load",
+      "width": 2,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 69,
+      "handler": "0x1400c927c",
+      "operation": "load",
+      "width": 4,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0xffffffff",
+        "actual": "00000000",
+        "expected": "ffffffff",
+        "stack_delta": 4
+      }
+    },
+    {
+      "opcode": 73,
+      "handler": "0x1400c9172",
+      "operation": "load",
+      "width": 4,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0xffffffff",
+        "actual": "00000000",
+        "expected": "ffffffff",
+        "stack_delta": 4
+      }
+    },
+    {
+      "opcode": 74,
+      "handler": "0x1400c93a9",
+      "operation": "load",
+      "width": 8,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "1e1e794800000000",
+        "expected": "0000000000000000",
+        "stack_delta": 0
+      }
+    },
+    {
+      "opcode": 78,
+      "handler": "0x1400c7e05",
+      "operation": "load",
+      "width": 1,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 78,
+      "handler": "0x1400c7e05",
+      "operation": "load",
+      "width": 2,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0xffff",
+        "actual": "ff00",
+        "expected": "ffff",
+        "stack_delta": 6
+      }
+    },
+    {
+      "opcode": 80,
+      "handler": "0x1400c8126",
+      "operation": "store",
+      "width": 1,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "0000a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "expected": "00a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "stack_delta": 10
+      }
+    },
+    {
+      "opcode": 80,
+      "handler": "0x1400c8126",
+      "operation": "store",
+      "width": 2,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 83,
+      "handler": "0x1400c80e8",
+      "operation": "store",
+      "width": 1,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "0000a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "expected": "00a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "stack_delta": 10
+      }
+    },
+    {
+      "opcode": 83,
+      "handler": "0x1400c80e8",
+      "operation": "store",
+      "width": 2,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 87,
+      "handler": "0x1400c81fa",
+      "operation": "store",
+      "width": 8,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 88,
+      "handler": "0x1400c801c",
+      "operation": "store",
+      "width": 1,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 88,
+      "handler": "0x1400c801c",
+      "operation": "store",
+      "width": 2,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "00a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "expected": "0000a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "stack_delta": 10
+      }
+    },
+    {
+      "opcode": 93,
+      "handler": "0x1400c91bb",
+      "operation": "load",
+      "width": 1,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0xff",
+        "actual": "0000",
+        "expected": "ff00",
+        "stack_delta": 6
+      }
+    },
+    {
+      "opcode": 93,
+      "handler": "0x1400c91bb",
+      "operation": "load",
+      "width": 2,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0xffff",
+        "actual": "0000",
+        "expected": "ffff",
+        "stack_delta": 6
+      }
+    },
+    {
+      "opcode": 97,
+      "handler": "0x1400c910b",
+      "operation": "load",
+      "width": 8,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "1302000000000000",
+        "expected": "0000000000000000",
+        "stack_delta": 0
+      }
+    },
+    {
+      "opcode": 98,
+      "handler": "0x1400c8627",
+      "operation": "load",
+      "width": 8,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "8602000000000000",
+        "expected": "0000000000000000",
+        "stack_delta": 0
+      }
+    },
+    {
+      "opcode": 101,
+      "handler": "0x1400c8168",
+      "operation": "store",
+      "width": 4,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 102,
+      "handler": "0x1400c9e1e",
+      "operation": "load",
+      "width": 4,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0xffffffff",
+        "actual": "00000000",
+        "expected": "ffffffff",
+        "stack_delta": 4
+      }
+    },
+    {
+      "opcode": 106,
+      "handler": "0x1400ca018",
+      "operation": "load",
+      "width": 1,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "0008",
+        "expected": "0000",
+        "stack_delta": 6
+      }
+    },
+    {
+      "opcode": 106,
+      "handler": "0x1400ca018",
+      "operation": "load",
+      "width": 2,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "0008",
+        "expected": "0000",
+        "stack_delta": 6
+      }
+    },
+    {
+      "opcode": 109,
+      "handler": "0x1400ca15e",
+      "operation": "load",
+      "width": 1,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "00a5",
+        "expected": "0000",
+        "stack_delta": 6
+      }
+    },
+    {
+      "opcode": 109,
+      "handler": "0x1400ca15e",
+      "operation": "load",
+      "width": 2,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 111,
+      "handler": "0x1400ca273",
+      "operation": "load",
+      "width": 4,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0xffffffff",
+        "actual": "00000000",
+        "expected": "ffffffff",
+        "stack_delta": 4
+      }
+    },
+    {
+      "opcode": 114,
+      "handler": "0x1400ca3bd",
+      "operation": "load",
+      "width": 8,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "0602000000000000",
+        "expected": "0000000000000000",
+        "stack_delta": 0
+      }
+    },
+    {
+      "opcode": 115,
+      "handler": "0x1400ca421",
+      "operation": "load",
+      "width": 8,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "1e1e794800000000",
+        "expected": "0000000000000000",
+        "stack_delta": 0
+      }
+    },
+    {
+      "opcode": 117,
+      "handler": "0x1400ca518",
+      "operation": "load",
+      "width": 1,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0xff",
+        "actual": "0000",
+        "expected": "ff00",
+        "stack_delta": 6
+      }
+    },
+    {
+      "opcode": 117,
+      "handler": "0x1400ca518",
+      "operation": "load",
+      "width": 2,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0xffff",
+        "actual": "0000",
+        "expected": "ffff",
+        "stack_delta": 6
+      }
+    },
+    {
+      "opcode": 120,
+      "handler": "0x1400ca6c2",
+      "operation": "store",
+      "width": 1,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "expected": "00a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "stack_delta": 10
+      }
+    },
+    {
+      "opcode": 120,
+      "handler": "0x1400ca6c2",
+      "operation": "store",
+      "width": 2,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "expected": "0000a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "stack_delta": 10
+      }
+    },
+    {
+      "opcode": 122,
+      "handler": "0x1400ca747",
+      "operation": "load",
+      "width": 1,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0xff",
+        "actual": "0000",
+        "expected": "ff00",
+        "stack_delta": 6
+      }
+    },
+    {
+      "opcode": 122,
+      "handler": "0x1400ca747",
+      "operation": "load",
+      "width": 2,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0xffff",
+        "actual": "0000",
+        "expected": "ffff",
+        "stack_delta": 6
+      }
+    },
+    {
+      "opcode": 123,
+      "handler": "0x1400ca79b",
+      "operation": "load",
+      "width": 1,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "00a5",
+        "expected": "0000",
+        "stack_delta": 6
+      }
+    },
+    {
+      "opcode": 123,
+      "handler": "0x1400ca79b",
+      "operation": "load",
+      "width": 2,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 126,
+      "handler": "0x1400ca927",
+      "operation": "load",
+      "width": 4,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 128,
+      "handler": "0x1400caa40",
+      "operation": "load",
+      "width": 1,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0xff",
+        "actual": "0000",
+        "expected": "ff00",
+        "stack_delta": 6
+      }
+    },
+    {
+      "opcode": 128,
+      "handler": "0x1400caa40",
+      "operation": "load",
+      "width": 2,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0xffff",
+        "actual": "0000",
+        "expected": "ffff",
+        "stack_delta": 6
+      }
+    },
+    {
+      "opcode": 129,
+      "handler": "0x1400caaa8",
+      "operation": "load",
+      "width": 8,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 136,
+      "handler": "0x1400cace0",
+      "operation": "load",
+      "width": 8,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "1e1e794800000000",
+        "expected": "0000000000000000",
+        "stack_delta": 0
+      }
+    },
+    {
+      "opcode": 138,
+      "handler": "0x1400cad6f",
+      "operation": "load",
+      "width": 1,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "00a5",
+        "expected": "0000",
+        "stack_delta": 6
+      }
+    },
+    {
+      "opcode": 138,
+      "handler": "0x1400cad6f",
+      "operation": "load",
+      "width": 2,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 143,
+      "handler": "0x1400caf1d",
+      "operation": "load",
+      "width": 8,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 144,
+      "handler": "0x1400caf4e",
+      "operation": "load",
+      "width": 8,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "0000017000000000",
+        "expected": "0000000000000000",
+        "stack_delta": 0
+      }
+    },
+    {
+      "opcode": 150,
+      "handler": "0x1400cb0e9",
+      "operation": "store",
+      "width": 1,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "expected": "00a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "stack_delta": 10
+      }
+    },
+    {
+      "opcode": 150,
+      "handler": "0x1400cb0e9",
+      "operation": "store",
+      "width": 2,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "expected": "0000a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "stack_delta": 10
+      }
+    },
+    {
+      "opcode": 159,
+      "handler": "0x1400cba43",
+      "operation": "load",
+      "width": 8,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "0000017000000000",
+        "expected": "0000000000000000",
+        "stack_delta": 0
+      }
+    },
+    {
+      "opcode": 165,
+      "handler": "0x1400cbd0a",
+      "operation": "load",
+      "width": 1,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "0008",
+        "expected": "0000",
+        "stack_delta": 6
+      }
+    },
+    {
+      "opcode": 165,
+      "handler": "0x1400cbd0a",
+      "operation": "load",
+      "width": 2,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "0008",
+        "expected": "0000",
+        "stack_delta": 6
+      }
+    },
+    {
+      "opcode": 168,
+      "handler": "0x1400cbe68",
+      "operation": "store",
+      "width": 1,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "expected": "00a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "stack_delta": 10
+      }
+    },
+    {
+      "opcode": 168,
+      "handler": "0x1400cbe68",
+      "operation": "store",
+      "width": 2,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "expected": "0000a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "stack_delta": 10
+      }
+    },
+    {
+      "opcode": 169,
+      "handler": "0x1400cbebe",
+      "operation": "store",
+      "width": 1,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "0000a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "expected": "00a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "stack_delta": 10
+      }
+    },
+    {
+      "opcode": 169,
+      "handler": "0x1400cbebe",
+      "operation": "store",
+      "width": 2,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 173,
+      "handler": "0x1400cc058",
+      "operation": "store",
+      "width": 1,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "0000a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "expected": "00a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "stack_delta": 10
+      }
+    },
+    {
+      "opcode": 173,
+      "handler": "0x1400cc058",
+      "operation": "store",
+      "width": 2,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 174,
+      "handler": "0x1400cc09c",
+      "operation": "store",
+      "width": 8,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 177,
+      "handler": "0x1400cc1ae",
+      "operation": "store",
+      "width": 4,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 178,
+      "handler": "0x1400cc20a",
+      "operation": "load",
+      "width": 1,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 178,
+      "handler": "0x1400cc20a",
+      "operation": "load",
+      "width": 2,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0xffff",
+        "actual": "ff00",
+        "expected": "ffff",
+        "stack_delta": 6
+      }
+    },
+    {
+      "opcode": 183,
+      "handler": "0x1400cc47d",
+      "operation": "store",
+      "width": 4,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 184,
+      "handler": "0x1400cc4ac",
+      "operation": "store",
+      "width": 8,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 186,
+      "handler": "0x1400cc589",
+      "operation": "store",
+      "width": 8,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 187,
+      "handler": "0x1400cc5be",
+      "operation": "load",
+      "width": 8,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 193,
+      "handler": "0x1400cc7db",
+      "operation": "store",
+      "width": 8,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 201,
+      "handler": "0x1400ccc1a",
+      "operation": "load",
+      "width": 4,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0xffffffff",
+        "actual": "00000000",
+        "expected": "ffffffff",
+        "stack_delta": 4
+      }
+    },
+    {
+      "opcode": 214,
+      "handler": "0x1400cd210",
+      "operation": "load",
+      "width": 8,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 216,
+      "handler": "0x1400cd269",
+      "operation": "load",
+      "width": 1,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "00a5",
+        "expected": "0000",
+        "stack_delta": 6
+      }
+    },
+    {
+      "opcode": 216,
+      "handler": "0x1400cd269",
+      "operation": "load",
+      "width": 2,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 218,
+      "handler": "0x1400cd330",
+      "operation": "load",
+      "width": 1,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0xff",
+        "actual": "0000",
+        "expected": "ff00",
+        "stack_delta": 6
+      }
+    },
+    {
+      "opcode": 218,
+      "handler": "0x1400cd330",
+      "operation": "load",
+      "width": 2,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0xffff",
+        "actual": "0000",
+        "expected": "ffff",
+        "stack_delta": 6
+      }
+    },
+    {
+      "opcode": 221,
+      "handler": "0x1400cd4b8",
+      "operation": "load",
+      "width": 8,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "1302000000000000",
+        "expected": "0000000000000000",
+        "stack_delta": 0
+      }
+    },
+    {
+      "opcode": 227,
+      "handler": "0x1400cd7b7",
+      "operation": "load",
+      "width": 8,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "8602000000000000",
+        "expected": "0000000000000000",
+        "stack_delta": 0
+      }
+    },
+    {
+      "opcode": 228,
+      "handler": "0x1400cd833",
+      "operation": "load",
+      "width": 4,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "ffffffff",
+        "expected": "00000000",
+        "stack_delta": 4
+      }
+    },
+    {
+      "opcode": 234,
+      "handler": "0x1400cdab7",
+      "operation": "load",
+      "width": 8,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "0000017000000000",
+        "expected": "0000000000000000",
+        "stack_delta": 0
+      }
+    },
+    {
+      "opcode": 235,
+      "handler": "0x1400cdad8",
+      "operation": "store",
+      "width": 1,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "0000a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "expected": "00a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "stack_delta": 10
+      }
+    },
+    {
+      "opcode": 235,
+      "handler": "0x1400cdad8",
+      "operation": "store",
+      "width": 2,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 236,
+      "handler": "0x1400cdb26",
+      "operation": "store",
+      "width": 4,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 239,
+      "handler": "0x1400cdc6c",
+      "operation": "store",
+      "width": 1,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "0000a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "expected": "00a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "stack_delta": 10
+      }
+    },
+    {
+      "opcode": 239,
+      "handler": "0x1400cdc6c",
+      "operation": "store",
+      "width": 2,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 241,
+      "handler": "0x1400cdcfd",
+      "operation": "store",
+      "width": 1,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "0000a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "expected": "00a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "stack_delta": 10
+      }
+    },
+    {
+      "opcode": 241,
+      "handler": "0x1400cdcfd",
+      "operation": "store",
+      "width": 2,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 242,
+      "handler": "0x1400cdd31",
+      "operation": "store",
+      "width": 1,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "expected": "00a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "stack_delta": 10
+      }
+    },
+    {
+      "opcode": 242,
+      "handler": "0x1400cdd31",
+      "operation": "store",
+      "width": 2,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "expected": "0000a5a5a5a5a5a5a5a5a5a5a5a5a5a5",
+        "stack_delta": 10
+      }
+    },
+    {
+      "opcode": 246,
+      "handler": "0x1400cdf29",
+      "operation": "load",
+      "width": 1,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "00a5",
+        "expected": "0000",
+        "stack_delta": 6
+      }
+    },
+    {
+      "opcode": 246,
+      "handler": "0x1400cdf29",
+      "operation": "load",
+      "width": 2,
+      "passed_32_cases": true,
+      "failure": null
+    }
+  ]
+}

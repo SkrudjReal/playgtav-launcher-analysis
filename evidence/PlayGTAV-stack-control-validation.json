@@ -1,0 +1,74 @@
+{
+  "limitation": "Private concrete stack/control checks; indirect target reachability remains a separate analysis.",
+  "operations": [
+    {
+      "opcode": 79,
+      "operation": "push_virtual_sp",
+      "verified_cases": 32,
+      "jump_decode_keys": []
+    },
+    {
+      "opcode": 132,
+      "operation": "push_virtual_sp",
+      "verified_cases": 32,
+      "jump_decode_keys": []
+    },
+    {
+      "opcode": 167,
+      "operation": "push_virtual_sp",
+      "verified_cases": 32,
+      "jump_decode_keys": []
+    },
+    {
+      "opcode": 194,
+      "operation": "push_virtual_sp",
+      "verified_cases": 32,
+      "jump_decode_keys": []
+    },
+    {
+      "opcode": 145,
+      "operation": "assign_virtual_sp",
+      "verified_cases": 32,
+      "jump_decode_keys": []
+    },
+    {
+      "opcode": 18,
+      "operation": "pop_virtual_ip",
+      "verified_cases": 32,
+      "jump_decode_keys": [
+        "0x71004000",
+        "0x71004008",
+        "0x71004010",
+        "0x71004018",
+        "0x71004020",
+        "0x71004028",
+        "0x71004030",
+        "0x71004038",
+        "0x71004040",
+        "0x71004048",
+        "0x71004050",
+        "0x71004058",
+        "0x71004060",
+        "0x71004068",
+        "0x71004070",
+        "0x71004078",
+        "0x71004080",
+        "0x71004088",
+        "0x71004090",
+        "0x71004098",
+        "0x710040a0",
+        "0x710040a8",
+        "0x710040b0",
+        "0x710040b8",
+        "0x710040c0",
+        "0x710040c8",
+        "0x710040d0",
+        "0x710040d8",
+        "0x710040e0",
+        "0x710040e8",
+        "0x710040f0",
+        "0x710040f8"
+      ]
+    }
+  ]
+}

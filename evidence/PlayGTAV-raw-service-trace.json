@@ -1,0 +1,98 @@
+{
+  "stop": "guest requested exit",
+  "events": [
+    {
+      "rip": "0x14010b2f6",
+      "service": 80,
+      "name": "NtProtectVirtualMemory",
+      "handle": "0xffffffffffffffff",
+      "address": "0x140001000",
+      "length": 187888,
+      "protection": 64
+    },
+    {
+      "rip": "0x14020beb8",
+      "service": 80,
+      "name": "NtProtectVirtualMemory",
+      "handle": "0xffffffffffffffff",
+      "address": "0x14002f000",
+      "length": 79038,
+      "protection": 4
+    },
+    {
+      "rip": "0x1401d960f",
+      "service": 80,
+      "name": "NtProtectVirtualMemory",
+      "handle": "0xffffffffffffffff",
+      "address": "0x140046000",
+      "length": 10224,
+      "protection": 4
+    },
+    {
+      "rip": "0x14010b3db",
+      "service": 80,
+      "name": "NtProtectVirtualMemory",
+      "handle": "0xffffffffffffffff",
+      "address": "0x14004a000",
+      "length": 768242,
+      "protection": 64
+    },
+    {
+      "rip": "0x14010d1ed",
+      "service": 80,
+      "name": "NtProtectVirtualMemory",
+      "handle": "0xffffffffffffffff",
+      "address": "0x140081000",
+      "length": 23096,
+      "protection": 4
+    },
+    {
+      "rip": "0x1401afb06",
+      "service": 80,
+      "name": "NtProtectVirtualMemory",
+      "handle": "0xffffffffffffffff",
+      "address": "0x140001000",
+      "length": 187888,
+      "protection": 32
+    },
+    {
+      "rip": "0x140109b06",
+      "service": 80,
+      "name": "NtProtectVirtualMemory",
+      "handle": "0xffffffffffffffff",
+      "address": "0x14002f000",
+      "length": 79038,
+      "protection": 2
+    },
+    {
+      "rip": "0x14020df56",
+      "service": 80,
+      "name": "NtProtectVirtualMemory",
+      "handle": "0xffffffffffffffff",
+      "address": "0x140046000",
+      "length": 10224,
+      "protection": 2
+    },
+    {
+      "rip": "0x1401facb7",
+      "service": 80,
+      "name": "NtProtectVirtualMemory",
+      "handle": "0xffffffffffffffff",
+      "address": "0x14004a000",
+      "length": 768242,
+      "protection": 32
+    },
+    {
+      "rip": "0x14010b2f6",
+      "service": 80,
+      "name": "NtProtectVirtualMemory",
+      "handle": "0xffffffffffffffff",
+      "address": "0x140081000",
+      "length": 23096,
+      "protection": 4
+    }
+  ],
+  "api_count": 720,
+  "same_apis": true,
+  "scope": "Passive observation using the original private model. No syscall effects modeled or forwarded."
+}

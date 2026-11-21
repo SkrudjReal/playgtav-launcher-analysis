@@ -1,0 +1,1315 @@
+{
+  "opcode": 30,
+  "operation": "call_native_x64",
+  "argc_decoder": [
+    {
+      "op": "xor_key",
+      "bits": 8
+    },
+    {
+      "op": "not",
+      "bits": 8
+    },
+    {
+      "op": "neg",
+      "bits": 8
+    },
+    {
+      "op": "not",
+      "bits": 8
+    },
+    {
+      "op": "sbb",
+      "bits": 8,
+      "value": 0,
+      "carry": 1
+    }
+  ],
+  "input_layout": "target64 at VSP; first four args at +8,+16,+24,+32; args 5+ at +72 onward",
+  "native_abi": "RCX,RDX,R8,R9 plus stack args after 32-byte shadow space, RSP mod16=8 at callee entry",
+  "result_layout": "RAX stored at original VSP + min(argc,4)*8; VSP moved to that result",
+  "preserves": "native RSP, virtual IP after operand, table R9 and rolling key after operand decode, even when modeled callee clobbers volatile registers",
+  "cases": [
+    {
+      "argc": 0,
+      "verified_cases": 4,
+      "encoded_byte": 133
+    },
+    {
+      "argc": 1,
+      "verified_cases": 4,
+      "encoded_byte": 132
+    },
+    {
+      "argc": 2,
+      "verified_cases": 4,
+      "encoded_byte": 131
+    },
+    {
+      "argc": 3,
+      "verified_cases": 4,
+      "encoded_byte": 130
+    },
+    {
+      "argc": 4,
+      "verified_cases": 4,
+      "encoded_byte": 129
+    },
+    {
+      "argc": 5,
+      "verified_cases": 4,
+      "encoded_byte": 128
+    },
+    {
+      "argc": 6,
+      "verified_cases": 4,
+      "encoded_byte": 143
+    },
+    {
+      "argc": 7,
+      "verified_cases": 4,
+      "encoded_byte": 142
+    },
+    {
+      "argc": 8,
+      "verified_cases": 4,
+      "encoded_byte": 141
+    },
+    {
+      "argc": 9,
+      "verified_cases": 4,
+      "encoded_byte": 140
+    },
+    {
+      "argc": 10,
+      "verified_cases": 4,
+      "encoded_byte": 139
+    },
+    {
+      "argc": 11,
+      "verified_cases": 1,
+      "encoded_byte": 138
+    },
+    {
+      "argc": 12,
+      "verified_cases": 1,
+      "encoded_byte": 137
+    },
+    {
+      "argc": 13,
+      "verified_cases": 1,
+      "encoded_byte": 136
+    },
+    {
+      "argc": 14,
+      "verified_cases": 1,
+      "encoded_byte": 151
+    },
+    {
+      "argc": 15,
+      "verified_cases": 1,
+      "encoded_byte": 150
+    },
+    {
+      "argc": 16,
+      "verified_cases": 1,
+      "encoded_byte": 149
+    },
+    {
+      "argc": 17,
+      "verified_cases": 1,
+      "encoded_byte": 148
+    },
+    {
+      "argc": 18,
+      "verified_cases": 1,
+      "encoded_byte": 147
+    },
+    {
+      "argc": 19,
+      "verified_cases": 1,
+      "encoded_byte": 146
+    },
+    {
+      "argc": 20,
+      "verified_cases": 1,
+      "encoded_byte": 145
+    },
+    {
+      "argc": 21,
+      "verified_cases": 1,
+      "encoded_byte": 144
+    },
+    {
+      "argc": 22,
+      "verified_cases": 1,
+      "encoded_byte": 159
+    },
+    {
+      "argc": 23,
+      "verified_cases": 1,
+      "encoded_byte": 158
+    },
+    {
+      "argc": 24,
+      "verified_cases": 1,
+      "encoded_byte": 157
+    },
+    {
+      "argc": 25,
+      "verified_cases": 1,
+      "encoded_byte": 156
+    },
+    {
+      "argc": 26,
+      "verified_cases": 1,
+      "encoded_byte": 155
+    },
+    {
+      "argc": 27,
+      "verified_cases": 1,
+      "encoded_byte": 154
+    },
+    {
+      "argc": 28,
+      "verified_cases": 1,
+      "encoded_byte": 153
+    },
+    {
+      "argc": 29,
+      "verified_cases": 1,
+      "encoded_byte": 152
+    },
+    {
+      "argc": 30,
+      "verified_cases": 1,
+      "encoded_byte": 167
+    },
+    {
+      "argc": 31,
+      "verified_cases": 1,
+      "encoded_byte": 166
+    },
+    {
+      "argc": 32,
+      "verified_cases": 1,
+      "encoded_byte": 165
+    },
+    {
+      "argc": 33,
+      "verified_cases": 1,
+      "encoded_byte": 164
+    },
+    {
+      "argc": 34,
+      "verified_cases": 1,
+      "encoded_byte": 163
+    },
+    {
+      "argc": 35,
+      "verified_cases": 1,
+      "encoded_byte": 162
+    },
+    {
+      "argc": 36,
+      "verified_cases": 1,
+      "encoded_byte": 161
+    },
+    {
+      "argc": 37,
+      "verified_cases": 1,
+      "encoded_byte": 160
+    },
+    {
+      "argc": 38,
+      "verified_cases": 1,
+      "encoded_byte": 175
+    },
+    {
+      "argc": 39,
+      "verified_cases": 1,
+      "encoded_byte": 174
+    },
+    {
+      "argc": 40,
+      "verified_cases": 1,
+      "encoded_byte": 173
+    },
+    {
+      "argc": 41,
+      "verified_cases": 1,
+      "encoded_byte": 172
+    },
+    {
+      "argc": 42,
+      "verified_cases": 1,
+      "encoded_byte": 171
+    },
+    {
+      "argc": 43,
+      "verified_cases": 1,
+      "encoded_byte": 170
+    },
+    {
+      "argc": 44,
+      "verified_cases": 1,
+      "encoded_byte": 169
+    },
+    {
+      "argc": 45,
+      "verified_cases": 1,
+      "encoded_byte": 168
+    },
+    {
+      "argc": 46,
+      "verified_cases": 1,
+      "encoded_byte": 183
+    },
+    {
+      "argc": 47,
+      "verified_cases": 1,
+      "encoded_byte": 182
+    },
+    {
+      "argc": 48,
+      "verified_cases": 1,
+      "encoded_byte": 181
+    },
+    {
+      "argc": 49,
+      "verified_cases": 1,
+      "encoded_byte": 180
+    },
+    {
+      "argc": 50,
+      "verified_cases": 1,
+      "encoded_byte": 179
+    },
+    {
+      "argc": 51,
+      "verified_cases": 1,
+      "encoded_byte": 178
+    },
+    {
+      "argc": 52,
+      "verified_cases": 1,
+      "encoded_byte": 177
+    },
+    {
+      "argc": 53,
+      "verified_cases": 1,
+      "encoded_byte": 176
+    },
+    {
+      "argc": 54,
+      "verified_cases": 1,
+      "encoded_byte": 191
+    },
+    {
+      "argc": 55,
+      "verified_cases": 1,
+      "encoded_byte": 190
+    },
+    {
+      "argc": 56,
+      "verified_cases": 1,
+      "encoded_byte": 189
+    },
+    {
+      "argc": 57,
+      "verified_cases": 1,
+      "encoded_byte": 188
+    },
+    {
+      "argc": 58,
+      "verified_cases": 1,
+      "encoded_byte": 187
+    },
+    {
+      "argc": 59,
+      "verified_cases": 1,
+      "encoded_byte": 186
+    },
+    {
+      "argc": 60,
+      "verified_cases": 1,
+      "encoded_byte": 185
+    },
+    {
+      "argc": 61,
+      "verified_cases": 1,
+      "encoded_byte": 184
+    },
+    {
+      "argc": 62,
+      "verified_cases": 1,
+      "encoded_byte": 199
+    },
+    {
+      "argc": 63,
+      "verified_cases": 1,
+      "encoded_byte": 198
+    },
+    {
+      "argc": 64,
+      "verified_cases": 1,
+      "encoded_byte": 197
+    },
+    {
+      "argc": 65,
+      "verified_cases": 1,
+      "encoded_byte": 196
+    },
+    {
+      "argc": 66,
+      "verified_cases": 1,
+      "encoded_byte": 195
+    },
+    {
+      "argc": 67,
+      "verified_cases": 1,
+      "encoded_byte": 194
+    },
+    {
+      "argc": 68,
+      "verified_cases": 1,
+      "encoded_byte": 193
+    },
+    {
+      "argc": 69,
+      "verified_cases": 1,
+      "encoded_byte": 192
+    },
+    {
+      "argc": 70,
+      "verified_cases": 1,
+      "encoded_byte": 207
+    },
+    {
+      "argc": 71,
+      "verified_cases": 1,
+      "encoded_byte": 206
+    },
+    {
+      "argc": 72,
+      "verified_cases": 1,
+      "encoded_byte": 205
+    },
+    {
+      "argc": 73,
+      "verified_cases": 1,
+      "encoded_byte": 204
+    },
+    {
+      "argc": 74,
+      "verified_cases": 1,
+      "encoded_byte": 203
+    },
+    {
+      "argc": 75,
+      "verified_cases": 1,
+      "encoded_byte": 202
+    },
+    {
+      "argc": 76,
+      "verified_cases": 1,
+      "encoded_byte": 201
+    },
+    {
+      "argc": 77,
+      "verified_cases": 1,
+      "encoded_byte": 200
+    },
+    {
+      "argc": 78,
+      "verified_cases": 1,
+      "encoded_byte": 215
+    },
+    {
+      "argc": 79,
+      "verified_cases": 1,
+      "encoded_byte": 214
+    },
+    {
+      "argc": 80,
+      "verified_cases": 1,
+      "encoded_byte": 213
+    },
+    {
+      "argc": 81,
+      "verified_cases": 1,
+      "encoded_byte": 212
+    },
+    {
+      "argc": 82,
+      "verified_cases": 1,
+      "encoded_byte": 211
+    },
+    {
+      "argc": 83,
+      "verified_cases": 1,
+      "encoded_byte": 210
+    },
+    {
+      "argc": 84,
+      "verified_cases": 1,
+      "encoded_byte": 209
+    },
+    {
+      "argc": 85,
+      "verified_cases": 1,
+      "encoded_byte": 208
+    },
+    {
+      "argc": 86,
+      "verified_cases": 1,
+      "encoded_byte": 223
+    },
+    {
+      "argc": 87,
+      "verified_cases": 1,
+      "encoded_byte": 222
+    },
+    {
+      "argc": 88,
+      "verified_cases": 1,
+      "encoded_byte": 221
+    },
+    {
+      "argc": 89,
+      "verified_cases": 1,
+      "encoded_byte": 220
+    },
+    {
+      "argc": 90,
+      "verified_cases": 1,
+      "encoded_byte": 219
+    },
+    {
+      "argc": 91,
+      "verified_cases": 1,
+      "encoded_byte": 218
+    },
+    {
+      "argc": 92,
+      "verified_cases": 1,
+      "encoded_byte": 217
+    },
+    {
+      "argc": 93,
+      "verified_cases": 1,
+      "encoded_byte": 216
+    },
+    {
+      "argc": 94,
+      "verified_cases": 1,
+      "encoded_byte": 231
+    },
+    {
+      "argc": 95,
+      "verified_cases": 1,
+      "encoded_byte": 230
+    },
+    {
+      "argc": 96,
+      "verified_cases": 1,
+      "encoded_byte": 229
+    },
+    {
+      "argc": 97,
+      "verified_cases": 1,
+      "encoded_byte": 228
+    },
+    {
+      "argc": 98,
+      "verified_cases": 1,
+      "encoded_byte": 227
+    },
+    {
+      "argc": 99,
+      "verified_cases": 1,
+      "encoded_byte": 226
+    },
+    {
+      "argc": 100,
+      "verified_cases": 1,
+      "encoded_byte": 225
+    },
+    {
+      "argc": 101,
+      "verified_cases": 1,
+      "encoded_byte": 224
+    },
+    {
+      "argc": 102,
+      "verified_cases": 1,
+      "encoded_byte": 239
+    },
+    {
+      "argc": 103,
+      "verified_cases": 1,
+      "encoded_byte": 238
+    },
+    {
+      "argc": 104,
+      "verified_cases": 1,
+      "encoded_byte": 237
+    },
+    {
+      "argc": 105,
+      "verified_cases": 1,
+      "encoded_byte": 236
+    },
+    {
+      "argc": 106,
+      "verified_cases": 1,
+      "encoded_byte": 235
+    },
+    {
+      "argc": 107,
+      "verified_cases": 1,
+      "encoded_byte": 234
+    },
+    {
+      "argc": 108,
+      "verified_cases": 1,
+      "encoded_byte": 233
+    },
+    {
+      "argc": 109,
+      "verified_cases": 1,
+      "encoded_byte": 232
+    },
+    {
+      "argc": 110,
+      "verified_cases": 1,
+      "encoded_byte": 247
+    },
+    {
+      "argc": 111,
+      "verified_cases": 1,
+      "encoded_byte": 246
+    },
+    {
+      "argc": 112,
+      "verified_cases": 1,
+      "encoded_byte": 245
+    },
+    {
+      "argc": 113,
+      "verified_cases": 1,
+      "encoded_byte": 244
+    },
+    {
+      "argc": 114,
+      "verified_cases": 1,
+      "encoded_byte": 243
+    },
+    {
+      "argc": 115,
+      "verified_cases": 1,
+      "encoded_byte": 242
+    },
+    {
+      "argc": 116,
+      "verified_cases": 1,
+      "encoded_byte": 241
+    },
+    {
+      "argc": 117,
+      "verified_cases": 1,
+      "encoded_byte": 240
+    },
+    {
+      "argc": 118,
+      "verified_cases": 1,
+      "encoded_byte": 255
+    },
+    {
+      "argc": 119,
+      "verified_cases": 1,
+      "encoded_byte": 254
+    },
+    {
+      "argc": 120,
+      "verified_cases": 1,
+      "encoded_byte": 253
+    },
+    {
+      "argc": 121,
+      "verified_cases": 1,
+      "encoded_byte": 252
+    },
+    {
+      "argc": 122,
+      "verified_cases": 1,
+      "encoded_byte": 251
+    },
+    {
+      "argc": 123,
+      "verified_cases": 1,
+      "encoded_byte": 250
+    },
+    {
+      "argc": 124,
+      "verified_cases": 1,
+      "encoded_byte": 249
+    },
+    {
+      "argc": 125,
+      "verified_cases": 1,
+      "encoded_byte": 248
+    },
+    {
+      "argc": 126,
+      "verified_cases": 1,
+      "encoded_byte": 7
+    },
+    {
+      "argc": 127,
+      "verified_cases": 1,
+      "encoded_byte": 6
+    },
+    {
+      "argc": 128,
+      "verified_cases": 1,
+      "encoded_byte": 5
+    },
+    {
+      "argc": 129,
+      "verified_cases": 1,
+      "encoded_byte": 4
+    },
+    {
+      "argc": 130,
+      "verified_cases": 1,
+      "encoded_byte": 3
+    },
+    {
+      "argc": 131,
+      "verified_cases": 1,
+      "encoded_byte": 2
+    },
+    {
+      "argc": 132,
+      "verified_cases": 1,
+      "encoded_byte": 1
+    },
+    {
+      "argc": 133,
+      "verified_cases": 1,
+      "encoded_byte": 0
+    },
+    {
+      "argc": 134,
+      "verified_cases": 1,
+      "encoded_byte": 15
+    },
+    {
+      "argc": 135,
+      "verified_cases": 1,
+      "encoded_byte": 14
+    },
+    {
+      "argc": 136,
+      "verified_cases": 1,
+      "encoded_byte": 13
+    },
+    {
+      "argc": 137,
+      "verified_cases": 1,
+      "encoded_byte": 12
+    },
+    {
+      "argc": 138,
+      "verified_cases": 1,
+      "encoded_byte": 11
+    },
+    {
+      "argc": 139,
+      "verified_cases": 1,
+      "encoded_byte": 10
+    },
+    {
+      "argc": 140,
+      "verified_cases": 1,
+      "encoded_byte": 9
+    },
+    {
+      "argc": 141,
+      "verified_cases": 1,
+      "encoded_byte": 8
+    },
+    {
+      "argc": 142,
+      "verified_cases": 1,
+      "encoded_byte": 23
+    },
+    {
+      "argc": 143,
+      "verified_cases": 1,
+      "encoded_byte": 22
+    },
+    {
+      "argc": 144,
+      "verified_cases": 1,
+      "encoded_byte": 21
+    },
+    {
+      "argc": 145,
+      "verified_cases": 1,
+      "encoded_byte": 20
+    },
+    {
+      "argc": 146,
+      "verified_cases": 1,
+      "encoded_byte": 19
+    },
+    {
+      "argc": 147,
+      "verified_cases": 1,
+      "encoded_byte": 18
+    },
+    {
+      "argc": 148,
+      "verified_cases": 1,
+      "encoded_byte": 17
+    },
+    {
+      "argc": 149,
+      "verified_cases": 1,
+      "encoded_byte": 16
+    },
+    {
+      "argc": 150,
+      "verified_cases": 1,
+      "encoded_byte": 31
+    },
+    {
+      "argc": 151,
+      "verified_cases": 1,
+      "encoded_byte": 30
+    },
+    {
+      "argc": 152,
+      "verified_cases": 1,
+      "encoded_byte": 29
+    },
+    {
+      "argc": 153,
+      "verified_cases": 1,
+      "encoded_byte": 28
+    },
+    {
+      "argc": 154,
+      "verified_cases": 1,
+      "encoded_byte": 27
+    },
+    {
+      "argc": 155,
+      "verified_cases": 1,
+      "encoded_byte": 26
+    },
+    {
+      "argc": 156,
+      "verified_cases": 1,
+      "encoded_byte": 25
+    },
+    {
+      "argc": 157,
+      "verified_cases": 1,
+      "encoded_byte": 24
+    },
+    {
+      "argc": 158,
+      "verified_cases": 1,
+      "encoded_byte": 39
+    },
+    {
+      "argc": 159,
+      "verified_cases": 1,
+      "encoded_byte": 38
+    },
+    {
+      "argc": 160,
+      "verified_cases": 1,
+      "encoded_byte": 37
+    },
+    {
+      "argc": 161,
+      "verified_cases": 1,
+      "encoded_byte": 36
+    },
+    {
+      "argc": 162,
+      "verified_cases": 1,
+      "encoded_byte": 35
+    },
+    {
+      "argc": 163,
+      "verified_cases": 1,
+      "encoded_byte": 34
+    },
+    {
+      "argc": 164,
+      "verified_cases": 1,
+      "encoded_byte": 33
+    },
+    {
+      "argc": 165,
+      "verified_cases": 1,
+      "encoded_byte": 32
+    },
+    {
+      "argc": 166,
+      "verified_cases": 1,
+      "encoded_byte": 47
+    },
+    {
+      "argc": 167,
+      "verified_cases": 1,
+      "encoded_byte": 46
+    },
+    {
+      "argc": 168,
+      "verified_cases": 1,
+      "encoded_byte": 45
+    },
+    {
+      "argc": 169,
+      "verified_cases": 1,
+      "encoded_byte": 44
+    },
+    {
+      "argc": 170,
+      "verified_cases": 1,
+      "encoded_byte": 43
+    },
+    {
+      "argc": 171,
+      "verified_cases": 1,
+      "encoded_byte": 42
+    },
+    {
+      "argc": 172,
+      "verified_cases": 1,
+      "encoded_byte": 41
+    },
+    {
+      "argc": 173,
+      "verified_cases": 1,
+      "encoded_byte": 40
+    },
+    {
+      "argc": 174,
+      "verified_cases": 1,
+      "encoded_byte": 55
+    },
+    {
+      "argc": 175,
+      "verified_cases": 1,
+      "encoded_byte": 54
+    },
+    {
+      "argc": 176,
+      "verified_cases": 1,
+      "encoded_byte": 53
+    },
+    {
+      "argc": 177,
+      "verified_cases": 1,
+      "encoded_byte": 52
+    },
+    {
+      "argc": 178,
+      "verified_cases": 1,
+      "encoded_byte": 51
+    },
+    {
+      "argc": 179,
+      "verified_cases": 1,
+      "encoded_byte": 50
+    },
+    {
+      "argc": 180,
+      "verified_cases": 1,
+      "encoded_byte": 49
+    },
+    {
+      "argc": 181,
+      "verified_cases": 1,
+      "encoded_byte": 48
+    },
+    {
+      "argc": 182,
+      "verified_cases": 1,
+      "encoded_byte": 63
+    },
+    {
+      "argc": 183,
+      "verified_cases": 1,
+      "encoded_byte": 62
+    },
+    {
+      "argc": 184,
+      "verified_cases": 1,
+      "encoded_byte": 61
+    },
+    {
+      "argc": 185,
+      "verified_cases": 1,
+      "encoded_byte": 60
+    },
+    {
+      "argc": 186,
+      "verified_cases": 1,
+      "encoded_byte": 59
+    },
+    {
+      "argc": 187,
+      "verified_cases": 1,
+      "encoded_byte": 58
+    },
+    {
+      "argc": 188,
+      "verified_cases": 1,
+      "encoded_byte": 57
+    },
+    {
+      "argc": 189,
+      "verified_cases": 1,
+      "encoded_byte": 56
+    },
+    {
+      "argc": 190,
+      "verified_cases": 1,
+      "encoded_byte": 71
+    },
+    {
+      "argc": 191,
+      "verified_cases": 1,
+      "encoded_byte": 70
+    },
+    {
+      "argc": 192,
+      "verified_cases": 1,
+      "encoded_byte": 69
+    },
+    {
+      "argc": 193,
+      "verified_cases": 1,
+      "encoded_byte": 68
+    },
+    {
+      "argc": 194,
+      "verified_cases": 1,
+      "encoded_byte": 67
+    },
+    {
+      "argc": 195,
+      "verified_cases": 1,
+      "encoded_byte": 66
+    },
+    {
+      "argc": 196,
+      "verified_cases": 1,
+      "encoded_byte": 65
+    },
+    {
+      "argc": 197,
+      "verified_cases": 1,
+      "encoded_byte": 64
+    },
+    {
+      "argc": 198,
+      "verified_cases": 1,
+      "encoded_byte": 79
+    },
+    {
+      "argc": 199,
+      "verified_cases": 1,
+      "encoded_byte": 78
+    },
+    {
+      "argc": 200,
+      "verified_cases": 1,
+      "encoded_byte": 77
+    },
+    {
+      "argc": 201,
+      "verified_cases": 1,
+      "encoded_byte": 76
+    },
+    {
+      "argc": 202,
+      "verified_cases": 1,
+      "encoded_byte": 75
+    },
+    {
+      "argc": 203,
+      "verified_cases": 1,
+      "encoded_byte": 74
+    },
+    {
+      "argc": 204,
+      "verified_cases": 1,
+      "encoded_byte": 73
+    },
+    {
+      "argc": 205,
+      "verified_cases": 1,
+      "encoded_byte": 72
+    },
+    {
+      "argc": 206,
+      "verified_cases": 1,
+      "encoded_byte": 87
+    },
+    {
+      "argc": 207,
+      "verified_cases": 1,
+      "encoded_byte": 86
+    },
+    {
+      "argc": 208,
+      "verified_cases": 1,
+      "encoded_byte": 85
+    },
+    {
+      "argc": 209,
+      "verified_cases": 1,
+      "encoded_byte": 84
+    },
+    {
+      "argc": 210,
+      "verified_cases": 1,
+      "encoded_byte": 83
+    },
+    {
+      "argc": 211,
+      "verified_cases": 1,
+      "encoded_byte": 82
+    },
+    {
+      "argc": 212,
+      "verified_cases": 1,
+      "encoded_byte": 81
+    },
+    {
+      "argc": 213,
+      "verified_cases": 1,
+      "encoded_byte": 80
+    },
+    {
+      "argc": 214,
+      "verified_cases": 1,
+      "encoded_byte": 95
+    },
+    {
+      "argc": 215,
+      "verified_cases": 1,
+      "encoded_byte": 94
+    },
+    {
+      "argc": 216,
+      "verified_cases": 1,
+      "encoded_byte": 93
+    },
+    {
+      "argc": 217,
+      "verified_cases": 1,
+      "encoded_byte": 92
+    },
+    {
+      "argc": 218,
+      "verified_cases": 1,
+      "encoded_byte": 91
+    },
+    {
+      "argc": 219,
+      "verified_cases": 1,
+      "encoded_byte": 90
+    },
+    {
+      "argc": 220,
+      "verified_cases": 1,
+      "encoded_byte": 89
+    },
+    {
+      "argc": 221,
+      "verified_cases": 1,
+      "encoded_byte": 88
+    },
+    {
+      "argc": 222,
+      "verified_cases": 1,
+      "encoded_byte": 103
+    },
+    {
+      "argc": 223,
+      "verified_cases": 1,
+      "encoded_byte": 102
+    },
+    {
+      "argc": 224,
+      "verified_cases": 1,
+      "encoded_byte": 101
+    },
+    {
+      "argc": 225,
+      "verified_cases": 1,
+      "encoded_byte": 100
+    },
+    {
+      "argc": 226,
+      "verified_cases": 1,
+      "encoded_byte": 99
+    },
+    {
+      "argc": 227,
+      "verified_cases": 1,
+      "encoded_byte": 98
+    },
+    {
+      "argc": 228,
+      "verified_cases": 1,
+      "encoded_byte": 97
+    },
+    {
+      "argc": 229,
+      "verified_cases": 1,
+      "encoded_byte": 96
+    },
+    {
+      "argc": 230,
+      "verified_cases": 1,
+      "encoded_byte": 111
+    },
+    {
+      "argc": 231,
+      "verified_cases": 1,
+      "encoded_byte": 110
+    },
+    {
+      "argc": 232,
+      "verified_cases": 1,
+      "encoded_byte": 109
+    },
+    {
+      "argc": 233,
+      "verified_cases": 1,
+      "encoded_byte": 108
+    },
+    {
+      "argc": 234,
+      "verified_cases": 1,
+      "encoded_byte": 107
+    },
+    {
+      "argc": 235,
+      "verified_cases": 1,
+      "encoded_byte": 106
+    },
+    {
+      "argc": 236,
+      "verified_cases": 1,
+      "encoded_byte": 105
+    },
+    {
+      "argc": 237,
+      "verified_cases": 1,
+      "encoded_byte": 104
+    },
+    {
+      "argc": 238,
+      "verified_cases": 1,
+      "encoded_byte": 119
+    },
+    {
+      "argc": 239,
+      "verified_cases": 1,
+      "encoded_byte": 118
+    },
+    {
+      "argc": 240,
+      "verified_cases": 1,
+      "encoded_byte": 117
+    },
+    {
+      "argc": 241,
+      "verified_cases": 1,
+      "encoded_byte": 116
+    },
+    {
+      "argc": 242,
+      "verified_cases": 1,
+      "encoded_byte": 115
+    },
+    {
+      "argc": 243,
+      "verified_cases": 1,
+      "encoded_byte": 114
+    },
+    {
+      "argc": 244,
+      "verified_cases": 1,
+      "encoded_byte": 113
+    },
+    {
+      "argc": 245,
+      "verified_cases": 1,
+      "encoded_byte": 112
+    },
+    {
+      "argc": 246,
+      "verified_cases": 1,
+      "encoded_byte": 127
+    },
+    {
+      "argc": 247,
+      "verified_cases": 1,
+      "encoded_byte": 126
+    },
+    {
+      "argc": 248,
+      "verified_cases": 1,
+      "encoded_byte": 125
+    },
+    {
+      "argc": 249,
+      "verified_cases": 1,
+      "encoded_byte": 124
+    },
+    {
+      "argc": 250,
+      "verified_cases": 1,
+      "encoded_byte": 123
+    },
+    {
+      "argc": 251,
+      "verified_cases": 1,
+      "encoded_byte": 122
+    },
+    {
+      "argc": 252,
+      "verified_cases": 1,
+      "encoded_byte": 121
+    },
+    {
+      "argc": 253,
+      "verified_cases": 1,
+      "encoded_byte": 120
+    },
+    {
+      "argc": 254,
+      "verified_cases": 1,
+      "encoded_byte": 135
+    },
+    {
+      "argc": 255,
+      "verified_cases": 1,
+      "encoded_byte": 134
+    }
+  ],
+  "limitation": "Controlled guest-only callee substituted; no host function invoked. All decoded argument counts 0..255 tested; arbitrary target behavior remains outside this test."
+}

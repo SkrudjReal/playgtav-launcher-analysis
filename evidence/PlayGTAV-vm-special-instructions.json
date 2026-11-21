@@ -1,0 +1,8166 @@
+[
+  {
+    "opcode": 0,
+    "handler": "0x1401a4396",
+    "sites": [
+      {
+        "address": "0x1401a43b5",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a43ba"
+      },
+      {
+        "address": "0x1401a43c3",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a43c8"
+      },
+      {
+        "address": "0x1401a43e3",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a43e8"
+      },
+      {
+        "address": "0x1401a441f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4424"
+      },
+      {
+        "address": "0x1401a4515",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a451a"
+      },
+      {
+        "address": "0x1401a453a",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a453f"
+      },
+      {
+        "address": "0x1401a4548",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a454d"
+      },
+      {
+        "address": "0x1401a4579",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a457e"
+      },
+      {
+        "address": "0x1401a45c4",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a45c9"
+      },
+      {
+        "address": "0x1401a45e5",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a45ea"
+      },
+      {
+        "address": "0x1401a4600",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4605"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 1,
+    "handler": "0x1401a4bed",
+    "sites": [
+      {
+        "address": "0x1401a4c1c",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4c21"
+      },
+      {
+        "address": "0x1401a4c26",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4c2b"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 2,
+    "handler": "0x1401a52fa",
+    "sites": [
+      {
+        "address": "0x1401a5325",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a532a"
+      },
+      {
+        "address": "0x1401a5337",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a533c"
+      },
+      {
+        "address": "0x1401a533c",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5341"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 3,
+    "handler": "0x1401a41db",
+    "sites": [
+      {
+        "address": "0x1401a41f3",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a41f8"
+      },
+      {
+        "address": "0x1401a420d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4212"
+      },
+      {
+        "address": "0x1401a4218",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a421d"
+      },
+      {
+        "address": "0x1401a424a",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a424f"
+      },
+      {
+        "address": "0x1401a4279",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a427e"
+      },
+      {
+        "address": "0x1401a427e",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4283"
+      },
+      {
+        "address": "0x1401a428c",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4291"
+      },
+      {
+        "address": "0x1401a42d4",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a42d9"
+      },
+      {
+        "address": "0x1401a42e0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a42e5"
+      },
+      {
+        "address": "0x1401a4324",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4329"
+      },
+      {
+        "address": "0x1401a433b",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4340"
+      },
+      {
+        "address": "0x1401a4340",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4345"
+      },
+      {
+        "address": "0x1401a4345",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a434a"
+      },
+      {
+        "address": "0x1401a436e",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4373"
+      },
+      {
+        "address": "0x1401a43b5",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a43ba"
+      },
+      {
+        "address": "0x1401a43c3",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a43c8"
+      },
+      {
+        "address": "0x1401a43e3",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a43e8"
+      },
+      {
+        "address": "0x1401a441f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4424"
+      },
+      {
+        "address": "0x1401a4515",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a451a"
+      },
+      {
+        "address": "0x1401a453a",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a453f"
+      },
+      {
+        "address": "0x1401a4548",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a454d"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 4,
+    "handler": "0x1401a48aa",
+    "sites": [
+      {
+        "address": "0x1401a48cb",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a48d0"
+      },
+      {
+        "address": "0x1401a48d0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a48d5"
+      },
+      {
+        "address": "0x1401a48d5",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a48da"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 5,
+    "handler": "0x1401a4aff",
+    "sites": [
+      {
+        "address": "0x1401a4b07",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4b0c"
+      },
+      {
+        "address": "0x1401a4b27",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4b2c"
+      },
+      {
+        "address": "0x1401a4b2f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4b34"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 7,
+    "handler": "0x1401a4b27",
+    "sites": [
+      {
+        "address": "0x1401a4b27",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4b2c"
+      },
+      {
+        "address": "0x1401a4b2f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4b34"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 8,
+    "handler": "0x1401a3f79",
+    "sites": [
+      {
+        "address": "0x1401a3fc3",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3fc8"
+      },
+      {
+        "address": "0x1401a3fe4",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3fe9"
+      },
+      {
+        "address": "0x1401a403d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4042"
+      },
+      {
+        "address": "0x1401a405c",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4061"
+      },
+      {
+        "address": "0x1401a40b1",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a40b6"
+      },
+      {
+        "address": "0x1401a40be",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a40c3"
+      },
+      {
+        "address": "0x1401a4146",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a414b"
+      },
+      {
+        "address": "0x1401a416d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4172"
+      },
+      {
+        "address": "0x1401a41b4",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a41b9"
+      },
+      {
+        "address": "0x1401a41c0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a41c5"
+      },
+      {
+        "address": "0x1401a41c5",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a41ca"
+      },
+      {
+        "address": "0x1401a41f3",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a41f8"
+      },
+      {
+        "address": "0x1401a420d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4212"
+      },
+      {
+        "address": "0x1401a4218",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a421d"
+      },
+      {
+        "address": "0x1401a424a",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a424f"
+      },
+      {
+        "address": "0x1401a4279",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a427e"
+      },
+      {
+        "address": "0x1401a427e",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4283"
+      },
+      {
+        "address": "0x1401a428c",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4291"
+      },
+      {
+        "address": "0x1401a42d4",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a42d9"
+      },
+      {
+        "address": "0x1401a42e0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a42e5"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 9,
+    "handler": "0x1401a347d",
+    "sites": [
+      {
+        "address": "0x1401a35fb",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3600"
+      },
+      {
+        "address": "0x1401a3617",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a361c"
+      },
+      {
+        "address": "0x1401a36be",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a36c3"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 10,
+    "handler": "0x1401a4f97",
+    "sites": [
+      {
+        "address": "0x1401a4fb2",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4fb7"
+      },
+      {
+        "address": "0x1401a4fd5",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4fda"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 11,
+    "handler": "0x1401a471b",
+    "sites": [
+      {
+        "address": "0x1401a4737",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a473c"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 12,
+    "handler": "0x1401a4c3b",
+    "sites": [
+      {
+        "address": "0x1401a4c66",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4c6b"
+      },
+      {
+        "address": "0x1401a4c7b",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4c80"
+      },
+      {
+        "address": "0x1401a4c80",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4c85"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 13,
+    "handler": "0x1401a3d77",
+    "sites": [
+      {
+        "address": "0x1401a3dd6",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3ddb"
+      },
+      {
+        "address": "0x1401a3e3b",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3e40"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 14,
+    "handler": "0x1401a4a6d",
+    "sites": [
+      {
+        "address": "0x1401a4a70",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4a75"
+      },
+      {
+        "address": "0x1401a4a8d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4a92"
+      },
+      {
+        "address": "0x1401a4ab3",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4ab8"
+      },
+      {
+        "address": "0x1401a4ac1",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4ac6"
+      },
+      {
+        "address": "0x1401a4ad8",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4add"
+      },
+      {
+        "address": "0x1401a4b07",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4b0c"
+      },
+      {
+        "address": "0x1401a4b27",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4b2c"
+      },
+      {
+        "address": "0x1401a4b2f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4b34"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 16,
+    "handler": "0x1401a3cd5",
+    "sites": [
+      {
+        "address": "0x1401a3d18",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3d1d"
+      },
+      {
+        "address": "0x1401a3dd6",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3ddb"
+      },
+      {
+        "address": "0x1401a3e3b",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3e40"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 18,
+    "handler": "0x1401a65f4",
+    "sites": [
+      {
+        "address": "0x1401a6610",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6615"
+      },
+      {
+        "address": "0x1401a6674",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6679"
+      },
+      {
+        "address": "0x1401a667e",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6683"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 19,
+    "handler": "0x1401a36cd",
+    "sites": [
+      {
+        "address": "0x1401a37de",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a37e3"
+      },
+      {
+        "address": "0x1401a3832",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3837"
+      },
+      {
+        "address": "0x1401a39b8",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a39bd"
+      },
+      {
+        "address": "0x1401a39d2",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a39d7"
+      },
+      {
+        "address": "0x1401a39d7",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a39dc"
+      },
+      {
+        "address": "0x1401a39de",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a39e3"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 20,
+    "handler": "0x1401a5352",
+    "sites": [
+      {
+        "address": "0x1401a536d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5372"
+      },
+      {
+        "address": "0x1401a5372",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5377"
+      },
+      {
+        "address": "0x1401a538f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5394"
+      },
+      {
+        "address": "0x1401a5394",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5399"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 21,
+    "handler": "0x1401a60cd",
+    "sites": [
+      {
+        "address": "0x1401a60d2",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a60d7"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 22,
+    "handler": "0x1401a3764",
+    "sites": [
+      {
+        "address": "0x1401a37de",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a37e3"
+      },
+      {
+        "address": "0x1401a3832",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3837"
+      },
+      {
+        "address": "0x1401a39b8",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a39bd"
+      },
+      {
+        "address": "0x1401a39d2",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a39d7"
+      },
+      {
+        "address": "0x1401a39d7",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a39dc"
+      },
+      {
+        "address": "0x1401a39de",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a39e3"
+      },
+      {
+        "address": "0x1401a3a1f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3a24"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 23,
+    "handler": "0x1401a47d1",
+    "sites": [
+      {
+        "address": "0x1401a47ea",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a47ef"
+      },
+      {
+        "address": "0x1401a47f2",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a47f7"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 24,
+    "handler": "0x1401a4660",
+    "sites": [
+      {
+        "address": "0x1401a467c",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4681"
+      },
+      {
+        "address": "0x1401a468b",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4690"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 25,
+    "handler": "0x1401a3be8",
+    "sites": [
+      {
+        "address": "0x1401a3c0e",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3c13"
+      },
+      {
+        "address": "0x1401a3c86",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3c8b"
+      },
+      {
+        "address": "0x1401a3d18",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3d1d"
+      },
+      {
+        "address": "0x1401a3dd6",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3ddb"
+      },
+      {
+        "address": "0x1401a3e3b",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3e40"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 26,
+    "handler": "0x1401a52b8",
+    "sites": [
+      {
+        "address": "0x1401a52e2",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a52e7"
+      },
+      {
+        "address": "0x1401a52e7",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a52ec"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 27,
+    "handler": "0x1401a5052",
+    "sites": [
+      {
+        "address": "0x1401a50b5",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a50ba"
+      },
+      {
+        "address": "0x1401a50c6",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a50cb"
+      },
+      {
+        "address": "0x1401a5112",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5117"
+      },
+      {
+        "address": "0x1401a5117",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a511c"
+      },
+      {
+        "address": "0x1401a5125",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a512a"
+      },
+      {
+        "address": "0x1401a513c",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5141"
+      },
+      {
+        "address": "0x1401a5177",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a517c"
+      },
+      {
+        "address": "0x1401a517c",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5181"
+      },
+      {
+        "address": "0x1401a51b8",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a51bd"
+      },
+      {
+        "address": "0x1401a5247",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a524c"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 28,
+    "handler": "0x1401a475e",
+    "sites": [
+      {
+        "address": "0x1401a476e",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4773"
+      },
+      {
+        "address": "0x1401a478f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4794"
+      },
+      {
+        "address": "0x1401a4799",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a479e"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 29,
+    "handler": "0x1401a3ab2",
+    "sites": [
+      {
+        "address": "0x1401a3b6e",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3b73"
+      },
+      {
+        "address": "0x1401a3b73",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3b78"
+      },
+      {
+        "address": "0x1401a3b7b",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3b80"
+      },
+      {
+        "address": "0x1401a3bb4",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3bb9"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 30,
+    "handler": "0x1401a5dc9",
+    "sites": [
+      {
+        "address": "0x1401a5ebc",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5ec1"
+      },
+      {
+        "address": "0x1401a5ef6",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5efb"
+      },
+      {
+        "address": "0x1401a5efd",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5f02"
+      },
+      {
+        "address": "0x1401a5f07",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5f0c"
+      },
+      {
+        "address": "0x1401a5f1c",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5f21"
+      },
+      {
+        "address": "0x1401a5f54",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5f59"
+      },
+      {
+        "address": "0x1401a5f68",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5f6d"
+      },
+      {
+        "address": "0x1401a5fb9",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5fbe"
+      },
+      {
+        "address": "0x1401a5fcc",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5fd1"
+      },
+      {
+        "address": "0x1401a5fe0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5fe5"
+      },
+      {
+        "address": "0x1401a5ff0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5ff5"
+      },
+      {
+        "address": "0x1401a6000",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6005"
+      },
+      {
+        "address": "0x1401a601f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6024"
+      },
+      {
+        "address": "0x1401a6043",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6048"
+      },
+      {
+        "address": "0x1401a6057",
+        "bytes": "ffd0",
+        "mnemonic": "call",
+        "operands": "rax"
+      },
+      {
+        "address": "0x1401a6080",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6085"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 31,
+    "handler": "0x1401a4024",
+    "sites": [
+      {
+        "address": "0x1401a403d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4042"
+      },
+      {
+        "address": "0x1401a405c",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4061"
+      },
+      {
+        "address": "0x1401a40b1",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a40b6"
+      },
+      {
+        "address": "0x1401a40be",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a40c3"
+      },
+      {
+        "address": "0x1401a4146",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a414b"
+      },
+      {
+        "address": "0x1401a416d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4172"
+      },
+      {
+        "address": "0x1401a41b4",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a41b9"
+      },
+      {
+        "address": "0x1401a41c0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a41c5"
+      },
+      {
+        "address": "0x1401a41c5",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a41ca"
+      },
+      {
+        "address": "0x1401a41f3",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a41f8"
+      },
+      {
+        "address": "0x1401a420d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4212"
+      },
+      {
+        "address": "0x1401a4218",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a421d"
+      },
+      {
+        "address": "0x1401a424a",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a424f"
+      },
+      {
+        "address": "0x1401a4279",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a427e"
+      },
+      {
+        "address": "0x1401a427e",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4283"
+      },
+      {
+        "address": "0x1401a428c",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4291"
+      },
+      {
+        "address": "0x1401a42d4",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a42d9"
+      },
+      {
+        "address": "0x1401a42e0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a42e5"
+      },
+      {
+        "address": "0x1401a4324",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4329"
+      },
+      {
+        "address": "0x1401a433b",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4340"
+      },
+      {
+        "address": "0x1401a4340",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4345"
+      },
+      {
+        "address": "0x1401a4345",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a434a"
+      },
+      {
+        "address": "0x1401a436e",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4373"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 32,
+    "handler": "0x1401a5535",
+    "sites": [
+      {
+        "address": "0x1401a5580",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5585"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 33,
+    "handler": "0x1401a57fe",
+    "sites": [
+      {
+        "address": "0x1401a5823",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5828"
+      },
+      {
+        "address": "0x1401a5851",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5856"
+      },
+      {
+        "address": "0x1401a5856",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a585b"
+      },
+      {
+        "address": "0x1401a58a6",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a58ab"
+      },
+      {
+        "address": "0x1401a58b3",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a58b8"
+      },
+      {
+        "address": "0x1401a58b8",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a58bd"
+      },
+      {
+        "address": "0x1401a58cd",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a58d2"
+      },
+      {
+        "address": "0x1401a5913",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5918"
+      },
+      {
+        "address": "0x1401a5972",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5977"
+      },
+      {
+        "address": "0x1401a5977",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a597c"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 34,
+    "handler": "0x1401a574c",
+    "sites": [
+      {
+        "address": "0x1401a5771",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5776"
+      },
+      {
+        "address": "0x1401a5781",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5786"
+      },
+      {
+        "address": "0x1401a578b",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5790"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 35,
+    "handler": "0x1401a51dd",
+    "sites": [
+      {
+        "address": "0x1401a5247",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a524c"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 36,
+    "handler": "0x1401a5afe",
+    "sites": [
+      {
+        "address": "0x1401a5b03",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5b08"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 37,
+    "handler": "0x1401a45d3",
+    "sites": [
+      {
+        "address": "0x1401a45e5",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a45ea"
+      },
+      {
+        "address": "0x1401a4600",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4605"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 38,
+    "handler": "0x1401a50d5",
+    "sites": [
+      {
+        "address": "0x1401a5112",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5117"
+      },
+      {
+        "address": "0x1401a5117",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a511c"
+      },
+      {
+        "address": "0x1401a5125",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a512a"
+      },
+      {
+        "address": "0x1401a513c",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5141"
+      },
+      {
+        "address": "0x1401a5177",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a517c"
+      },
+      {
+        "address": "0x1401a517c",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5181"
+      },
+      {
+        "address": "0x1401a51b8",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a51bd"
+      },
+      {
+        "address": "0x1401a5247",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a524c"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 39,
+    "handler": "0x1401a40cd",
+    "sites": [
+      {
+        "address": "0x1401a4146",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a414b"
+      },
+      {
+        "address": "0x1401a416d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4172"
+      },
+      {
+        "address": "0x1401a41b4",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a41b9"
+      },
+      {
+        "address": "0x1401a41c0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a41c5"
+      },
+      {
+        "address": "0x1401a41c5",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a41ca"
+      },
+      {
+        "address": "0x1401a41f3",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a41f8"
+      },
+      {
+        "address": "0x1401a420d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4212"
+      },
+      {
+        "address": "0x1401a4218",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a421d"
+      },
+      {
+        "address": "0x1401a424a",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a424f"
+      },
+      {
+        "address": "0x1401a4279",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a427e"
+      },
+      {
+        "address": "0x1401a427e",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4283"
+      },
+      {
+        "address": "0x1401a428c",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4291"
+      },
+      {
+        "address": "0x1401a42d4",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a42d9"
+      },
+      {
+        "address": "0x1401a42e0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a42e5"
+      },
+      {
+        "address": "0x1401a4324",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4329"
+      },
+      {
+        "address": "0x1401a433b",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4340"
+      },
+      {
+        "address": "0x1401a4340",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4345"
+      },
+      {
+        "address": "0x1401a4345",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a434a"
+      },
+      {
+        "address": "0x1401a436e",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4373"
+      },
+      {
+        "address": "0x1401a43b5",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a43ba"
+      },
+      {
+        "address": "0x1401a43c3",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a43c8"
+      },
+      {
+        "address": "0x1401a43e3",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a43e8"
+      },
+      {
+        "address": "0x1401a441f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4424"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 40,
+    "handler": "0x1401a5865",
+    "sites": [
+      {
+        "address": "0x1401a58a6",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a58ab"
+      },
+      {
+        "address": "0x1401a58b3",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a58b8"
+      },
+      {
+        "address": "0x1401a58b8",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a58bd"
+      },
+      {
+        "address": "0x1401a58cd",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a58d2"
+      },
+      {
+        "address": "0x1401a5913",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5918"
+      },
+      {
+        "address": "0x1401a5972",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5977"
+      },
+      {
+        "address": "0x1401a5977",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a597c"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 41,
+    "handler": "0x1401a4da3",
+    "sites": [
+      {
+        "address": "0x1401a4dfe",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4e03"
+      },
+      {
+        "address": "0x1401a4e0f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4e14"
+      },
+      {
+        "address": "0x1401a4e19",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4e1e"
+      },
+      {
+        "address": "0x1401a4e1e",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4e23"
+      },
+      {
+        "address": "0x1401a4e2f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4e34"
+      },
+      {
+        "address": "0x1401a4ea7",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4eac"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 42,
+    "handler": "0x1401a5659",
+    "sites": [
+      {
+        "address": "0x1401a5677",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a567c"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 44,
+    "handler": "0x1401a5a2d",
+    "sites": [
+      {
+        "address": "0x1401a5a54",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5a59"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 45,
+    "handler": "0x1401a42f2",
+    "sites": [
+      {
+        "address": "0x1401a4324",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4329"
+      },
+      {
+        "address": "0x1401a433b",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4340"
+      },
+      {
+        "address": "0x1401a4340",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4345"
+      },
+      {
+        "address": "0x1401a4345",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a434a"
+      },
+      {
+        "address": "0x1401a436e",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4373"
+      },
+      {
+        "address": "0x1401a43b5",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a43ba"
+      },
+      {
+        "address": "0x1401a43c3",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a43c8"
+      },
+      {
+        "address": "0x1401a43e3",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a43e8"
+      },
+      {
+        "address": "0x1401a441f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4424"
+      },
+      {
+        "address": "0x1401a4515",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a451a"
+      },
+      {
+        "address": "0x1401a453a",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a453f"
+      },
+      {
+        "address": "0x1401a4548",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a454d"
+      },
+      {
+        "address": "0x1401a4579",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a457e"
+      },
+      {
+        "address": "0x1401a45c4",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a45c9"
+      },
+      {
+        "address": "0x1401a45e5",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a45ea"
+      },
+      {
+        "address": "0x1401a4600",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4605"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 46,
+    "handler": "0x1401a46dd",
+    "sites": [
+      {
+        "address": "0x1401a46dd",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a46e2"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 47,
+    "handler": "0x1401a4509",
+    "sites": [
+      {
+        "address": "0x1401a4515",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a451a"
+      },
+      {
+        "address": "0x1401a453a",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a453f"
+      },
+      {
+        "address": "0x1401a4548",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a454d"
+      },
+      {
+        "address": "0x1401a4579",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a457e"
+      },
+      {
+        "address": "0x1401a45c4",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a45c9"
+      },
+      {
+        "address": "0x1401a45e5",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a45ea"
+      },
+      {
+        "address": "0x1401a4600",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4605"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 48,
+    "handler": "0x1401a4ca1",
+    "sites": [
+      {
+        "address": "0x1401a4d03",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4d08"
+      },
+      {
+        "address": "0x1401a4d10",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4d15"
+      },
+      {
+        "address": "0x1401a4d37",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4d3c"
+      },
+      {
+        "address": "0x1401a4d7e",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4d83"
+      },
+      {
+        "address": "0x1401a4d8f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4d94"
+      },
+      {
+        "address": "0x1401a4dfe",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4e03"
+      },
+      {
+        "address": "0x1401a4e0f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4e14"
+      },
+      {
+        "address": "0x1401a4e19",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4e1e"
+      },
+      {
+        "address": "0x1401a4e1e",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4e23"
+      },
+      {
+        "address": "0x1401a4e2f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4e34"
+      },
+      {
+        "address": "0x1401a4ea7",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4eac"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 49,
+    "handler": "0x1401a4155",
+    "sites": [
+      {
+        "address": "0x1401a416d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4172"
+      },
+      {
+        "address": "0x1401a41b4",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a41b9"
+      },
+      {
+        "address": "0x1401a41c0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a41c5"
+      },
+      {
+        "address": "0x1401a41c5",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a41ca"
+      },
+      {
+        "address": "0x1401a41f3",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a41f8"
+      },
+      {
+        "address": "0x1401a420d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4212"
+      },
+      {
+        "address": "0x1401a4218",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a421d"
+      },
+      {
+        "address": "0x1401a424a",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a424f"
+      },
+      {
+        "address": "0x1401a4279",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a427e"
+      },
+      {
+        "address": "0x1401a427e",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4283"
+      },
+      {
+        "address": "0x1401a428c",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4291"
+      },
+      {
+        "address": "0x1401a42d4",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a42d9"
+      },
+      {
+        "address": "0x1401a42e0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a42e5"
+      },
+      {
+        "address": "0x1401a4324",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4329"
+      },
+      {
+        "address": "0x1401a433b",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4340"
+      },
+      {
+        "address": "0x1401a4340",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4345"
+      },
+      {
+        "address": "0x1401a4345",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a434a"
+      },
+      {
+        "address": "0x1401a436e",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4373"
+      },
+      {
+        "address": "0x1401a43b5",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a43ba"
+      },
+      {
+        "address": "0x1401a43c3",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a43c8"
+      },
+      {
+        "address": "0x1401a43e3",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a43e8"
+      },
+      {
+        "address": "0x1401a441f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4424"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 50,
+    "handler": "0x1401a4ec8",
+    "sites": [
+      {
+        "address": "0x1401a4f10",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4f15"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 52,
+    "handler": "0x1401a56ef",
+    "sites": [
+      {
+        "address": "0x1401a5714",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5719"
+      },
+      {
+        "address": "0x1401a5733",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5738"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 53,
+    "handler": "0x1401a3ef4",
+    "sites": [
+      {
+        "address": "0x1401a3f1e",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3f23"
+      },
+      {
+        "address": "0x1401a3f61",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3f66"
+      },
+      {
+        "address": "0x1401a3f66",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3f6b"
+      },
+      {
+        "address": "0x1401a3fc3",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3fc8"
+      },
+      {
+        "address": "0x1401a3fe4",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3fe9"
+      },
+      {
+        "address": "0x1401a403d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4042"
+      },
+      {
+        "address": "0x1401a405c",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4061"
+      },
+      {
+        "address": "0x1401a40b1",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a40b6"
+      },
+      {
+        "address": "0x1401a40be",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a40c3"
+      },
+      {
+        "address": "0x1401a4146",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a414b"
+      },
+      {
+        "address": "0x1401a416d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4172"
+      },
+      {
+        "address": "0x1401a41b4",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a41b9"
+      },
+      {
+        "address": "0x1401a41c0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a41c5"
+      },
+      {
+        "address": "0x1401a41c5",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a41ca"
+      },
+      {
+        "address": "0x1401a41f3",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a41f8"
+      },
+      {
+        "address": "0x1401a420d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4212"
+      },
+      {
+        "address": "0x1401a4218",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a421d"
+      },
+      {
+        "address": "0x1401a424a",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a424f"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 54,
+    "handler": "0x1401a3b3e",
+    "sites": [
+      {
+        "address": "0x1401a3b6e",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3b73"
+      },
+      {
+        "address": "0x1401a3b73",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3b78"
+      },
+      {
+        "address": "0x1401a3b7b",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3b80"
+      },
+      {
+        "address": "0x1401a3bb4",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3bb9"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 55,
+    "handler": "0x1401a4b07",
+    "sites": [
+      {
+        "address": "0x1401a4b07",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4b0c"
+      },
+      {
+        "address": "0x1401a4b27",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4b2c"
+      },
+      {
+        "address": "0x1401a4b2f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4b34"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 56,
+    "handler": "0x1401a55fe",
+    "sites": [
+      {
+        "address": "0x1401a5622",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5627"
+      },
+      {
+        "address": "0x1401a5627",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a562c"
+      },
+      {
+        "address": "0x1401a562e",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5633"
+      },
+      {
+        "address": "0x1401a5645",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a564a"
+      },
+      {
+        "address": "0x1401a564a",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a564f"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 57,
+    "handler": "0x1401a5c06",
+    "sites": [
+      {
+        "address": "0x1401a5c4f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5c54"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 58,
+    "handler": "0x1401a5d0a",
+    "sites": [
+      {
+        "address": "0x1401a5d10",
+        "bytes": "0f31",
+        "mnemonic": "rdtsc",
+        "operands": ""
+      },
+      {
+        "address": "0x1401a5d25",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5d2a"
+      },
+      {
+        "address": "0x1401a5d74",
+        "bytes": "0fa2",
+        "mnemonic": "cpuid",
+        "operands": ""
+      },
+      {
+        "address": "0x1401a5d8a",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5d8f"
+      },
+      {
+        "address": "0x1401a5d97",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5d9c"
+      },
+      {
+        "address": "0x1401a5da9",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5dae"
+      },
+      {
+        "address": "0x1401a5dba",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5dbf"
+      },
+      {
+        "address": "0x1401a5ebc",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5ec1"
+      },
+      {
+        "address": "0x1401a5ef6",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5efb"
+      },
+      {
+        "address": "0x1401a5efd",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5f02"
+      },
+      {
+        "address": "0x1401a5f07",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5f0c"
+      },
+      {
+        "address": "0x1401a5f1c",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5f21"
+      },
+      {
+        "address": "0x1401a5f54",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5f59"
+      },
+      {
+        "address": "0x1401a5f68",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5f6d"
+      },
+      {
+        "address": "0x1401a5fb9",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5fbe"
+      },
+      {
+        "address": "0x1401a5fcc",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5fd1"
+      },
+      {
+        "address": "0x1401a5fe0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5fe5"
+      },
+      {
+        "address": "0x1401a5ff0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5ff5"
+      },
+      {
+        "address": "0x1401a6000",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6005"
+      },
+      {
+        "address": "0x1401a601f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6024"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 59,
+    "handler": "0x1401a5478",
+    "sites": [
+      {
+        "address": "0x1401a5498",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a549d"
+      },
+      {
+        "address": "0x1401a54ab",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a54b0"
+      },
+      {
+        "address": "0x1401a54e4",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a54e9"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 60,
+    "handler": "0x1401a37f2",
+    "sites": [
+      {
+        "address": "0x1401a3832",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3837"
+      },
+      {
+        "address": "0x1401a39b8",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a39bd"
+      },
+      {
+        "address": "0x1401a39d2",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a39d7"
+      },
+      {
+        "address": "0x1401a39d7",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a39dc"
+      },
+      {
+        "address": "0x1401a39de",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a39e3"
+      },
+      {
+        "address": "0x1401a3a1f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3a24"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 61,
+    "handler": "0x1401a3632",
+    "sites": [
+      {
+        "address": "0x1401a36be",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a36c3"
+      },
+      {
+        "address": "0x1401a37de",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a37e3"
+      },
+      {
+        "address": "0x1401a3832",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3837"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 62,
+    "handler": "0x1401a35aa",
+    "sites": [
+      {
+        "address": "0x1401a35fb",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3600"
+      },
+      {
+        "address": "0x1401a3617",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a361c"
+      },
+      {
+        "address": "0x1401a36be",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a36c3"
+      },
+      {
+        "address": "0x1401a37de",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a37e3"
+      },
+      {
+        "address": "0x1401a3832",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3837"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 63,
+    "handler": "0x1401a4806",
+    "sites": [
+      {
+        "address": "0x1401a4817",
+        "bytes": "65488b0c23",
+        "mnemonic": "mov",
+        "operands": "rcx, qword ptr gs:[rbx + riz]"
+      },
+      {
+        "address": "0x1401a481f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4824"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 64,
+    "handler": "0x1401a486c",
+    "sites": [
+      {
+        "address": "0x1401a4874",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4879"
+      },
+      {
+        "address": "0x1401a487d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4882"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 66,
+    "handler": "0x1401a56a7",
+    "sites": [
+      {
+        "address": "0x1401a56d2",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a56d7"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 69,
+    "handler": "0x1401a5a93",
+    "sites": [
+      {
+        "address": "0x1401a5abc",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5ac1"
+      },
+      {
+        "address": "0x1401a5adc",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5ae1"
+      },
+      {
+        "address": "0x1401a5aea",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5aef"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 70,
+    "handler": "0x1401a53b4",
+    "sites": [
+      {
+        "address": "0x1401a53c4",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a53c9"
+      },
+      {
+        "address": "0x1401a53f8",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a53fd"
+      },
+      {
+        "address": "0x1401a540e",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5413"
+      },
+      {
+        "address": "0x1401a5452",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5457"
+      },
+      {
+        "address": "0x1401a5457",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a545c"
+      },
+      {
+        "address": "0x1401a5464",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5469"
+      },
+      {
+        "address": "0x1401a5498",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a549d"
+      },
+      {
+        "address": "0x1401a54ab",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a54b0"
+      },
+      {
+        "address": "0x1401a54e4",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a54e9"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 71,
+    "handler": "0x1401a58c7",
+    "sites": [
+      {
+        "address": "0x1401a58cd",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a58d2"
+      },
+      {
+        "address": "0x1401a5913",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5918"
+      },
+      {
+        "address": "0x1401a5972",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5977"
+      },
+      {
+        "address": "0x1401a5977",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a597c"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 72,
+    "handler": "0x1401a38ca",
+    "sites": [
+      {
+        "address": "0x1401a39b8",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a39bd"
+      },
+      {
+        "address": "0x1401a39d2",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a39d7"
+      },
+      {
+        "address": "0x1401a39d7",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a39dc"
+      },
+      {
+        "address": "0x1401a39de",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a39e3"
+      },
+      {
+        "address": "0x1401a3a1f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3a24"
+      },
+      {
+        "address": "0x1401a3b6e",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3b73"
+      },
+      {
+        "address": "0x1401a3b73",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3b78"
+      },
+      {
+        "address": "0x1401a3b7b",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3b80"
+      },
+      {
+        "address": "0x1401a3bb4",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3bb9"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 74,
+    "handler": "0x1401a5bc0",
+    "sites": [
+      {
+        "address": "0x1401a5bf7",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5bfc"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 75,
+    "handler": "0x1401a579a",
+    "sites": [
+      {
+        "address": "0x1401a57e5",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a57ea"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 76,
+    "handler": "0x1401a4433",
+    "sites": [
+      {
+        "address": "0x1401a4515",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a451a"
+      },
+      {
+        "address": "0x1401a453a",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a453f"
+      },
+      {
+        "address": "0x1401a4548",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a454d"
+      },
+      {
+        "address": "0x1401a4579",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a457e"
+      },
+      {
+        "address": "0x1401a45c4",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a45c9"
+      },
+      {
+        "address": "0x1401a45e5",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a45ea"
+      },
+      {
+        "address": "0x1401a4600",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4605"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 77,
+    "handler": "0x1401a4ff2",
+    "sites": [
+      {
+        "address": "0x1401a5017",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a501c"
+      },
+      {
+        "address": "0x1401a5024",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5029"
+      },
+      {
+        "address": "0x1401a5043",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5048"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 78,
+    "handler": "0x1401a461c",
+    "sites": [
+      {
+        "address": "0x1401a464c",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4651"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 79,
+    "handler": "0x1401a4ad0",
+    "sites": [
+      {
+        "address": "0x1401a4ad8",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4add"
+      },
+      {
+        "address": "0x1401a4b07",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4b0c"
+      },
+      {
+        "address": "0x1401a4b27",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4b2c"
+      },
+      {
+        "address": "0x1401a4b2f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4b34"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 80,
+    "handler": "0x1401a493d",
+    "sites": [
+      {
+        "address": "0x1401a4966",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a496b"
+      },
+      {
+        "address": "0x1401a4970",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4975"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 81,
+    "handler": "0x1401a516d",
+    "sites": [
+      {
+        "address": "0x1401a5177",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a517c"
+      },
+      {
+        "address": "0x1401a517c",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5181"
+      },
+      {
+        "address": "0x1401a51b8",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a51bd"
+      },
+      {
+        "address": "0x1401a5247",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a524c"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 82,
+    "handler": "0x1401a3e4f",
+    "sites": [
+      {
+        "address": "0x1401a3e81",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3e86"
+      },
+      {
+        "address": "0x1401a3e9f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3ea4"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 84,
+    "handler": "0x1401a4d24",
+    "sites": [
+      {
+        "address": "0x1401a4d37",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4d3c"
+      },
+      {
+        "address": "0x1401a4d7e",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4d83"
+      },
+      {
+        "address": "0x1401a4d8f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4d94"
+      },
+      {
+        "address": "0x1401a4dfe",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4e03"
+      },
+      {
+        "address": "0x1401a4e0f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4e14"
+      },
+      {
+        "address": "0x1401a4e19",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4e1e"
+      },
+      {
+        "address": "0x1401a4e1e",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4e23"
+      },
+      {
+        "address": "0x1401a4e2f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4e34"
+      },
+      {
+        "address": "0x1401a4ea7",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4eac"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 85,
+    "handler": "0x1401a3a2f",
+    "sites": [
+      {
+        "address": "0x1401a3b6e",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3b73"
+      },
+      {
+        "address": "0x1401a3b73",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3b78"
+      },
+      {
+        "address": "0x1401a3b7b",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3b80"
+      },
+      {
+        "address": "0x1401a3bb4",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3bb9"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 86,
+    "handler": "0x1401a5cc8",
+    "sites": [
+      {
+        "address": "0x1401a5ce7",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5cec"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 88,
+    "handler": "0x1401a4833",
+    "sites": [
+      {
+        "address": "0x1401a485d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4862"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 89,
+    "handler": "0x1401a4aa1",
+    "sites": [
+      {
+        "address": "0x1401a4ab3",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4ab8"
+      },
+      {
+        "address": "0x1401a4ac1",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4ac6"
+      },
+      {
+        "address": "0x1401a4ad8",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4add"
+      },
+      {
+        "address": "0x1401a4b07",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4b0c"
+      },
+      {
+        "address": "0x1401a4b27",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4b2c"
+      },
+      {
+        "address": "0x1401a4b2f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4b34"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 90,
+    "handler": "0x1401a397d",
+    "sites": [
+      {
+        "address": "0x1401a39b8",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a39bd"
+      },
+      {
+        "address": "0x1401a39d2",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a39d7"
+      },
+      {
+        "address": "0x1401a39d7",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a39dc"
+      },
+      {
+        "address": "0x1401a39de",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a39e3"
+      },
+      {
+        "address": "0x1401a3a1f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3a24"
+      },
+      {
+        "address": "0x1401a3b6e",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3b73"
+      },
+      {
+        "address": "0x1401a3b73",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3b78"
+      },
+      {
+        "address": "0x1401a3b7b",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3b80"
+      },
+      {
+        "address": "0x1401a3bb4",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3bb9"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 91,
+    "handler": "0x1401a5d4c",
+    "sites": [
+      {
+        "address": "0x1401a5d74",
+        "bytes": "0fa2",
+        "mnemonic": "cpuid",
+        "operands": ""
+      },
+      {
+        "address": "0x1401a5d8a",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5d8f"
+      },
+      {
+        "address": "0x1401a5d97",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5d9c"
+      },
+      {
+        "address": "0x1401a5da9",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5dae"
+      },
+      {
+        "address": "0x1401a5dba",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5dbf"
+      },
+      {
+        "address": "0x1401a5ebc",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5ec1"
+      },
+      {
+        "address": "0x1401a5ef6",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5efb"
+      },
+      {
+        "address": "0x1401a5efd",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5f02"
+      },
+      {
+        "address": "0x1401a5f07",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5f0c"
+      },
+      {
+        "address": "0x1401a5f1c",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5f21"
+      },
+      {
+        "address": "0x1401a5f54",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5f59"
+      },
+      {
+        "address": "0x1401a5f68",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5f6d"
+      },
+      {
+        "address": "0x1401a5fb9",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5fbe"
+      },
+      {
+        "address": "0x1401a5fcc",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5fd1"
+      },
+      {
+        "address": "0x1401a5fe0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5fe5"
+      },
+      {
+        "address": "0x1401a5ff0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5ff5"
+      },
+      {
+        "address": "0x1401a6000",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6005"
+      },
+      {
+        "address": "0x1401a601f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6024"
+      },
+      {
+        "address": "0x1401a6043",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6048"
+      },
+      {
+        "address": "0x1401a6057",
+        "bytes": "ffd0",
+        "mnemonic": "call",
+        "operands": "rax"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 92,
+    "handler": "0x1401a351e",
+    "sites": [
+      {
+        "address": "0x1401a35fb",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3600"
+      },
+      {
+        "address": "0x1401a3617",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a361c"
+      },
+      {
+        "address": "0x1401a36be",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a36c3"
+      },
+      {
+        "address": "0x1401a37de",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a37e3"
+      },
+      {
+        "address": "0x1401a3832",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a3837"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 93,
+    "handler": "0x1401a59d2",
+    "sites": [
+      {
+        "address": "0x1401a59d2",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a59d7"
+      },
+      {
+        "address": "0x1401a59f1",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a59f6"
+      },
+      {
+        "address": "0x1401a5a16",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5a1b"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 94,
+    "handler": "0x1401a558f",
+    "sites": [
+      {
+        "address": "0x1401a558f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5594"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 95,
+    "handler": "0x1401a4f29",
+    "sites": [
+      {
+        "address": "0x1401a4f3d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4f42"
+      },
+      {
+        "address": "0x1401a4f58",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4f5d"
+      },
+      {
+        "address": "0x1401a4f60",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4f65"
+      },
+      {
+        "address": "0x1401a4f65",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4f6a"
+      },
+      {
+        "address": "0x1401a4f83",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4f88"
+      },
+      {
+        "address": "0x1401a4f88",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4f8d"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 96,
+    "handler": "0x1401a64e8",
+    "sites": [
+      {
+        "address": "0x1401a651d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6522"
+      },
+      {
+        "address": "0x1401a6522",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6527"
+      },
+      {
+        "address": "0x1401a6559",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a655e"
+      },
+      {
+        "address": "0x1401a656e",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6573"
+      },
+      {
+        "address": "0x1401a6581",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6586"
+      },
+      {
+        "address": "0x1401a65b0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a65b5"
+      },
+      {
+        "address": "0x1401a65cf",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a65d4"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 97,
+    "handler": "0x1401a5922",
+    "sites": [
+      {
+        "address": "0x1401a5972",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5977"
+      },
+      {
+        "address": "0x1401a5977",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a597c"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 98,
+    "handler": "0x1401a4e3e",
+    "sites": [
+      {
+        "address": "0x1401a4ea7",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4eac"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 99,
+    "handler": "0x1401a541d",
+    "sites": [
+      {
+        "address": "0x1401a5452",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5457"
+      },
+      {
+        "address": "0x1401a5457",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a545c"
+      },
+      {
+        "address": "0x1401a5464",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a5469"
+      },
+      {
+        "address": "0x1401a5498",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a549d"
+      },
+      {
+        "address": "0x1401a54ab",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a54b0"
+      },
+      {
+        "address": "0x1401a54e4",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a54e9"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 100,
+    "handler": "0x1401a4b92",
+    "sites": [
+      {
+        "address": "0x1401a4bcc",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a4bd1"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 101,
+    "handler": "0x1401a497f",
+    "sites": [
+      {
+        "address": "0x1401a499c",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a49a1"
+      },
+      {
+        "address": "0x1401a49b1",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a49b6"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 102,
+    "handler": "0x1401a6636",
+    "sites": [
+      {
+        "address": "0x1401a6674",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6679"
+      },
+      {
+        "address": "0x1401a667e",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6683"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 103,
+    "handler": "0x1401a668d",
+    "sites": [
+      {
+        "address": "0x1401a66ce",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a66d3"
+      },
+      {
+        "address": "0x1401a66ef",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a66f4"
+      },
+      {
+        "address": "0x1401a6713",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6718"
+      },
+      {
+        "address": "0x1401a674e",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6753"
+      },
+      {
+        "address": "0x1401a6764",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6769"
+      },
+      {
+        "address": "0x1401a6770",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6775"
+      },
+      {
+        "address": "0x1401a6782",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6787"
+      },
+      {
+        "address": "0x1401a6787",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a678c"
+      },
+      {
+        "address": "0x1401a67b1",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a67b6"
+      },
+      {
+        "address": "0x1401a67b6",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a67bb"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 104,
+    "handler": "0x1401a674e",
+    "sites": [
+      {
+        "address": "0x1401a674e",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6753"
+      },
+      {
+        "address": "0x1401a6764",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6769"
+      },
+      {
+        "address": "0x1401a6770",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6775"
+      },
+      {
+        "address": "0x1401a6782",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6787"
+      },
+      {
+        "address": "0x1401a6787",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a678c"
+      },
+      {
+        "address": "0x1401a67b1",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a67b6"
+      },
+      {
+        "address": "0x1401a67b6",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a67bb"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 105,
+    "handler": "0x1401a6796",
+    "sites": [
+      {
+        "address": "0x1401a67b1",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a67b6"
+      },
+      {
+        "address": "0x1401a67b6",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a67bb"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 106,
+    "handler": "0x1401a6830",
+    "sites": [
+      {
+        "address": "0x1401a684c",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6851"
+      },
+      {
+        "address": "0x1401a6851",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6856"
+      },
+      {
+        "address": "0x1401a6874",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6879"
+      },
+      {
+        "address": "0x1401a6879",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a687e"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 107,
+    "handler": "0x1401a689b",
+    "sites": [
+      {
+        "address": "0x1401a68b0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a68b5"
+      },
+      {
+        "address": "0x1401a68f2",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a68f7"
+      },
+      {
+        "address": "0x1401a6956",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a695b"
+      },
+      {
+        "address": "0x1401a6967",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a696c"
+      },
+      {
+        "address": "0x1401a698d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6992"
+      },
+      {
+        "address": "0x1401a69a3",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a69a8"
+      },
+      {
+        "address": "0x1401a69b0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a69b5"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 108,
+    "handler": "0x1401a692f",
+    "sites": [
+      {
+        "address": "0x1401a6956",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a695b"
+      },
+      {
+        "address": "0x1401a6967",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a696c"
+      },
+      {
+        "address": "0x1401a698d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6992"
+      },
+      {
+        "address": "0x1401a69a3",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a69a8"
+      },
+      {
+        "address": "0x1401a69b0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a69b5"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 109,
+    "handler": "0x1401a6976",
+    "sites": [
+      {
+        "address": "0x1401a698d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6992"
+      },
+      {
+        "address": "0x1401a69a3",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a69a8"
+      },
+      {
+        "address": "0x1401a69b0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a69b5"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 110,
+    "handler": "0x1401a69c4",
+    "sites": [
+      {
+        "address": "0x1401a6a2a",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6a2f"
+      },
+      {
+        "address": "0x1401a6a34",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6a39"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 111,
+    "handler": "0x1401a6a8b",
+    "sites": [
+      {
+        "address": "0x1401a6ab6",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6abb"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 112,
+    "handler": "0x1401a6ae8",
+    "sites": [
+      {
+        "address": "0x1401a6b0e",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6b13"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 113,
+    "handler": "0x1401a6b25",
+    "sites": [
+      {
+        "address": "0x1401a6ba0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6ba5"
+      },
+      {
+        "address": "0x1401a6bb7",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6bbc"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 114,
+    "handler": "0x1401a6bd5",
+    "sites": [
+      {
+        "address": "0x1401a6bd5",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6bda"
+      },
+      {
+        "address": "0x1401a6c13",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6c18"
+      },
+      {
+        "address": "0x1401a6c25",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6c2a"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 115,
+    "handler": "0x1401a6c39",
+    "sites": [
+      {
+        "address": "0x1401a6c65",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6c6a"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 116,
+    "handler": "0x1401a6c8f",
+    "sites": [
+      {
+        "address": "0x1401a6cb6",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6cbb"
+      },
+      {
+        "address": "0x1401a6cfe",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6d03"
+      },
+      {
+        "address": "0x1401a6d13",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6d18"
+      },
+      {
+        "address": "0x1401a6d21",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6d26"
+      },
+      {
+        "address": "0x1401a6d87",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6d8c"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 117,
+    "handler": "0x1401a6d30",
+    "sites": [
+      {
+        "address": "0x1401a6d87",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6d8c"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 118,
+    "handler": "0x1401a6d9d",
+    "sites": [
+      {
+        "address": "0x1401a6dfb",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6e00"
+      },
+      {
+        "address": "0x1401a6e19",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6e1e"
+      },
+      {
+        "address": "0x1401a6ec6",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6ecb"
+      },
+      {
+        "address": "0x1401a6efe",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6f03"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 119,
+    "handler": "0x1401a6e37",
+    "sites": [
+      {
+        "address": "0x1401a6ec6",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6ecb"
+      },
+      {
+        "address": "0x1401a6efe",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6f03"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 120,
+    "handler": "0x1401a6eda",
+    "sites": [
+      {
+        "address": "0x1401a6efe",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6f03"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 122,
+    "handler": "0x1401a6f5f",
+    "sites": [
+      {
+        "address": "0x1401a6f92",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6f97"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 123,
+    "handler": "0x1401a6fb3",
+    "sites": [
+      {
+        "address": "0x1401a6fd8",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6fdd"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 124,
+    "handler": "0x1401a6fea",
+    "sites": [
+      {
+        "address": "0x1401a6ffa",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a6fff"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 125,
+    "handler": "0x1401a704a",
+    "sites": [
+      {
+        "address": "0x1401a70d3",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a70d8"
+      },
+      {
+        "address": "0x1401a70eb",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a70f0"
+      },
+      {
+        "address": "0x1401a70f0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a70f5"
+      },
+      {
+        "address": "0x1401a711e",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a7123"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 126,
+    "handler": "0x1401a713f",
+    "sites": [
+      {
+        "address": "0x1401a716d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a7172"
+      },
+      {
+        "address": "0x1401a7179",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a717e"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 127,
+    "handler": "0x1401a718d",
+    "sites": [
+      {
+        "address": "0x1401a71d2",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a71d7"
+      },
+      {
+        "address": "0x1401a71dc",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a71e1"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 128,
+    "handler": "0x1401a7258",
+    "sites": [
+      {
+        "address": "0x1401a7270",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a7275"
+      },
+      {
+        "address": "0x1401a727f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a7284"
+      },
+      {
+        "address": "0x1401a7284",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a7289"
+      },
+      {
+        "address": "0x1401a72a7",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a72ac"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 129,
+    "handler": "0x1401a72c0",
+    "sites": [
+      {
+        "address": "0x1401a72de",
+        "bytes": "654c8b00",
+        "mnemonic": "mov",
+        "operands": "r8, qword ptr gs:[rax]"
+      },
+      {
+        "address": "0x1401a72ef",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a72f4"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 130,
+    "handler": "0x1401a72fe",
+    "sites": [
+      {
+        "address": "0x1401a730f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a7314"
+      },
+      {
+        "address": "0x1401a7338",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a733d"
+      },
+      {
+        "address": "0x1401a7350",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a7355"
+      },
+      {
+        "address": "0x1401a7362",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a7367"
+      },
+      {
+        "address": "0x1401a7374",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a7379"
+      },
+      {
+        "address": "0x1401a7379",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a737e"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 132,
+    "handler": "0x1401a73cf",
+    "sites": [
+      {
+        "address": "0x1401a7435",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a743a"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 133,
+    "handler": "0x1401a73f5",
+    "sites": [
+      {
+        "address": "0x1401a7435",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a743a"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 134,
+    "handler": "0x1401a7447",
+    "sites": [
+      {
+        "address": "0x1401a7473",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a7478"
+      },
+      {
+        "address": "0x1401a74f8",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a74fd"
+      },
+      {
+        "address": "0x1401a7525",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a752a"
+      },
+      {
+        "address": "0x1401a752f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a7534"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 135,
+    "handler": "0x1401a7482",
+    "sites": [
+      {
+        "address": "0x1401a74f8",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a74fd"
+      },
+      {
+        "address": "0x1401a7525",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a752a"
+      },
+      {
+        "address": "0x1401a752f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a7534"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 136,
+    "handler": "0x1401a74f8",
+    "sites": [
+      {
+        "address": "0x1401a74f8",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a74fd"
+      },
+      {
+        "address": "0x1401a7525",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a752a"
+      },
+      {
+        "address": "0x1401a752f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a7534"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 139,
+    "handler": "0x1401a75b4",
+    "sites": [
+      {
+        "address": "0x1401a75ff",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a7604"
+      },
+      {
+        "address": "0x1401a7645",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a764a"
+      },
+      {
+        "address": "0x1401a764d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a7652"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 140,
+    "handler": "0x1401a7623",
+    "sites": [
+      {
+        "address": "0x1401a7645",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a764a"
+      },
+      {
+        "address": "0x1401a764d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a7652"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 141,
+    "handler": "0x1401a7669",
+    "sites": [
+      {
+        "address": "0x1401a7685",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a768a"
+      },
+      {
+        "address": "0x1401a76b6",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a76bb"
+      },
+      {
+        "address": "0x1401a76fe",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a7703"
+      },
+      {
+        "address": "0x1401a7712",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a7717"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 142,
+    "handler": "0x1401a76dd",
+    "sites": [
+      {
+        "address": "0x1401a76fe",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a7703"
+      },
+      {
+        "address": "0x1401a7712",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a7717"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 143,
+    "handler": "0x1401a7735",
+    "sites": [
+      {
+        "address": "0x1401a7735",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a773a"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 144,
+    "handler": "0x1401a7766",
+    "sites": [
+      {
+        "address": "0x1401a7777",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a777c"
+      },
+      {
+        "address": "0x1401a7798",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a779d"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 145,
+    "handler": "0x1401a7786",
+    "sites": [
+      {
+        "address": "0x1401a7798",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a779d"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 146,
+    "handler": "0x1401a7798",
+    "sites": [
+      {
+        "address": "0x1401a7798",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a779d"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 147,
+    "handler": "0x1401a780c",
+    "sites": [
+      {
+        "address": "0x1401a7815",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a781a"
+      },
+      {
+        "address": "0x1401a782f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a7834"
+      },
+      {
+        "address": "0x1401a7899",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a789e"
+      },
+      {
+        "address": "0x1401a78b0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a78b5"
+      },
+      {
+        "address": "0x1401a78ed",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a78f2"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 148,
+    "handler": "0x1401a7859",
+    "sites": [
+      {
+        "address": "0x1401a7899",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a789e"
+      },
+      {
+        "address": "0x1401a78b0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a78b5"
+      },
+      {
+        "address": "0x1401a78ed",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a78f2"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 149,
+    "handler": "0x1401a78ab",
+    "sites": [
+      {
+        "address": "0x1401a78b0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a78b5"
+      },
+      {
+        "address": "0x1401a78ed",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a78f2"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 150,
+    "handler": "0x1401a7901",
+    "sites": [
+      {
+        "address": "0x1401a7951",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a7956"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 151,
+    "handler": "0x1401a7960",
+    "sites": [
+      {
+        "address": "0x1401a79bb",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a79c0"
+      },
+      {
+        "address": "0x1401a79d4",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a79d9"
+      },
+      {
+        "address": "0x1401a7a20",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a7a25"
+      },
+      {
+        "address": "0x1401a7a25",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a7a2a"
+      },
+      {
+        "address": "0x1401a7a75",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a7a7a"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 152,
+    "handler": "0x1401a79eb",
+    "sites": [
+      {
+        "address": "0x1401a7a20",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a7a25"
+      },
+      {
+        "address": "0x1401a7a25",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a7a2a"
+      },
+      {
+        "address": "0x1401a7a75",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a7a7a"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 153,
+    "handler": "0x1401a7e90",
+    "sites": [
+      {
+        "address": "0x1401a7eb3",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a7eb8"
+      },
+      {
+        "address": "0x1401a7eb8",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a7ebd"
+      },
+      {
+        "address": "0x1401a7f6c",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a7f71"
+      },
+      {
+        "address": "0x1401a7f82",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a7f87"
+      },
+      {
+        "address": "0x1401a7f9a",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a7f9f"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 154,
+    "handler": "0x1401a7fae",
+    "sites": [
+      {
+        "address": "0x1401a7fc5",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a7fca"
+      },
+      {
+        "address": "0x1401a7fe7",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a7fec"
+      },
+      {
+        "address": "0x1401a7fef",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a7ff4"
+      },
+      {
+        "address": "0x1401a8024",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8029"
+      },
+      {
+        "address": "0x1401a8036",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a803b"
+      },
+      {
+        "address": "0x1401a8076",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a807b"
+      },
+      {
+        "address": "0x1401a808b",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8090"
+      },
+      {
+        "address": "0x1401a8090",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8095"
+      },
+      {
+        "address": "0x1401a80a7",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a80ac"
+      },
+      {
+        "address": "0x1401a80d8",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a80dd"
+      },
+      {
+        "address": "0x1401a80ec",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a80f1"
+      },
+      {
+        "address": "0x1401a80f6",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a80fb"
+      },
+      {
+        "address": "0x1401a8154",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8159"
+      },
+      {
+        "address": "0x1401a816b",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8170"
+      },
+      {
+        "address": "0x1401a81ba",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a81bf"
+      },
+      {
+        "address": "0x1401a81cf",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a81d4"
+      },
+      {
+        "address": "0x1401a81e0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a81e5"
+      },
+      {
+        "address": "0x1401a81f1",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a81f6"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 155,
+    "handler": "0x1401a8045",
+    "sites": [
+      {
+        "address": "0x1401a8076",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a807b"
+      },
+      {
+        "address": "0x1401a808b",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8090"
+      },
+      {
+        "address": "0x1401a8090",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8095"
+      },
+      {
+        "address": "0x1401a80a7",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a80ac"
+      },
+      {
+        "address": "0x1401a80d8",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a80dd"
+      },
+      {
+        "address": "0x1401a80ec",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a80f1"
+      },
+      {
+        "address": "0x1401a80f6",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a80fb"
+      },
+      {
+        "address": "0x1401a8154",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8159"
+      },
+      {
+        "address": "0x1401a816b",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8170"
+      },
+      {
+        "address": "0x1401a81ba",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a81bf"
+      },
+      {
+        "address": "0x1401a81cf",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a81d4"
+      },
+      {
+        "address": "0x1401a81e0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a81e5"
+      },
+      {
+        "address": "0x1401a81f1",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a81f6"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 156,
+    "handler": "0x1401a80b6",
+    "sites": [
+      {
+        "address": "0x1401a80d8",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a80dd"
+      },
+      {
+        "address": "0x1401a80ec",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a80f1"
+      },
+      {
+        "address": "0x1401a80f6",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a80fb"
+      },
+      {
+        "address": "0x1401a8154",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8159"
+      },
+      {
+        "address": "0x1401a816b",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8170"
+      },
+      {
+        "address": "0x1401a81ba",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a81bf"
+      },
+      {
+        "address": "0x1401a81cf",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a81d4"
+      },
+      {
+        "address": "0x1401a81e0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a81e5"
+      },
+      {
+        "address": "0x1401a81f1",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a81f6"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 157,
+    "handler": "0x1401a8193",
+    "sites": [
+      {
+        "address": "0x1401a81ba",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a81bf"
+      },
+      {
+        "address": "0x1401a81cf",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a81d4"
+      },
+      {
+        "address": "0x1401a81e0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a81e5"
+      },
+      {
+        "address": "0x1401a81f1",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a81f6"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 158,
+    "handler": "0x1401a820c",
+    "sites": [
+      {
+        "address": "0x1401a8236",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a823b"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 159,
+    "handler": "0x1401a825b",
+    "sites": [
+      {
+        "address": "0x1401a825b",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8260"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 161,
+    "handler": "0x1401a82b2",
+    "sites": [
+      {
+        "address": "0x1401a82f5",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a82fa"
+      },
+      {
+        "address": "0x1401a8310",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8315"
+      },
+      {
+        "address": "0x1401a8338",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a833d"
+      },
+      {
+        "address": "0x1401a8342",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8347"
+      },
+      {
+        "address": "0x1401a8376",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a837b"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 162,
+    "handler": "0x1401a8388",
+    "sites": [
+      {
+        "address": "0x1401a839d",
+        "bytes": "0fa2",
+        "mnemonic": "cpuid",
+        "operands": ""
+      },
+      {
+        "address": "0x1401a83c7",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a83cc"
+      },
+      {
+        "address": "0x1401a83d4",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a83d9"
+      },
+      {
+        "address": "0x1401a84a9",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a84ae"
+      },
+      {
+        "address": "0x1401a84c5",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a84ca"
+      },
+      {
+        "address": "0x1401a8513",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8518"
+      },
+      {
+        "address": "0x1401a856d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8572"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 163,
+    "handler": "0x1401a83f3",
+    "sites": [
+      {
+        "address": "0x1401a84a9",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a84ae"
+      },
+      {
+        "address": "0x1401a84c5",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a84ca"
+      },
+      {
+        "address": "0x1401a8513",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8518"
+      },
+      {
+        "address": "0x1401a856d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8572"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 164,
+    "handler": "0x1401a8494",
+    "sites": [
+      {
+        "address": "0x1401a84a9",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a84ae"
+      },
+      {
+        "address": "0x1401a84c5",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a84ca"
+      },
+      {
+        "address": "0x1401a8513",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8518"
+      },
+      {
+        "address": "0x1401a856d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8572"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 165,
+    "handler": "0x1401a8522",
+    "sites": [
+      {
+        "address": "0x1401a856d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8572"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 166,
+    "handler": "0x1401a8588",
+    "sites": [
+      {
+        "address": "0x1401a85e5",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a85ea"
+      },
+      {
+        "address": "0x1401a85ea",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a85ef"
+      },
+      {
+        "address": "0x1401a8600",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8605"
+      },
+      {
+        "address": "0x1401a8639",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a863e"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 167,
+    "handler": "0x1401a8662",
+    "sites": [
+      {
+        "address": "0x1401a86b2",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a86b7"
+      },
+      {
+        "address": "0x1401a86bb",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a86c0"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 168,
+    "handler": "0x1401a8680",
+    "sites": [
+      {
+        "address": "0x1401a86b2",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a86b7"
+      },
+      {
+        "address": "0x1401a86bb",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a86c0"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 169,
+    "handler": "0x1401a86d6",
+    "sites": [
+      {
+        "address": "0x1401a86f3",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a86f8"
+      },
+      {
+        "address": "0x1401a8708",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a870d"
+      },
+      {
+        "address": "0x1401a871f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8724"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 170,
+    "handler": "0x1401a872e",
+    "sites": [
+      {
+        "address": "0x1401a8757",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a875c"
+      },
+      {
+        "address": "0x1401a8765",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a876a"
+      },
+      {
+        "address": "0x1401a876e",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8773"
+      },
+      {
+        "address": "0x1401a8784",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8789"
+      },
+      {
+        "address": "0x1401a8860",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8865"
+      },
+      {
+        "address": "0x1401a888d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8892"
+      },
+      {
+        "address": "0x1401a88a5",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a88aa"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 171,
+    "handler": "0x1401a8733",
+    "sites": [
+      {
+        "address": "0x1401a8757",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a875c"
+      },
+      {
+        "address": "0x1401a8765",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a876a"
+      },
+      {
+        "address": "0x1401a876e",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8773"
+      },
+      {
+        "address": "0x1401a8784",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8789"
+      },
+      {
+        "address": "0x1401a8860",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8865"
+      },
+      {
+        "address": "0x1401a888d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8892"
+      },
+      {
+        "address": "0x1401a88a5",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a88aa"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 172,
+    "handler": "0x1401a87be",
+    "sites": [
+      {
+        "address": "0x1401a8860",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8865"
+      },
+      {
+        "address": "0x1401a888d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8892"
+      },
+      {
+        "address": "0x1401a88a5",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a88aa"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 173,
+    "handler": "0x1401a8870",
+    "sites": [
+      {
+        "address": "0x1401a888d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8892"
+      },
+      {
+        "address": "0x1401a88a5",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a88aa"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 174,
+    "handler": "0x1401a88b4",
+    "sites": [
+      {
+        "address": "0x1401a88ce",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a88d3"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 176,
+    "handler": "0x1401a8940",
+    "sites": [
+      {
+        "address": "0x1401a8955",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a895a"
+      },
+      {
+        "address": "0x1401a8975",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a897a"
+      },
+      {
+        "address": "0x1401a899d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a89a2"
+      },
+      {
+        "address": "0x1401a89e1",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a89e6"
+      },
+      {
+        "address": "0x1401a8a06",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8a0b"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 177,
+    "handler": "0x1401a89c6",
+    "sites": [
+      {
+        "address": "0x1401a89e1",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a89e6"
+      },
+      {
+        "address": "0x1401a8a06",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8a0b"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 178,
+    "handler": "0x1401a8a22",
+    "sites": [
+      {
+        "address": "0x1401a8a3c",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8a41"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 179,
+    "handler": "0x1401a8a5d",
+    "sites": [
+      {
+        "address": "0x1401a8a62",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8a67"
+      },
+      {
+        "address": "0x1401a8a67",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8a6c"
+      },
+      {
+        "address": "0x1401a8aa6",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8aab"
+      },
+      {
+        "address": "0x1401a8aae",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8ab3"
+      },
+      {
+        "address": "0x1401a8ab3",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8ab8"
+      },
+      {
+        "address": "0x1401a8ae4",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8ae9"
+      },
+      {
+        "address": "0x1401a8b48",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8b4d"
+      },
+      {
+        "address": "0x1401a8b50",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8b55"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 180,
+    "handler": "0x1401a8b0d",
+    "sites": [
+      {
+        "address": "0x1401a8b48",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8b4d"
+      },
+      {
+        "address": "0x1401a8b50",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8b55"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 181,
+    "handler": "0x1401a8b69",
+    "sites": [
+      {
+        "address": "0x1401a8b8b",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8b90"
+      },
+      {
+        "address": "0x1401a8bc9",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8bce"
+      },
+      {
+        "address": "0x1401a8bda",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8bdf"
+      },
+      {
+        "address": "0x1401a8c13",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8c18"
+      },
+      {
+        "address": "0x1401a8c18",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8c1d"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 182,
+    "handler": "0x1401a8bf3",
+    "sites": [
+      {
+        "address": "0x1401a8c13",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8c18"
+      },
+      {
+        "address": "0x1401a8c18",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8c1d"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 183,
+    "handler": "0x1401a8c95",
+    "sites": [
+      {
+        "address": "0x1401a8cb1",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8cb6"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 184,
+    "handler": "0x1401a8cc4",
+    "sites": [
+      {
+        "address": "0x1401a8cef",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8cf4"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 185,
+    "handler": "0x1401a8d09",
+    "sites": [
+      {
+        "address": "0x1401a8d5b",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8d60"
+      },
+      {
+        "address": "0x1401a8d91",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8d96"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 187,
+    "handler": "0x1401a8dd6",
+    "sites": [
+      {
+        "address": "0x1401a8dd6",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8ddb"
+      },
+      {
+        "address": "0x1401a8ddb",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8de0"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 188,
+    "handler": "0x1401a8e1b",
+    "sites": [
+      {
+        "address": "0x1401a8e2c",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8e31"
+      },
+      {
+        "address": "0x1401a8e31",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8e36"
+      },
+      {
+        "address": "0x1401a8e58",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8e5d"
+      },
+      {
+        "address": "0x1401a8e73",
+        "bytes": "0f31",
+        "mnemonic": "rdtsc",
+        "operands": ""
+      },
+      {
+        "address": "0x1401a8e75",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8e7a"
+      },
+      {
+        "address": "0x1401a8e8a",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8e8f"
+      },
+      {
+        "address": "0x1401a8e99",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8e9e"
+      },
+      {
+        "address": "0x1401a8eeb",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8ef0"
+      },
+      {
+        "address": "0x1401a8f54",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8f59"
+      },
+      {
+        "address": "0x1401a8f6b",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8f70"
+      },
+      {
+        "address": "0x1401a8f72",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8f77"
+      },
+      {
+        "address": "0x1401a8fe0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8fe5"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 189,
+    "handler": "0x1401a8e40",
+    "sites": [
+      {
+        "address": "0x1401a8e58",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8e5d"
+      },
+      {
+        "address": "0x1401a8e73",
+        "bytes": "0f31",
+        "mnemonic": "rdtsc",
+        "operands": ""
+      },
+      {
+        "address": "0x1401a8e75",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8e7a"
+      },
+      {
+        "address": "0x1401a8e8a",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8e8f"
+      },
+      {
+        "address": "0x1401a8e99",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8e9e"
+      },
+      {
+        "address": "0x1401a8eeb",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8ef0"
+      },
+      {
+        "address": "0x1401a8f54",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8f59"
+      },
+      {
+        "address": "0x1401a8f6b",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8f70"
+      },
+      {
+        "address": "0x1401a8f72",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8f77"
+      },
+      {
+        "address": "0x1401a8fe0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8fe5"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 190,
+    "handler": "0x1401a8e73",
+    "sites": [
+      {
+        "address": "0x1401a8e73",
+        "bytes": "0f31",
+        "mnemonic": "rdtsc",
+        "operands": ""
+      },
+      {
+        "address": "0x1401a8e75",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8e7a"
+      },
+      {
+        "address": "0x1401a8e8a",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8e8f"
+      },
+      {
+        "address": "0x1401a8e99",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8e9e"
+      },
+      {
+        "address": "0x1401a8eeb",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8ef0"
+      },
+      {
+        "address": "0x1401a8f54",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8f59"
+      },
+      {
+        "address": "0x1401a8f6b",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8f70"
+      },
+      {
+        "address": "0x1401a8f72",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8f77"
+      },
+      {
+        "address": "0x1401a8fe0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8fe5"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 191,
+    "handler": "0x1401a8ea8",
+    "sites": [
+      {
+        "address": "0x1401a8eeb",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8ef0"
+      },
+      {
+        "address": "0x1401a8f54",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8f59"
+      },
+      {
+        "address": "0x1401a8f6b",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8f70"
+      },
+      {
+        "address": "0x1401a8f72",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8f77"
+      },
+      {
+        "address": "0x1401a8fe0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8fe5"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 192,
+    "handler": "0x1401a8f3f",
+    "sites": [
+      {
+        "address": "0x1401a8f54",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8f59"
+      },
+      {
+        "address": "0x1401a8f6b",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8f70"
+      },
+      {
+        "address": "0x1401a8f72",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8f77"
+      },
+      {
+        "address": "0x1401a8fe0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a8fe5"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 194,
+    "handler": "0x1401a9037",
+    "sites": [
+      {
+        "address": "0x1401a903a",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a903f"
+      },
+      {
+        "address": "0x1401a9046",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a904b"
+      },
+      {
+        "address": "0x1401a9087",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a908c"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 195,
+    "handler": "0x1401a9058",
+    "sites": [
+      {
+        "address": "0x1401a9087",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a908c"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 196,
+    "handler": "0x1401a9122",
+    "sites": [
+      {
+        "address": "0x1401a9122",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9127"
+      },
+      {
+        "address": "0x1401a91fc",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9201"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 197,
+    "handler": "0x1401a91d9",
+    "sites": [
+      {
+        "address": "0x1401a91fc",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9201"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 198,
+    "handler": "0x1401a9218",
+    "sites": [
+      {
+        "address": "0x1401a9286",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a928b"
+      },
+      {
+        "address": "0x1401a92a4",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a92a9"
+      },
+      {
+        "address": "0x1401a92b5",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a92ba"
+      },
+      {
+        "address": "0x1401a92d8",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a92dd"
+      },
+      {
+        "address": "0x1401a92f2",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a92f7"
+      },
+      {
+        "address": "0x1401a9304",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9309"
+      },
+      {
+        "address": "0x1401a9329",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a932e"
+      },
+      {
+        "address": "0x1401a93c8",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a93cd"
+      },
+      {
+        "address": "0x1401a9421",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9426"
+      },
+      {
+        "address": "0x1401a9456",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a945b"
+      },
+      {
+        "address": "0x1401a9466",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a946b"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 199,
+    "handler": "0x1401a92c4",
+    "sites": [
+      {
+        "address": "0x1401a92d8",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a92dd"
+      },
+      {
+        "address": "0x1401a92f2",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a92f7"
+      },
+      {
+        "address": "0x1401a9304",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9309"
+      },
+      {
+        "address": "0x1401a9329",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a932e"
+      },
+      {
+        "address": "0x1401a93c8",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a93cd"
+      },
+      {
+        "address": "0x1401a9421",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9426"
+      },
+      {
+        "address": "0x1401a9456",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a945b"
+      },
+      {
+        "address": "0x1401a9466",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a946b"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 200,
+    "handler": "0x1401a9342",
+    "sites": [
+      {
+        "address": "0x1401a93c8",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a93cd"
+      },
+      {
+        "address": "0x1401a9421",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9426"
+      },
+      {
+        "address": "0x1401a9456",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a945b"
+      },
+      {
+        "address": "0x1401a9466",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a946b"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 201,
+    "handler": "0x1401a9432",
+    "sites": [
+      {
+        "address": "0x1401a9456",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a945b"
+      },
+      {
+        "address": "0x1401a9466",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a946b"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 202,
+    "handler": "0x1401a949e",
+    "sites": [
+      {
+        "address": "0x1401a949e",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a94a3"
+      },
+      {
+        "address": "0x1401a94be",
+        "bytes": "0fa2",
+        "mnemonic": "cpuid",
+        "operands": ""
+      },
+      {
+        "address": "0x1401a94c7",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a94cc"
+      },
+      {
+        "address": "0x1401a94e6",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a94eb"
+      },
+      {
+        "address": "0x1401a9533",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9538"
+      },
+      {
+        "address": "0x1401a9543",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9548"
+      },
+      {
+        "address": "0x1401a9548",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a954d"
+      },
+      {
+        "address": "0x1401a9560",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9565"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 203,
+    "handler": "0x1401a94ff",
+    "sites": [
+      {
+        "address": "0x1401a9533",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9538"
+      },
+      {
+        "address": "0x1401a9543",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9548"
+      },
+      {
+        "address": "0x1401a9548",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a954d"
+      },
+      {
+        "address": "0x1401a9560",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9565"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 205,
+    "handler": "0x1401a95cd",
+    "sites": [
+      {
+        "address": "0x1401a9612",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9617"
+      },
+      {
+        "address": "0x1401a9623",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9628"
+      },
+      {
+        "address": "0x1401a96b2",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a96b7"
+      },
+      {
+        "address": "0x1401a97d3",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a97d8"
+      },
+      {
+        "address": "0x1401a97e0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a97e5"
+      },
+      {
+        "address": "0x1401a97ed",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a97f2"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 206,
+    "handler": "0x1401a960d",
+    "sites": [
+      {
+        "address": "0x1401a9612",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9617"
+      },
+      {
+        "address": "0x1401a9623",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9628"
+      },
+      {
+        "address": "0x1401a96b2",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a96b7"
+      },
+      {
+        "address": "0x1401a97d3",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a97d8"
+      },
+      {
+        "address": "0x1401a97e0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a97e5"
+      },
+      {
+        "address": "0x1401a97ed",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a97f2"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 207,
+    "handler": "0x1401a9637",
+    "sites": [
+      {
+        "address": "0x1401a96b2",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a96b7"
+      },
+      {
+        "address": "0x1401a97d3",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a97d8"
+      },
+      {
+        "address": "0x1401a97e0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a97e5"
+      },
+      {
+        "address": "0x1401a97ed",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a97f2"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 208,
+    "handler": "0x1401a96d4",
+    "sites": [
+      {
+        "address": "0x1401a97d3",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a97d8"
+      },
+      {
+        "address": "0x1401a97e0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a97e5"
+      },
+      {
+        "address": "0x1401a97ed",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a97f2"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 209,
+    "handler": "0x1401a9775",
+    "sites": [
+      {
+        "address": "0x1401a97d3",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a97d8"
+      },
+      {
+        "address": "0x1401a97e0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a97e5"
+      },
+      {
+        "address": "0x1401a97ed",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a97f2"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 210,
+    "handler": "0x1401a97fc",
+    "sites": [
+      {
+        "address": "0x1401a9813",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9818"
+      },
+      {
+        "address": "0x1401a9821",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9826"
+      },
+      {
+        "address": "0x1401a9832",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9837"
+      },
+      {
+        "address": "0x1401a9883",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9888"
+      },
+      {
+        "address": "0x1401a988b",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9890"
+      },
+      {
+        "address": "0x1401a9890",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9895"
+      },
+      {
+        "address": "0x1401a9895",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a989a"
+      },
+      {
+        "address": "0x1401a9924",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9929"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 211,
+    "handler": "0x1401a98a4",
+    "sites": [
+      {
+        "address": "0x1401a9924",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9929"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 212,
+    "handler": "0x1401a9954",
+    "sites": [
+      {
+        "address": "0x1401a996f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9974"
+      },
+      {
+        "address": "0x1401a9974",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9979"
+      },
+      {
+        "address": "0x1401a9989",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a998e"
+      },
+      {
+        "address": "0x1401a9993",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9998"
+      },
+      {
+        "address": "0x1401a99a2",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a99a7"
+      },
+      {
+        "address": "0x1401a99ac",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a99b1"
+      },
+      {
+        "address": "0x1401a9a07",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9a0c"
+      },
+      {
+        "address": "0x1401a9a19",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9a1e"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 213,
+    "handler": "0x1401a99d9",
+    "sites": [
+      {
+        "address": "0x1401a9a07",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9a0c"
+      },
+      {
+        "address": "0x1401a9a19",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9a1e"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 214,
+    "handler": "0x1401a9a28",
+    "sites": [
+      {
+        "address": "0x1401a9a2b",
+        "bytes": "654c8b11",
+        "mnemonic": "mov",
+        "operands": "r10, qword ptr gs:[rcx]"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 215,
+    "handler": "0x1401a9a41",
+    "sites": [
+      {
+        "address": "0x1401a9a60",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9a65"
+      },
+      {
+        "address": "0x1401a9a6e",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9a73"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 216,
+    "handler": "0x1401a9a81",
+    "sites": [
+      {
+        "address": "0x1401a9ab6",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9abb"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 217,
+    "handler": "0x1401a9ac8",
+    "sites": [
+      {
+        "address": "0x1401a9aed",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9af2"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 220,
+    "handler": "0x1401a9bee",
+    "sites": [
+      {
+        "address": "0x1401a9c14",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9c19"
+      },
+      {
+        "address": "0x1401a9cbc",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9cc1"
+      },
+      {
+        "address": "0x1401a9cc1",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9cc6"
+      },
+      {
+        "address": "0x1401a9cf9",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9cfe"
+      },
+      {
+        "address": "0x1401a9d06",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9d0b"
+      },
+      {
+        "address": "0x1401a9d10",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9d15"
+      },
+      {
+        "address": "0x1401a9d23",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9d28"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 221,
+    "handler": "0x1401a9cd0",
+    "sites": [
+      {
+        "address": "0x1401a9cf9",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9cfe"
+      },
+      {
+        "address": "0x1401a9d06",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9d0b"
+      },
+      {
+        "address": "0x1401a9d10",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9d15"
+      },
+      {
+        "address": "0x1401a9d23",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9d28"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 222,
+    "handler": "0x1401a9d35",
+    "sites": [
+      {
+        "address": "0x1401a9e23",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9e28"
+      },
+      {
+        "address": "0x1401a9e4b",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9e50"
+      },
+      {
+        "address": "0x1401a9e53",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9e58"
+      },
+      {
+        "address": "0x1401a9e70",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9e75"
+      },
+      {
+        "address": "0x1401a9e75",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9e7a"
+      },
+      {
+        "address": "0x1401a9e81",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9e86"
+      },
+      {
+        "address": "0x1401a9e97",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9e9c"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 223,
+    "handler": "0x1401a9db7",
+    "sites": [
+      {
+        "address": "0x1401a9e23",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9e28"
+      },
+      {
+        "address": "0x1401a9e4b",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9e50"
+      },
+      {
+        "address": "0x1401a9e53",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9e58"
+      },
+      {
+        "address": "0x1401a9e70",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9e75"
+      },
+      {
+        "address": "0x1401a9e75",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9e7a"
+      },
+      {
+        "address": "0x1401a9e81",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9e86"
+      },
+      {
+        "address": "0x1401a9e97",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9e9c"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 224,
+    "handler": "0x1401a9e44",
+    "sites": [
+      {
+        "address": "0x1401a9e4b",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9e50"
+      },
+      {
+        "address": "0x1401a9e53",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9e58"
+      },
+      {
+        "address": "0x1401a9e70",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9e75"
+      },
+      {
+        "address": "0x1401a9e75",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9e7a"
+      },
+      {
+        "address": "0x1401a9e81",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9e86"
+      },
+      {
+        "address": "0x1401a9e97",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9e9c"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 225,
+    "handler": "0x1401a9e90",
+    "sites": [
+      {
+        "address": "0x1401a9e97",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9e9c"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 226,
+    "handler": "0x1401a9f39",
+    "sites": [
+      {
+        "address": "0x1401a9f5e",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9f63"
+      },
+      {
+        "address": "0x1401a9f6a",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9f6f"
+      },
+      {
+        "address": "0x1401a9f7c",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9f81"
+      },
+      {
+        "address": "0x1401a9f83",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9f88"
+      },
+      {
+        "address": "0x1401a9f88",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9f8d"
+      },
+      {
+        "address": "0x1401a9fe5",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9fea"
+      },
+      {
+        "address": "0x1401a9fea",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9fef"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 227,
+    "handler": "0x1401a9fcf",
+    "sites": [
+      {
+        "address": "0x1401a9fe5",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9fea"
+      },
+      {
+        "address": "0x1401a9fea",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401a9fef"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 229,
+    "handler": "0x1401aa090",
+    "sites": [
+      {
+        "address": "0x1401aa095",
+        "bytes": "0f31",
+        "mnemonic": "rdtsc",
+        "operands": ""
+      },
+      {
+        "address": "0x1401aa097",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa09c"
+      },
+      {
+        "address": "0x1401aa0b5",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa0ba"
+      },
+      {
+        "address": "0x1401aa0e0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa0e5"
+      },
+      {
+        "address": "0x1401aa0ee",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa0f3"
+      },
+      {
+        "address": "0x1401aa0ff",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa104"
+      },
+      {
+        "address": "0x1401aa107",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa10c"
+      },
+      {
+        "address": "0x1401aa10c",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa111"
+      },
+      {
+        "address": "0x1401aa189",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa18e"
+      },
+      {
+        "address": "0x1401aa1a3",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa1a8"
+      },
+      {
+        "address": "0x1401aa1ca",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa1cf"
+      },
+      {
+        "address": "0x1401aa24f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa254"
+      },
+      {
+        "address": "0x1401aa254",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa259"
+      },
+      {
+        "address": "0x1401aa25c",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa261"
+      },
+      {
+        "address": "0x1401aa296",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa29b"
+      },
+      {
+        "address": "0x1401aa2a9",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa2ae"
+      },
+      {
+        "address": "0x1401aa2b7",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa2bc"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 230,
+    "handler": "0x1401aa0ce",
+    "sites": [
+      {
+        "address": "0x1401aa0e0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa0e5"
+      },
+      {
+        "address": "0x1401aa0ee",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa0f3"
+      },
+      {
+        "address": "0x1401aa0ff",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa104"
+      },
+      {
+        "address": "0x1401aa107",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa10c"
+      },
+      {
+        "address": "0x1401aa10c",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa111"
+      },
+      {
+        "address": "0x1401aa189",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa18e"
+      },
+      {
+        "address": "0x1401aa1a3",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa1a8"
+      },
+      {
+        "address": "0x1401aa1ca",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa1cf"
+      },
+      {
+        "address": "0x1401aa24f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa254"
+      },
+      {
+        "address": "0x1401aa254",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa259"
+      },
+      {
+        "address": "0x1401aa25c",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa261"
+      },
+      {
+        "address": "0x1401aa296",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa29b"
+      },
+      {
+        "address": "0x1401aa2a9",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa2ae"
+      },
+      {
+        "address": "0x1401aa2b7",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa2bc"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 231,
+    "handler": "0x1401aa163",
+    "sites": [
+      {
+        "address": "0x1401aa189",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa18e"
+      },
+      {
+        "address": "0x1401aa1a3",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa1a8"
+      },
+      {
+        "address": "0x1401aa1ca",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa1cf"
+      },
+      {
+        "address": "0x1401aa24f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa254"
+      },
+      {
+        "address": "0x1401aa254",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa259"
+      },
+      {
+        "address": "0x1401aa25c",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa261"
+      },
+      {
+        "address": "0x1401aa296",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa29b"
+      },
+      {
+        "address": "0x1401aa2a9",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa2ae"
+      },
+      {
+        "address": "0x1401aa2b7",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa2bc"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 232,
+    "handler": "0x1401aa1dc",
+    "sites": [
+      {
+        "address": "0x1401aa24f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa254"
+      },
+      {
+        "address": "0x1401aa254",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa259"
+      },
+      {
+        "address": "0x1401aa25c",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa261"
+      },
+      {
+        "address": "0x1401aa296",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa29b"
+      },
+      {
+        "address": "0x1401aa2a9",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa2ae"
+      },
+      {
+        "address": "0x1401aa2b7",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa2bc"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 233,
+    "handler": "0x1401aa270",
+    "sites": [
+      {
+        "address": "0x1401aa296",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa29b"
+      },
+      {
+        "address": "0x1401aa2a9",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa2ae"
+      },
+      {
+        "address": "0x1401aa2b7",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa2bc"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 234,
+    "handler": "0x1401aa2cf",
+    "sites": [
+      {
+        "address": "0x1401aa31a",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa31f"
+      },
+      {
+        "address": "0x1401aa32a",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa32f"
+      },
+      {
+        "address": "0x1401aa32f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa334"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 235,
+    "handler": "0x1401aa2f0",
+    "sites": [
+      {
+        "address": "0x1401aa31a",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa31f"
+      },
+      {
+        "address": "0x1401aa32a",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa32f"
+      },
+      {
+        "address": "0x1401aa32f",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa334"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 236,
+    "handler": "0x1401aa33e",
+    "sites": [
+      {
+        "address": "0x1401aa36c",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa371"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 237,
+    "handler": "0x1401aa382",
+    "sites": [
+      {
+        "address": "0x1401aa398",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa39d"
+      },
+      {
+        "address": "0x1401aa3f9",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa3fe"
+      },
+      {
+        "address": "0x1401aa414",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa419"
+      },
+      {
+        "address": "0x1401aa461",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa466"
+      },
+      {
+        "address": "0x1401aa470",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa475"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 238,
+    "handler": "0x1401aa3c5",
+    "sites": [
+      {
+        "address": "0x1401aa3f9",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa3fe"
+      },
+      {
+        "address": "0x1401aa414",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa419"
+      },
+      {
+        "address": "0x1401aa461",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa466"
+      },
+      {
+        "address": "0x1401aa470",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa475"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 240,
+    "handler": "0x1401aa4b8",
+    "sites": [
+      {
+        "address": "0x1401aa4cf",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa4d4"
+      },
+      {
+        "address": "0x1401aa506",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa50b"
+      },
+      {
+        "address": "0x1401aa53a",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa53f"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 241,
+    "handler": "0x1401aa515",
+    "sites": [
+      {
+        "address": "0x1401aa53a",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa53f"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 242,
+    "handler": "0x1401aa549",
+    "sites": [
+      {
+        "address": "0x1401aa586",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa58b"
+      },
+      {
+        "address": "0x1401aa590",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa595"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 243,
+    "handler": "0x1401aa5b0",
+    "sites": [
+      {
+        "address": "0x1401aa5f1",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa5f6"
+      },
+      {
+        "address": "0x1401aa601",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa606"
+      },
+      {
+        "address": "0x1401aa649",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa64e"
+      },
+      {
+        "address": "0x1401aa658",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa65d"
+      },
+      {
+        "address": "0x1401aa666",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa66b"
+      },
+      {
+        "address": "0x1401aa671",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa676"
+      },
+      {
+        "address": "0x1401aa69d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa6a2"
+      },
+      {
+        "address": "0x1401aa6d7",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa6dc"
+      },
+      {
+        "address": "0x1401aa72d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa732"
+      },
+      {
+        "address": "0x1401aa763",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa768"
+      },
+      {
+        "address": "0x1401aa777",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa77c"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 244,
+    "handler": "0x1401aa610",
+    "sites": [
+      {
+        "address": "0x1401aa649",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa64e"
+      },
+      {
+        "address": "0x1401aa658",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa65d"
+      },
+      {
+        "address": "0x1401aa666",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa66b"
+      },
+      {
+        "address": "0x1401aa671",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa676"
+      },
+      {
+        "address": "0x1401aa69d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa6a2"
+      },
+      {
+        "address": "0x1401aa6d7",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa6dc"
+      },
+      {
+        "address": "0x1401aa72d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa732"
+      },
+      {
+        "address": "0x1401aa763",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa768"
+      },
+      {
+        "address": "0x1401aa777",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa77c"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 245,
+    "handler": "0x1401aa6bb",
+    "sites": [
+      {
+        "address": "0x1401aa6d7",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa6dc"
+      },
+      {
+        "address": "0x1401aa72d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa732"
+      },
+      {
+        "address": "0x1401aa763",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa768"
+      },
+      {
+        "address": "0x1401aa777",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa77c"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 246,
+    "handler": "0x1401aa741",
+    "sites": [
+      {
+        "address": "0x1401aa763",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa768"
+      },
+      {
+        "address": "0x1401aa777",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa77c"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 247,
+    "handler": "0x1401aa786",
+    "sites": [
+      {
+        "address": "0x1401aa794",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa799"
+      },
+      {
+        "address": "0x1401aa805",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa80a"
+      },
+      {
+        "address": "0x1401aa831",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa836"
+      },
+      {
+        "address": "0x1401aa84e",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa853"
+      },
+      {
+        "address": "0x1401aa86d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa872"
+      },
+      {
+        "address": "0x1401aa878",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa87d"
+      },
+      {
+        "address": "0x1401aa88e",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa893"
+      },
+      {
+        "address": "0x1401aa8cd",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa8d2"
+      },
+      {
+        "address": "0x1401aa8d5",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa8da"
+      },
+      {
+        "address": "0x1401aa8e9",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa8ee"
+      },
+      {
+        "address": "0x1401aa90d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa912"
+      },
+      {
+        "address": "0x1401aa912",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa917"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 248,
+    "handler": "0x1401aa85e",
+    "sites": [
+      {
+        "address": "0x1401aa86d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa872"
+      },
+      {
+        "address": "0x1401aa878",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa87d"
+      },
+      {
+        "address": "0x1401aa88e",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa893"
+      },
+      {
+        "address": "0x1401aa8cd",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa8d2"
+      },
+      {
+        "address": "0x1401aa8d5",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa8da"
+      },
+      {
+        "address": "0x1401aa8e9",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa8ee"
+      },
+      {
+        "address": "0x1401aa90d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa912"
+      },
+      {
+        "address": "0x1401aa912",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa917"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 249,
+    "handler": "0x1401aa8e9",
+    "sites": [
+      {
+        "address": "0x1401aa8e9",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa8ee"
+      },
+      {
+        "address": "0x1401aa90d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa912"
+      },
+      {
+        "address": "0x1401aa912",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa917"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 250,
+    "handler": "0x1401aa974",
+    "sites": [
+      {
+        "address": "0x1401aa9ef",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aa9f4"
+      },
+      {
+        "address": "0x1401aaa04",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aaa09"
+      },
+      {
+        "address": "0x1401aaa2d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aaa32"
+      },
+      {
+        "address": "0x1401aaa53",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aaa58"
+      },
+      {
+        "address": "0x1401aaa61",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aaa66"
+      },
+      {
+        "address": "0x1401aaa69",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aaa6e"
+      },
+      {
+        "address": "0x1401aaa85",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aaa8a"
+      },
+      {
+        "address": "0x1401aaa98",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aaa9d"
+      },
+      {
+        "address": "0x1401aaaa0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aaaa5"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 251,
+    "handler": "0x1401aaa00",
+    "sites": [
+      {
+        "address": "0x1401aaa04",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aaa09"
+      },
+      {
+        "address": "0x1401aaa2d",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aaa32"
+      },
+      {
+        "address": "0x1401aaa53",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aaa58"
+      },
+      {
+        "address": "0x1401aaa61",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aaa66"
+      },
+      {
+        "address": "0x1401aaa69",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aaa6e"
+      },
+      {
+        "address": "0x1401aaa85",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aaa8a"
+      },
+      {
+        "address": "0x1401aaa98",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aaa9d"
+      },
+      {
+        "address": "0x1401aaaa0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aaaa5"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 252,
+    "handler": "0x1401aaa78",
+    "sites": [
+      {
+        "address": "0x1401aaa85",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aaa8a"
+      },
+      {
+        "address": "0x1401aaa98",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aaa9d"
+      },
+      {
+        "address": "0x1401aaaa0",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aaaa5"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 253,
+    "handler": "0x1401aaab4",
+    "sites": [
+      {
+        "address": "0x1401aaacb",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aaad0"
+      },
+      {
+        "address": "0x1401aaae8",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aaaed"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 254,
+    "handler": "0x1401aab0c",
+    "sites": [
+      {
+        "address": "0x1401aab61",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aab66"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  },
+  {
+    "opcode": 255,
+    "handler": "0x1401aab70",
+    "sites": [
+      {
+        "address": "0x1401aabaf",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aabb4"
+      },
+      {
+        "address": "0x1401aabbd",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aabc2"
+      },
+      {
+        "address": "0x1401aabf3",
+        "bytes": "e800000000",
+        "mnemonic": "call",
+        "operands": "0x1401aabf8"
+      }
+    ],
+    "limit": "Linear decode, reachability not established"
+  }
+]

@@ -1,0 +1,190 @@
+{
+  "stop": "guest requested exit",
+  "exit_code": "0x0",
+  "api_call_count": 720,
+  "unique_apis": [
+    "CloseHandle",
+    "CommandLineToArgvW",
+    "CreateFileW",
+    "CreateNamedPipeA",
+    "CreateProcessW",
+    "FatalExit",
+    "FlsAlloc",
+    "FlsGetValue",
+    "FlsSetValue",
+    "FreeEnvironmentStringsW",
+    "GetACP",
+    "GetCPInfo",
+    "GetCommandLineA",
+    "GetCommandLineW",
+    "GetCurrentProcessId",
+    "GetCurrentThreadId",
+    "GetEnvironmentStringsW",
+    "GetLastError",
+    "GetModuleFileNameA",
+    "GetModuleFileNameW",
+    "GetModuleHandleA",
+    "GetModuleHandleExW",
+    "GetModuleHandleW",
+    "GetProcessHeap",
+    "GetStartupInfoA",
+    "GetStartupInfoW",
+    "GetStdHandle",
+    "GetStringTypeW",
+    "GetSystemTimeAsFileTime",
+    "GetTickCount",
+    "HeapCreate",
+    "HeapFree",
+    "HeapSetInformation",
+    "InitializeCriticalSectionAndSpinCount",
+    "InitializeCriticalSectionEx",
+    "IsValidCodePage",
+    "LCMapStringW",
+    "LoadLibraryExW",
+    "MultiByteToWideChar",
+    "QueryPerformanceCounter",
+    "ReadFile",
+    "RtlAllocateHeap",
+    "RtlDecodePointer",
+    "RtlDeleteCriticalSection",
+    "RtlEncodePointer",
+    "RtlEnterCriticalSection",
+    "RtlInitializeCriticalSection",
+    "RtlInitializeSListHead",
+    "RtlLeaveCriticalSection",
+    "RtlSizeHeap",
+    "SetHandleCount",
+    "SetLastError",
+    "SetUnhandledExceptionFilter",
+    "VirtualProtect",
+    "WaitForSingleObject",
+    "WideCharToMultiByte",
+    "ZwClose",
+    "ZwDelayExecution",
+    "ZwMapViewOfSection",
+    "ZwOpenSection",
+    "ZwQueryInformationProcess",
+    "ZwQueryInformationThread",
+    "ZwQuerySystemInformation",
+    "ZwSetInformationProcess",
+    "ZwSetInformationThread",
+    "ZwUnmapViewOfSection"
+  ],
+  "recovered_text_matches_previous_checkpoint": true,
+  "text_sha256": "8af6298b02e055fa84b5ff597040c78f3529552f1e1abffbd75ea83038e647b7",
+  "fresh_image_sha256": "2f8298f70b6bf8e5489cd173b3d8e8bdfe6ad48a2c81cae2ae7599e09ee5741c",
+  "anti_vm_marker_function_visited": false,
+  "landmarks": {
+    "0x140210266": 1,
+    "0x1401ddaf6": 1,
+    "0x1401a314c": 2509,
+    "0x140002150": 1
+  },
+  "selected_calls": [
+    {
+      "module": "ntdll.dll",
+      "api": "ZwOpenSection",
+      "arguments": [
+        "0x703fe8f0",
+        "0x5",
+        "0x703fe788",
+        "0x1401aac04"
+      ],
+      "hook_observations": 2,
+      "return_address": "0x1401a6059",
+      "object_name": "\\KnownDlls\\ntdll.dll"
+    },
+    {
+      "module": "ntdll.dll",
+      "api": "ZwQueryInformationProcess",
+      "arguments": [
+        "0xffffffffffffffff",
+        "0x0",
+        "0x703fecf0",
+        "0x30"
+      ],
+      "hook_observations": 10,
+      "return_address": "0x1401a6059",
+      "model": "synthetic process information, non-debugged analysis environment"
+    },
+    {
+      "module": "ntdll.dll",
+      "api": "ZwSetInformationProcess",
+      "arguments": [
+        "0xffffffffffffffff",
+        "0x15",
+        "0x703fe6a0",
+        "0x8"
+      ],
+      "hook_observations": 11,
+      "return_address": "0x1401a6059",
+      "affinity_mask": "0xff",
+      "model": "Guest-only affinity metadata; Unicorn remains single-threaded"
+    },
+    {
+      "module": "ntdll.dll",
+      "api": "ZwSetInformationProcess",
+      "arguments": [
+        "0xffffffffffffffff",
+        "0x15",
+        "0x703fe808",
+        "0x8"
+      ],
+      "hook_observations": 30,
+      "return_address": "0x1401a6059",
+      "affinity_mask": "0xffff",
+      "model": "Guest-only affinity metadata; Unicorn remains single-threaded"
+    },
+    {
+      "module": "kernel32.dll",
+      "api": "CreateFileW",
+      "arguments": [
+        "0x50066000",
+        "0x80000000",
+        "0x3",
+        "0x703fd698"
+      ],
+      "hook_observations": 638,
+      "return_address": "0x14002add4",
+      "path": "socialclub_emu.ini",
+      "creation_disposition": 3,
+      "model": "explicit missing-file scenario; no host file access"
+    },
+    {
+      "module": "kernel32.dll",
+      "api": "CreateProcessW",
+      "arguments": [
+        "0x14003c838",
+        "0x50068000",
+        "0x0",
+        "0x0"
+      ],
+      "hook_observations": 657,
+      "return_address": "0x140002b42",
+      "application": "GTA5_Enhanced.exe",
+      "command_line": "C:\\sample\\PlayGTAV.exe -nobattleye -scOfflineOnly -rglLanguage=en-US",
+      "inherit_handles": false,
+      "creation_flags": "0x0",
+      "environment_pointer": "0x0",
+      "current_directory": null,
+      "startupinfo_hex": "6800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "process_information": "0x703fdd08",
+      "model": "synthetic success; no child process created"
+    },
+    {
+      "module": "kernel32.dll",
+      "api": "CreateNamedPipeA",
+      "arguments": [
+        "0x5006c000",
+        "0x3",
+        "0x7",
+        "0xff"
+      ],
+      "hook_observations": 662,
+      "return_address": "0x1400aaa51",
+      "pipe_name": "\\\\.\\pipe\\GTAVLauncher_Pipe",
+      "model": "synthetic private pipe handle; no host pipe created"
+    }
+  ],
+  "limitation": "One fully modeled execution path; absence from this trace does not exclude unvisited branches. All sensitive host actions substituted."
+}

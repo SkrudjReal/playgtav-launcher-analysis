@@ -1,0 +1,50 @@
+[
+  {
+    "input": {
+      "args": "-windowed -foo=bar",
+      "ini": null
+    },
+    "application": "GTA5_Enhanced.exe",
+    "command_line": "-windowed -foo=bar -nobattleye -scOfflineOnly -rglLanguage=en-US"
+  },
+  {
+    "input": {
+      "args": "-rglLanguage=fr-FR",
+      "ini": null
+    },
+    "application": "GTA5_Enhanced.exe",
+    "command_line": "-rglLanguage=fr-FR -nobattleye -scOfflineOnly -rglLanguage=en-US"
+  },
+  {
+    "input": {
+      "args": "\"two words\" -scOnlineOnly",
+      "ini": null
+    },
+    "application": "GTA5_Enhanced.exe",
+    "command_line": "two words -scOnlineOnly -nobattleye -scOfflineOnly -rglLanguage=en-US"
+  },
+  {
+    "input": {
+      "args": "",
+      "ini": "[Settings]\nLanguage=fr-FR\nOffline=false\n"
+    },
+    "application": "GTA5_Enhanced.exe",
+    "command_line": "C:\\sample\\PlayGTAV.exe -nobattleye -scOfflineOnly -rglLanguage=fr-FR"
+  },
+  {
+    "input": {
+      "args": "",
+      "ini": "[Settings]\nLanguage=xx-YY\n"
+    },
+    "application": "GTA5_Enhanced.exe",
+    "command_line": "C:\\sample\\PlayGTAV.exe -nobattleye -scOfflineOnly -rglLanguage=en-US"
+  },
+  {
+    "input": {
+      "args": "",
+      "ini": "[Other]\nLanguage=de-DE\n"
+    },
+    "application": "GTA5_Enhanced.exe",
+    "command_line": "C:\\sample\\PlayGTAV.exe -nobattleye -scOfflineOnly -rglLanguage=en-US"
+  }
+]

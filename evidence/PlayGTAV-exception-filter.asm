@@ -1,0 +1,27 @@
+0x14000e004 mov qword ptr [rsp + 8], rbx
+0x14000e009 push rdi
+0x14000e00a sub rsp, 0x20
+0x14000e00e mov rbx, qword ptr [rcx]
+0x14000e011 mov rdi, rcx
+0x14000e014 cmp dword ptr [rbx], 0xe06d7363
+0x14000e01a jne 0x14000e038
+0x14000e01c cmp dword ptr [rbx + 0x18], 4
+0x14000e020 jne 0x14000e038
+0x14000e022 mov edx, dword ptr [rbx + 0x20]
+0x14000e025 lea eax, [rdx - 0x19930520]
+0x14000e02b cmp eax, 2
+0x14000e02e jbe 0x14000e045
+0x14000e030 cmp edx, 0x1994000
+0x14000e036 je 0x14000e045
+0x14000e038 mov rbx, qword ptr [rsp + 0x30]
+0x14000e03d xor eax, eax
+0x14000e03f add rsp, 0x20
+0x14000e043 pop rdi
+0x14000e044 ret 
+0x14000e045 call 0x14000f014
+0x14000e04a mov qword ptr [rax], rbx
+0x14000e04d mov rbx, qword ptr [rdi + 8]
+0x14000e051 call 0x14000f028
+0x14000e056 mov qword ptr [rax], rbx
+0x14000e059 call 0x14001882c
+0x14000e05e int3 

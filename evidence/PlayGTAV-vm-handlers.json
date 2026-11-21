@@ -1,0 +1,1026 @@
+[
+  {
+    "opcode": 0,
+    "handler": "0x1401a4396"
+  },
+  {
+    "opcode": 1,
+    "handler": "0x1401a4bed"
+  },
+  {
+    "opcode": 2,
+    "handler": "0x1401a52fa"
+  },
+  {
+    "opcode": 3,
+    "handler": "0x1401a41db"
+  },
+  {
+    "opcode": 4,
+    "handler": "0x1401a48aa"
+  },
+  {
+    "opcode": 5,
+    "handler": "0x1401a4aff"
+  },
+  {
+    "opcode": 6,
+    "handler": "0x1401a54f3"
+  },
+  {
+    "opcode": 7,
+    "handler": "0x1401a4b27"
+  },
+  {
+    "opcode": 8,
+    "handler": "0x1401a3f79"
+  },
+  {
+    "opcode": 9,
+    "handler": "0x1401a347d"
+  },
+  {
+    "opcode": 10,
+    "handler": "0x1401a4f97"
+  },
+  {
+    "opcode": 11,
+    "handler": "0x1401a471b"
+  },
+  {
+    "opcode": 12,
+    "handler": "0x1401a4c3b"
+  },
+  {
+    "opcode": 13,
+    "handler": "0x1401a3d77"
+  },
+  {
+    "opcode": 14,
+    "handler": "0x1401a4a6d"
+  },
+  {
+    "opcode": 15,
+    "handler": "0x1401a4b3e"
+  },
+  {
+    "opcode": 16,
+    "handler": "0x1401a3cd5"
+  },
+  {
+    "opcode": 17,
+    "handler": "0x1401a49c5"
+  },
+  {
+    "opcode": 18,
+    "handler": "0x1401a65f4"
+  },
+  {
+    "opcode": 19,
+    "handler": "0x1401a36cd"
+  },
+  {
+    "opcode": 20,
+    "handler": "0x1401a5352"
+  },
+  {
+    "opcode": 21,
+    "handler": "0x1401a60cd"
+  },
+  {
+    "opcode": 22,
+    "handler": "0x1401a3764"
+  },
+  {
+    "opcode": 23,
+    "handler": "0x1401a47d1"
+  },
+  {
+    "opcode": 24,
+    "handler": "0x1401a4660"
+  },
+  {
+    "opcode": 25,
+    "handler": "0x1401a3be8"
+  },
+  {
+    "opcode": 26,
+    "handler": "0x1401a52b8"
+  },
+  {
+    "opcode": 27,
+    "handler": "0x1401a5052"
+  },
+  {
+    "opcode": 28,
+    "handler": "0x1401a475e"
+  },
+  {
+    "opcode": 29,
+    "handler": "0x1401a3ab2"
+  },
+  {
+    "opcode": 30,
+    "handler": "0x1401a5dc9"
+  },
+  {
+    "opcode": 31,
+    "handler": "0x1401a4024"
+  },
+  {
+    "opcode": 32,
+    "handler": "0x1401a5535"
+  },
+  {
+    "opcode": 33,
+    "handler": "0x1401a57fe"
+  },
+  {
+    "opcode": 34,
+    "handler": "0x1401a574c"
+  },
+  {
+    "opcode": 35,
+    "handler": "0x1401a51dd"
+  },
+  {
+    "opcode": 36,
+    "handler": "0x1401a5afe"
+  },
+  {
+    "opcode": 37,
+    "handler": "0x1401a45d3"
+  },
+  {
+    "opcode": 38,
+    "handler": "0x1401a50d5"
+  },
+  {
+    "opcode": 39,
+    "handler": "0x1401a40cd"
+  },
+  {
+    "opcode": 40,
+    "handler": "0x1401a5865"
+  },
+  {
+    "opcode": 41,
+    "handler": "0x1401a4da3"
+  },
+  {
+    "opcode": 42,
+    "handler": "0x1401a5659"
+  },
+  {
+    "opcode": 43,
+    "handler": "0x1401a5b70"
+  },
+  {
+    "opcode": 44,
+    "handler": "0x1401a5a2d"
+  },
+  {
+    "opcode": 45,
+    "handler": "0x1401a42f2"
+  },
+  {
+    "opcode": 46,
+    "handler": "0x1401a46dd"
+  },
+  {
+    "opcode": 47,
+    "handler": "0x1401a4509"
+  },
+  {
+    "opcode": 48,
+    "handler": "0x1401a4ca1"
+  },
+  {
+    "opcode": 49,
+    "handler": "0x1401a4155"
+  },
+  {
+    "opcode": 50,
+    "handler": "0x1401a4ec8"
+  },
+  {
+    "opcode": 51,
+    "handler": "0x1401a525e"
+  },
+  {
+    "opcode": 52,
+    "handler": "0x1401a56ef"
+  },
+  {
+    "opcode": 53,
+    "handler": "0x1401a3ef4"
+  },
+  {
+    "opcode": 54,
+    "handler": "0x1401a3b3e"
+  },
+  {
+    "opcode": 55,
+    "handler": "0x1401a4b07"
+  },
+  {
+    "opcode": 56,
+    "handler": "0x1401a55fe"
+  },
+  {
+    "opcode": 57,
+    "handler": "0x1401a5c06"
+  },
+  {
+    "opcode": 58,
+    "handler": "0x1401a5d0a"
+  },
+  {
+    "opcode": 59,
+    "handler": "0x1401a5478"
+  },
+  {
+    "opcode": 60,
+    "handler": "0x1401a37f2"
+  },
+  {
+    "opcode": 61,
+    "handler": "0x1401a3632"
+  },
+  {
+    "opcode": 62,
+    "handler": "0x1401a35aa"
+  },
+  {
+    "opcode": 63,
+    "handler": "0x1401a4806"
+  },
+  {
+    "opcode": 64,
+    "handler": "0x1401a486c"
+  },
+  {
+    "opcode": 65,
+    "handler": "0x1401a4a47"
+  },
+  {
+    "opcode": 66,
+    "handler": "0x1401a56a7"
+  },
+  {
+    "opcode": 67,
+    "handler": "0x1401a47a8"
+  },
+  {
+    "opcode": 68,
+    "handler": "0x1401a469f"
+  },
+  {
+    "opcode": 69,
+    "handler": "0x1401a5a93"
+  },
+  {
+    "opcode": 70,
+    "handler": "0x1401a53b4"
+  },
+  {
+    "opcode": 71,
+    "handler": "0x1401a58c7"
+  },
+  {
+    "opcode": 72,
+    "handler": "0x1401a38ca"
+  },
+  {
+    "opcode": 73,
+    "handler": "0x1401a5989"
+  },
+  {
+    "opcode": 74,
+    "handler": "0x1401a5bc0"
+  },
+  {
+    "opcode": 75,
+    "handler": "0x1401a579a"
+  },
+  {
+    "opcode": 76,
+    "handler": "0x1401a4433"
+  },
+  {
+    "opcode": 77,
+    "handler": "0x1401a4ff2"
+  },
+  {
+    "opcode": 78,
+    "handler": "0x1401a461c"
+  },
+  {
+    "opcode": 79,
+    "handler": "0x1401a4ad0"
+  },
+  {
+    "opcode": 80,
+    "handler": "0x1401a493d"
+  },
+  {
+    "opcode": 81,
+    "handler": "0x1401a516d"
+  },
+  {
+    "opcode": 82,
+    "handler": "0x1401a3e4f"
+  },
+  {
+    "opcode": 83,
+    "handler": "0x1401a48ff"
+  },
+  {
+    "opcode": 84,
+    "handler": "0x1401a4d24"
+  },
+  {
+    "opcode": 85,
+    "handler": "0x1401a3a2f"
+  },
+  {
+    "opcode": 86,
+    "handler": "0x1401a5cc8"
+  },
+  {
+    "opcode": 87,
+    "handler": "0x1401a4a11"
+  },
+  {
+    "opcode": 88,
+    "handler": "0x1401a4833"
+  },
+  {
+    "opcode": 89,
+    "handler": "0x1401a4aa1"
+  },
+  {
+    "opcode": 90,
+    "handler": "0x1401a397d"
+  },
+  {
+    "opcode": 91,
+    "handler": "0x1401a5d4c"
+  },
+  {
+    "opcode": 92,
+    "handler": "0x1401a351e"
+  },
+  {
+    "opcode": 93,
+    "handler": "0x1401a59d2"
+  },
+  {
+    "opcode": 94,
+    "handler": "0x1401a558f"
+  },
+  {
+    "opcode": 95,
+    "handler": "0x1401a4f29"
+  },
+  {
+    "opcode": 96,
+    "handler": "0x1401a64e8"
+  },
+  {
+    "opcode": 97,
+    "handler": "0x1401a5922"
+  },
+  {
+    "opcode": 98,
+    "handler": "0x1401a4e3e"
+  },
+  {
+    "opcode": 99,
+    "handler": "0x1401a541d"
+  },
+  {
+    "opcode": 100,
+    "handler": "0x1401a4b92"
+  },
+  {
+    "opcode": 101,
+    "handler": "0x1401a497f"
+  },
+  {
+    "opcode": 102,
+    "handler": "0x1401a6636"
+  },
+  {
+    "opcode": 103,
+    "handler": "0x1401a668d"
+  },
+  {
+    "opcode": 104,
+    "handler": "0x1401a674e"
+  },
+  {
+    "opcode": 105,
+    "handler": "0x1401a6796"
+  },
+  {
+    "opcode": 106,
+    "handler": "0x1401a6830"
+  },
+  {
+    "opcode": 107,
+    "handler": "0x1401a689b"
+  },
+  {
+    "opcode": 108,
+    "handler": "0x1401a692f"
+  },
+  {
+    "opcode": 109,
+    "handler": "0x1401a6976"
+  },
+  {
+    "opcode": 110,
+    "handler": "0x1401a69c4"
+  },
+  {
+    "opcode": 111,
+    "handler": "0x1401a6a8b"
+  },
+  {
+    "opcode": 112,
+    "handler": "0x1401a6ae8"
+  },
+  {
+    "opcode": 113,
+    "handler": "0x1401a6b25"
+  },
+  {
+    "opcode": 114,
+    "handler": "0x1401a6bd5"
+  },
+  {
+    "opcode": 115,
+    "handler": "0x1401a6c39"
+  },
+  {
+    "opcode": 116,
+    "handler": "0x1401a6c8f"
+  },
+  {
+    "opcode": 117,
+    "handler": "0x1401a6d30"
+  },
+  {
+    "opcode": 118,
+    "handler": "0x1401a6d9d"
+  },
+  {
+    "opcode": 119,
+    "handler": "0x1401a6e37"
+  },
+  {
+    "opcode": 120,
+    "handler": "0x1401a6eda"
+  },
+  {
+    "opcode": 121,
+    "handler": "0x1401a6f23"
+  },
+  {
+    "opcode": 122,
+    "handler": "0x1401a6f5f"
+  },
+  {
+    "opcode": 123,
+    "handler": "0x1401a6fb3"
+  },
+  {
+    "opcode": 124,
+    "handler": "0x1401a6fea"
+  },
+  {
+    "opcode": 125,
+    "handler": "0x1401a704a"
+  },
+  {
+    "opcode": 126,
+    "handler": "0x1401a713f"
+  },
+  {
+    "opcode": 127,
+    "handler": "0x1401a718d"
+  },
+  {
+    "opcode": 128,
+    "handler": "0x1401a7258"
+  },
+  {
+    "opcode": 129,
+    "handler": "0x1401a72c0"
+  },
+  {
+    "opcode": 130,
+    "handler": "0x1401a72fe"
+  },
+  {
+    "opcode": 131,
+    "handler": "0x1401a7388"
+  },
+  {
+    "opcode": 132,
+    "handler": "0x1401a73cf"
+  },
+  {
+    "opcode": 133,
+    "handler": "0x1401a73f5"
+  },
+  {
+    "opcode": 134,
+    "handler": "0x1401a7447"
+  },
+  {
+    "opcode": 135,
+    "handler": "0x1401a7482"
+  },
+  {
+    "opcode": 136,
+    "handler": "0x1401a74f8"
+  },
+  {
+    "opcode": 137,
+    "handler": "0x1401a7553"
+  },
+  {
+    "opcode": 138,
+    "handler": "0x1401a7587"
+  },
+  {
+    "opcode": 139,
+    "handler": "0x1401a75b4"
+  },
+  {
+    "opcode": 140,
+    "handler": "0x1401a7623"
+  },
+  {
+    "opcode": 141,
+    "handler": "0x1401a7669"
+  },
+  {
+    "opcode": 142,
+    "handler": "0x1401a76dd"
+  },
+  {
+    "opcode": 143,
+    "handler": "0x1401a7735"
+  },
+  {
+    "opcode": 144,
+    "handler": "0x1401a7766"
+  },
+  {
+    "opcode": 145,
+    "handler": "0x1401a7786"
+  },
+  {
+    "opcode": 146,
+    "handler": "0x1401a7798"
+  },
+  {
+    "opcode": 147,
+    "handler": "0x1401a780c"
+  },
+  {
+    "opcode": 148,
+    "handler": "0x1401a7859"
+  },
+  {
+    "opcode": 149,
+    "handler": "0x1401a78ab"
+  },
+  {
+    "opcode": 150,
+    "handler": "0x1401a7901"
+  },
+  {
+    "opcode": 151,
+    "handler": "0x1401a7960"
+  },
+  {
+    "opcode": 152,
+    "handler": "0x1401a79eb"
+  },
+  {
+    "opcode": 153,
+    "handler": "0x1401a7e90"
+  },
+  {
+    "opcode": 154,
+    "handler": "0x1401a7fae"
+  },
+  {
+    "opcode": 155,
+    "handler": "0x1401a8045"
+  },
+  {
+    "opcode": 156,
+    "handler": "0x1401a80b6"
+  },
+  {
+    "opcode": 157,
+    "handler": "0x1401a8193"
+  },
+  {
+    "opcode": 158,
+    "handler": "0x1401a820c"
+  },
+  {
+    "opcode": 159,
+    "handler": "0x1401a825b"
+  },
+  {
+    "opcode": 160,
+    "handler": "0x1401a8272"
+  },
+  {
+    "opcode": 161,
+    "handler": "0x1401a82b2"
+  },
+  {
+    "opcode": 162,
+    "handler": "0x1401a8388"
+  },
+  {
+    "opcode": 163,
+    "handler": "0x1401a83f3"
+  },
+  {
+    "opcode": 164,
+    "handler": "0x1401a8494"
+  },
+  {
+    "opcode": 165,
+    "handler": "0x1401a8522"
+  },
+  {
+    "opcode": 166,
+    "handler": "0x1401a8588"
+  },
+  {
+    "opcode": 167,
+    "handler": "0x1401a8662"
+  },
+  {
+    "opcode": 168,
+    "handler": "0x1401a8680"
+  },
+  {
+    "opcode": 169,
+    "handler": "0x1401a86d6"
+  },
+  {
+    "opcode": 170,
+    "handler": "0x1401a872e"
+  },
+  {
+    "opcode": 171,
+    "handler": "0x1401a8733"
+  },
+  {
+    "opcode": 172,
+    "handler": "0x1401a87be"
+  },
+  {
+    "opcode": 173,
+    "handler": "0x1401a8870"
+  },
+  {
+    "opcode": 174,
+    "handler": "0x1401a88b4"
+  },
+  {
+    "opcode": 175,
+    "handler": "0x1401a88e5"
+  },
+  {
+    "opcode": 176,
+    "handler": "0x1401a8940"
+  },
+  {
+    "opcode": 177,
+    "handler": "0x1401a89c6"
+  },
+  {
+    "opcode": 178,
+    "handler": "0x1401a8a22"
+  },
+  {
+    "opcode": 179,
+    "handler": "0x1401a8a5d"
+  },
+  {
+    "opcode": 180,
+    "handler": "0x1401a8b0d"
+  },
+  {
+    "opcode": 181,
+    "handler": "0x1401a8b69"
+  },
+  {
+    "opcode": 182,
+    "handler": "0x1401a8bf3"
+  },
+  {
+    "opcode": 183,
+    "handler": "0x1401a8c95"
+  },
+  {
+    "opcode": 184,
+    "handler": "0x1401a8cc4"
+  },
+  {
+    "opcode": 185,
+    "handler": "0x1401a8d09"
+  },
+  {
+    "opcode": 186,
+    "handler": "0x1401a8da1"
+  },
+  {
+    "opcode": 187,
+    "handler": "0x1401a8dd6"
+  },
+  {
+    "opcode": 188,
+    "handler": "0x1401a8e1b"
+  },
+  {
+    "opcode": 189,
+    "handler": "0x1401a8e40"
+  },
+  {
+    "opcode": 190,
+    "handler": "0x1401a8e73"
+  },
+  {
+    "opcode": 191,
+    "handler": "0x1401a8ea8"
+  },
+  {
+    "opcode": 192,
+    "handler": "0x1401a8f3f"
+  },
+  {
+    "opcode": 193,
+    "handler": "0x1401a8ff3"
+  },
+  {
+    "opcode": 194,
+    "handler": "0x1401a9037"
+  },
+  {
+    "opcode": 195,
+    "handler": "0x1401a9058"
+  },
+  {
+    "opcode": 196,
+    "handler": "0x1401a9122"
+  },
+  {
+    "opcode": 197,
+    "handler": "0x1401a91d9"
+  },
+  {
+    "opcode": 198,
+    "handler": "0x1401a9218"
+  },
+  {
+    "opcode": 199,
+    "handler": "0x1401a92c4"
+  },
+  {
+    "opcode": 200,
+    "handler": "0x1401a9342"
+  },
+  {
+    "opcode": 201,
+    "handler": "0x1401a9432"
+  },
+  {
+    "opcode": 202,
+    "handler": "0x1401a949e"
+  },
+  {
+    "opcode": 203,
+    "handler": "0x1401a94ff"
+  },
+  {
+    "opcode": 204,
+    "handler": "0x1401a9574"
+  },
+  {
+    "opcode": 205,
+    "handler": "0x1401a95cd"
+  },
+  {
+    "opcode": 206,
+    "handler": "0x1401a960d"
+  },
+  {
+    "opcode": 207,
+    "handler": "0x1401a9637"
+  },
+  {
+    "opcode": 208,
+    "handler": "0x1401a96d4"
+  },
+  {
+    "opcode": 209,
+    "handler": "0x1401a9775"
+  },
+  {
+    "opcode": 210,
+    "handler": "0x1401a97fc"
+  },
+  {
+    "opcode": 211,
+    "handler": "0x1401a98a4"
+  },
+  {
+    "opcode": 212,
+    "handler": "0x1401a9954"
+  },
+  {
+    "opcode": 213,
+    "handler": "0x1401a99d9"
+  },
+  {
+    "opcode": 214,
+    "handler": "0x1401a9a28"
+  },
+  {
+    "opcode": 215,
+    "handler": "0x1401a9a41"
+  },
+  {
+    "opcode": 216,
+    "handler": "0x1401a9a81"
+  },
+  {
+    "opcode": 217,
+    "handler": "0x1401a9ac8"
+  },
+  {
+    "opcode": 218,
+    "handler": "0x1401a9b48"
+  },
+  {
+    "opcode": 219,
+    "handler": "0x1401a9baa"
+  },
+  {
+    "opcode": 220,
+    "handler": "0x1401a9bee"
+  },
+  {
+    "opcode": 221,
+    "handler": "0x1401a9cd0"
+  },
+  {
+    "opcode": 222,
+    "handler": "0x1401a9d35"
+  },
+  {
+    "opcode": 223,
+    "handler": "0x1401a9db7"
+  },
+  {
+    "opcode": 224,
+    "handler": "0x1401a9e44"
+  },
+  {
+    "opcode": 225,
+    "handler": "0x1401a9e90"
+  },
+  {
+    "opcode": 226,
+    "handler": "0x1401a9f39"
+  },
+  {
+    "opcode": 227,
+    "handler": "0x1401a9fcf"
+  },
+  {
+    "opcode": 228,
+    "handler": "0x1401aa04b"
+  },
+  {
+    "opcode": 229,
+    "handler": "0x1401aa090"
+  },
+  {
+    "opcode": 230,
+    "handler": "0x1401aa0ce"
+  },
+  {
+    "opcode": 231,
+    "handler": "0x1401aa163"
+  },
+  {
+    "opcode": 232,
+    "handler": "0x1401aa1dc"
+  },
+  {
+    "opcode": 233,
+    "handler": "0x1401aa270"
+  },
+  {
+    "opcode": 234,
+    "handler": "0x1401aa2cf"
+  },
+  {
+    "opcode": 235,
+    "handler": "0x1401aa2f0"
+  },
+  {
+    "opcode": 236,
+    "handler": "0x1401aa33e"
+  },
+  {
+    "opcode": 237,
+    "handler": "0x1401aa382"
+  },
+  {
+    "opcode": 238,
+    "handler": "0x1401aa3c5"
+  },
+  {
+    "opcode": 239,
+    "handler": "0x1401aa484"
+  },
+  {
+    "opcode": 240,
+    "handler": "0x1401aa4b8"
+  },
+  {
+    "opcode": 241,
+    "handler": "0x1401aa515"
+  },
+  {
+    "opcode": 242,
+    "handler": "0x1401aa549"
+  },
+  {
+    "opcode": 243,
+    "handler": "0x1401aa5b0"
+  },
+  {
+    "opcode": 244,
+    "handler": "0x1401aa610"
+  },
+  {
+    "opcode": 245,
+    "handler": "0x1401aa6bb"
+  },
+  {
+    "opcode": 246,
+    "handler": "0x1401aa741"
+  },
+  {
+    "opcode": 247,
+    "handler": "0x1401aa786"
+  },
+  {
+    "opcode": 248,
+    "handler": "0x1401aa85e"
+  },
+  {
+    "opcode": 249,
+    "handler": "0x1401aa8e9"
+  },
+  {
+    "opcode": 250,
+    "handler": "0x1401aa974"
+  },
+  {
+    "opcode": 251,
+    "handler": "0x1401aaa00"
+  },
+  {
+    "opcode": 252,
+    "handler": "0x1401aaa78"
+  },
+  {
+    "opcode": 253,
+    "handler": "0x1401aaab4"
+  },
+  {
+    "opcode": 254,
+    "handler": "0x1401aab0c"
+  },
+  {
+    "opcode": 255,
+    "handler": "0x1401aab70"
+  }
+]

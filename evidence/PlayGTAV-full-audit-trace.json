@@ -1,0 +1,85 @@
+{
+  "stop": "unmodeled raw SYSCALL",
+  "rip": "0x140202cf7",
+  "segments": 1,
+  "landmarks": {
+    "0x140210266": 1,
+    "0x1401ddaf6": 1,
+    "0x1401a314c": 422
+  },
+  "apis": [
+    {
+      "module": "ntdll.dll",
+      "api": "RtlAllocateHeap",
+      "arguments": [
+        "0x7ffd8000",
+        "0x0",
+        "0x1a8",
+        "0x1401aac04"
+      ],
+      "hook_observations": 1,
+      "return_address": "0x1401a6059",
+      "modeled_return": "0x50000000"
+    },
+    {
+      "module": "ntdll.dll",
+      "api": "ZwOpenSection",
+      "arguments": [
+        "0x703fe8f0",
+        "0x5",
+        "0x703fe788",
+        "0x1401aac04"
+      ],
+      "hook_observations": 2,
+      "return_address": "0x1401a6059",
+      "object_name": "\\KnownDlls\\ntdll.dll"
+    },
+    {
+      "module": "ntdll.dll",
+      "api": "ZwMapViewOfSection",
+      "arguments": [
+        "0x10001",
+        "0xffffffffffffffff",
+        "0x703fe690",
+        "0x0"
+      ],
+      "hook_observations": 3,
+      "return_address": "0x1401a6059",
+      "stack_arguments": [
+        "0x0",
+        "0x703fe7b8",
+        "0x703fe8c0",
+        "0x1",
+        "0x0",
+        "0x2"
+      ],
+      "mapped_base": "0x40000000",
+      "mapped_size": 2539520
+    },
+    {
+      "module": "ntdll.dll",
+      "api": "ZwUnmapViewOfSection",
+      "arguments": [
+        "0xffffffffffffffff",
+        "0x40000000",
+        "0x2",
+        "0x1401aac04"
+      ],
+      "hook_observations": 4,
+      "return_address": "0x1401a6059"
+    },
+    {
+      "module": "ntdll.dll",
+      "api": "ZwClose",
+      "arguments": [
+        "0x10001",
+        "0x8",
+        "0x1",
+        "0x1401aac04"
+      ],
+      "hook_observations": 5,
+      "return_address": "0x1401a6059"
+    }
+  ],
+  "limitation": "Fresh original PE in private Unicorn process model; APIs substituted, no sample host execution. Timing and environment are synthetic."
+}

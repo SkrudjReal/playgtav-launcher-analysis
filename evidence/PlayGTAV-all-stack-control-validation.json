@@ -1,0 +1,149 @@
+{
+  "limitation": "Private stack/control checks; indirect target reachability remains separate.",
+  "operations": [
+    {
+      "opcode": 14,
+      "operation": "push_virtual_sp",
+      "width": 2,
+      "verified_cases": 32
+    },
+    {
+      "opcode": 104,
+      "operation": "push_virtual_sp",
+      "width": 2,
+      "verified_cases": 32
+    },
+    {
+      "opcode": 147,
+      "operation": "push_virtual_sp",
+      "width": 2,
+      "verified_cases": 32
+    },
+    {
+      "opcode": 205,
+      "operation": "push_virtual_sp",
+      "width": 2,
+      "verified_cases": 32
+    },
+    {
+      "opcode": 89,
+      "operation": "push_virtual_sp",
+      "width": 4,
+      "verified_cases": 32
+    },
+    {
+      "opcode": 108,
+      "operation": "push_virtual_sp",
+      "width": 4,
+      "verified_cases": 32
+    },
+    {
+      "opcode": 134,
+      "operation": "push_virtual_sp",
+      "width": 4,
+      "verified_cases": 32
+    },
+    {
+      "opcode": 188,
+      "operation": "push_virtual_sp",
+      "width": 4,
+      "verified_cases": 32
+    },
+    {
+      "opcode": 189,
+      "operation": "push_virtual_sp",
+      "width": 4,
+      "verified_cases": 32
+    },
+    {
+      "opcode": 224,
+      "operation": "push_virtual_sp",
+      "width": 4,
+      "verified_cases": 32
+    },
+    {
+      "opcode": 237,
+      "operation": "push_virtual_sp",
+      "width": 4,
+      "verified_cases": 32
+    },
+    {
+      "opcode": 79,
+      "operation": "push_virtual_sp",
+      "width": 8,
+      "verified_cases": 32
+    },
+    {
+      "opcode": 132,
+      "operation": "push_virtual_sp",
+      "width": 8,
+      "verified_cases": 32
+    },
+    {
+      "opcode": 167,
+      "operation": "push_virtual_sp",
+      "width": 8,
+      "verified_cases": 32
+    },
+    {
+      "opcode": 194,
+      "operation": "push_virtual_sp",
+      "width": 8,
+      "verified_cases": 32
+    },
+    {
+      "opcode": 5,
+      "operation": "assign_virtual_sp",
+      "width": 2,
+      "verified_cases": 32
+    },
+    {
+      "opcode": 144,
+      "operation": "assign_virtual_sp",
+      "width": 2,
+      "verified_cases": 32
+    },
+    {
+      "opcode": 159,
+      "operation": "assign_virtual_sp",
+      "width": 2,
+      "verified_cases": 32
+    },
+    {
+      "opcode": 234,
+      "operation": "assign_virtual_sp",
+      "width": 2,
+      "verified_cases": 32
+    },
+    {
+      "opcode": 55,
+      "operation": "assign_virtual_sp",
+      "width": 4,
+      "verified_cases": 32
+    },
+    {
+      "opcode": 206,
+      "operation": "assign_virtual_sp",
+      "width": 4,
+      "verified_cases": 32
+    },
+    {
+      "opcode": 7,
+      "operation": "assign_virtual_sp",
+      "width": 8,
+      "verified_cases": 32
+    },
+    {
+      "opcode": 145,
+      "operation": "assign_virtual_sp",
+      "width": 8,
+      "verified_cases": 32
+    },
+    {
+      "opcode": 18,
+      "operation": "pop_virtual_ip",
+      "width": 8,
+      "verified_cases": 32
+    }
+  ]
+}

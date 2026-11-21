@@ -1,0 +1,307 @@
+{
+  "limitation": "Observed native destinations, not a complete CFG. Duplicate targets group transfers from multiple protected contexts.",
+  "transfer_count": 2539,
+  "unique_targets": 35,
+  "by_vm": {
+    "loader": 2509,
+    "application": 30
+  },
+  "targets": [
+    {
+      "vm": "loader",
+      "opcode": 57,
+      "target": "0x1401d67bd",
+      "export": null,
+      "count": 2471,
+      "region": "sample_protection"
+    },
+    {
+      "vm": "loader",
+      "opcode": 57,
+      "target": "0x1401d6ae4",
+      "export": null,
+      "count": 1,
+      "region": "sample_protection"
+    },
+    {
+      "vm": "loader",
+      "opcode": 57,
+      "target": "0x1401facb7",
+      "export": null,
+      "count": 3,
+      "region": "sample_protection"
+    },
+    {
+      "vm": "loader",
+      "opcode": 57,
+      "target": "0x1401b13a8",
+      "export": null,
+      "count": 6,
+      "region": "sample_protection"
+    },
+    {
+      "vm": "loader",
+      "opcode": 57,
+      "target": "0x1401a3300",
+      "export": null,
+      "count": 10,
+      "region": "sample_protection"
+    },
+    {
+      "vm": "loader",
+      "opcode": 57,
+      "target": "0x14010e02e",
+      "export": null,
+      "count": 2,
+      "region": "sample_protection"
+    },
+    {
+      "vm": "loader",
+      "opcode": 110,
+      "target": "0x1401b13a8",
+      "export": null,
+      "count": 4,
+      "region": "sample_protection"
+    },
+    {
+      "vm": "loader",
+      "opcode": 110,
+      "target": "0x14021555d",
+      "export": null,
+      "count": 1,
+      "region": "sample_protection"
+    },
+    {
+      "vm": "loader",
+      "opcode": 110,
+      "target": "0x1401d4db9",
+      "export": null,
+      "count": 6,
+      "region": "sample_protection"
+    },
+    {
+      "vm": "application",
+      "opcode": 110,
+      "target": "0x14006ef14",
+      "export": null,
+      "count": 1,
+      "region": "sample_protection"
+    },
+    {
+      "vm": "application",
+      "opcode": 110,
+      "target": "0x14006b0f0",
+      "export": null,
+      "count": 1,
+      "region": "sample_protection"
+    },
+    {
+      "vm": "application",
+      "opcode": 57,
+      "target": "0x14006a1f4",
+      "export": null,
+      "count": 2,
+      "region": "sample_protection"
+    },
+    {
+      "vm": "application",
+      "opcode": 110,
+      "target": "0x1400d4e92",
+      "export": null,
+      "count": 1,
+      "region": "sample_protection"
+    },
+    {
+      "vm": "application",
+      "opcode": 110,
+      "target": "0x14006a1f4",
+      "export": null,
+      "count": 1,
+      "region": "sample_protection"
+    },
+    {
+      "vm": "application",
+      "opcode": 57,
+      "target": "0x1400ddab6",
+      "export": null,
+      "count": 1,
+      "region": "sample_protection"
+    },
+    {
+      "vm": "application",
+      "opcode": 57,
+      "target": "0x140069f18",
+      "export": null,
+      "count": 1,
+      "region": "sample_protection"
+    },
+    {
+      "vm": "application",
+      "opcode": 110,
+      "target": "0x14006efe0",
+      "export": null,
+      "count": 1,
+      "region": "sample_protection"
+    },
+    {
+      "vm": "application",
+      "opcode": 57,
+      "target": "0x14008aa79",
+      "export": null,
+      "count": 1,
+      "region": "sample_protection"
+    },
+    {
+      "vm": "application",
+      "opcode": 57,
+      "target": "0x14006b16c",
+      "export": null,
+      "count": 1,
+      "region": "sample_protection"
+    },
+    {
+      "vm": "loader",
+      "opcode": 110,
+      "target": "0x14010b3db",
+      "export": null,
+      "count": 1,
+      "region": "sample_protection"
+    },
+    {
+      "vm": "loader",
+      "opcode": 110,
+      "target": "0x14010d1ed",
+      "export": null,
+      "count": 1,
+      "region": "sample_protection"
+    },
+    {
+      "vm": "loader",
+      "opcode": 110,
+      "target": "0x140202cf5",
+      "export": null,
+      "count": 1,
+      "region": "sample_protection"
+    },
+    {
+      "vm": "loader",
+      "opcode": 110,
+      "target": "0x1401afb06",
+      "export": null,
+      "count": 1,
+      "region": "sample_protection"
+    },
+    {
+      "vm": "loader",
+      "opcode": 57,
+      "target": "0x14000d838",
+      "export": null,
+      "count": 1,
+      "region": "native_text"
+    },
+    {
+      "vm": "application",
+      "opcode": 57,
+      "target": "0x1400e5dd8",
+      "export": null,
+      "count": 1,
+      "region": "sample_protection"
+    },
+    {
+      "vm": "application",
+      "opcode": 110,
+      "target": "0x14008a6ce",
+      "export": null,
+      "count": 1,
+      "region": "sample_protection"
+    },
+    {
+      "vm": "application",
+      "opcode": 57,
+      "target": "0x1400d6e17",
+      "export": null,
+      "count": 1,
+      "region": "sample_protection"
+    },
+    {
+      "vm": "application",
+      "opcode": 57,
+      "target": "0x1400aaa4b",
+      "export": null,
+      "count": 1,
+      "region": "sample_protection"
+    },
+    {
+      "vm": "application",
+      "opcode": 110,
+      "target": "0x14004cd5f",
+      "export": null,
+      "count": 1,
+      "region": "sample_protection"
+    },
+    {
+      "vm": "application",
+      "opcode": 57,
+      "target": "0x14004e6ac",
+      "export": null,
+      "count": 1,
+      "region": "sample_protection"
+    },
+    {
+      "vm": "application",
+      "opcode": 110,
+      "target": "0x14002d7d0",
+      "export": null,
+      "count": 3,
+      "region": "native_text"
+    },
+    {
+      "vm": "application",
+      "opcode": 57,
+      "target": "0x1400ac017",
+      "export": null,
+      "count": 3,
+      "region": "sample_protection"
+    },
+    {
+      "vm": "application",
+      "opcode": 110,
+      "target": "0x1400d49d9",
+      "export": null,
+      "count": 3,
+      "region": "sample_protection"
+    },
+    {
+      "vm": "application",
+      "opcode": 110,
+      "target": "0x1400a0605",
+      "export": null,
+      "count": 1,
+      "region": "sample_protection"
+    },
+    {
+      "vm": "application",
+      "opcode": 57,
+      "target": "0x1400b9da4",
+      "export": null,
+      "count": 1,
+      "region": "sample_protection"
+    },
+    {
+      "vm": "application",
+      "opcode": 110,
+      "target": "0x1400bda22",
+      "export": null,
+      "count": 1,
+      "region": "sample_protection"
+    },
+    {
+      "vm": "application",
+      "opcode": 110,
+      "target": "0x140002e52",
+      "export": null,
+      "count": 1,
+      "region": "native_text"
+    }
+  ]
+}

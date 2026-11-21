@@ -1,0 +1,53 @@
+{
+  "limitation": "Guest-image values at every byte offset matching modeled DLL exports; candidate pointers, not a proven restored IAT or proof of execution.",
+  "entries": [
+    {
+      "rva": "0x106000",
+      "pointer": "0x181057680",
+      "module": "kernel32.dll",
+      "api": "ReadFile"
+    },
+    {
+      "rva": "0x106010",
+      "pointer": "0x18318ab90",
+      "module": "shell32.dll",
+      "api": "CommandLineToArgvW"
+    },
+    {
+      "rva": "0x106028",
+      "pointer": "0x18103c790",
+      "module": "kernel32.dll",
+      "api": "GetModuleHandleA"
+    },
+    {
+      "rva": "0x106030",
+      "pointer": "0x181042c80",
+      "module": "kernel32.dll",
+      "api": "LoadLibraryA"
+    },
+    {
+      "rva": "0x106038",
+      "pointer": "0x181033140",
+      "module": "kernel32.dll",
+      "api": "GetProcAddress"
+    },
+    {
+      "rva": "0x106040",
+      "pointer": "0x180031240",
+      "module": "ntdll.dll",
+      "api": "RtlAllocateHeap"
+    },
+    {
+      "rva": "0x106048",
+      "pointer": "0x181023e50",
+      "module": "kernel32.dll",
+      "api": "HeapFree"
+    },
+    {
+      "rva": "0x106050",
+      "pointer": "0x1810417a0",
+      "module": "kernel32.dll",
+      "api": "FatalExit"
+    }
+  ]
+}

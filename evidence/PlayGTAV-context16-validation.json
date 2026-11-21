@@ -1,0 +1,122 @@
+{
+  "limitation": "Concrete decoder, key, stack and single context write checks; caller offset bounds still need analysis.",
+  "operations": [
+    {
+      "opcode": 82,
+      "operation": "pop_context_u16_offset",
+      "value_width": 8,
+      "encoded_offset_width": 2,
+      "verified_cases": 32,
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 16
+        },
+        {
+          "op": "inc",
+          "bits": 16
+        },
+        {
+          "op": "neg",
+          "bits": 16
+        },
+        {
+          "op": "rol",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "not",
+          "bits": 16
+        },
+        {
+          "op": "rol",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "not",
+          "bits": 16
+        }
+      ]
+    },
+    {
+      "opcode": 125,
+      "operation": "pop_context_u16_offset",
+      "value_width": 8,
+      "encoded_offset_width": 2,
+      "verified_cases": 32,
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 16
+        },
+        {
+          "op": "inc",
+          "bits": 16
+        },
+        {
+          "op": "neg",
+          "bits": 16
+        },
+        {
+          "op": "rol",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "not",
+          "bits": 16
+        },
+        {
+          "op": "rol",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "not",
+          "bits": 16
+        }
+      ]
+    },
+    {
+      "opcode": 185,
+      "operation": "pop_context_u16_offset",
+      "value_width": 8,
+      "encoded_offset_width": 2,
+      "verified_cases": 32,
+      "recipe": [
+        {
+          "op": "xor_key",
+          "bits": 16
+        },
+        {
+          "op": "inc",
+          "bits": 16
+        },
+        {
+          "op": "neg",
+          "bits": 16
+        },
+        {
+          "op": "rol",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "not",
+          "bits": 16
+        },
+        {
+          "op": "rol",
+          "bits": 16,
+          "value": 1
+        },
+        {
+          "op": "not",
+          "bits": 16
+        }
+      ]
+    }
+  ]
+}

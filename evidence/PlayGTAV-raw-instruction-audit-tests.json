@@ -1,0 +1,53 @@
+[
+  {
+    "case": "SYSCALL",
+    "stop": "unmodeled raw SYSCALL",
+    "events": [
+      {
+        "raw_instruction": "SYSCALL",
+        "rip": "0x100000",
+        "rax": "0x1234",
+        "arguments": [
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "case": "SYSENTER",
+    "stop": "unmodeled raw SYSENTER",
+    "events": [
+      {
+        "raw_instruction": "SYSENTER",
+        "rip": "0x100000",
+        "rax": "0x1234",
+        "arguments": [
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0",
+          "0x0"
+        ]
+      }
+    ]
+  },
+  {
+    "case": "INT2E",
+    "stop": "unmodeled interrupt 0x2e",
+    "events": [
+      {
+        "interrupt": 46,
+        "rip": "0x100002"
+      }
+    ]
+  },
+  {
+    "case": "control",
+    "stop": "budget",
+    "events": []
+  }
+]

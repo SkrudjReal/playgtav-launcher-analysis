@@ -1,0 +1,255 @@
+{
+  "limitation": "Bounded private memory value/stack checks; decoder, flags and unseen side effects still require analysis.",
+  "results": [
+    {
+      "opcode": 1,
+      "handler": "0x1400c83d6",
+      "operation": "load",
+      "width": 4,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "ffffffff",
+        "expected": "00000000",
+        "stack_delta": 4
+      }
+    },
+    {
+      "opcode": 2,
+      "handler": "0x1400c8ae3",
+      "operation": "load",
+      "width": 4,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "00000170",
+        "expected": "00000000",
+        "stack_delta": 4
+      }
+    },
+    {
+      "opcode": 10,
+      "handler": "0x1400c8780",
+      "operation": "load",
+      "width": 4,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "fffffe8f",
+        "expected": "00000000",
+        "stack_delta": 4
+      }
+    },
+    {
+      "opcode": 11,
+      "handler": "0x1400c7f04",
+      "operation": "load",
+      "width": 4,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 17,
+      "handler": "0x1400c81ae",
+      "operation": "store",
+      "width": 4,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 23,
+      "handler": "0x1400c7fba",
+      "operation": "load",
+      "width": 8,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 28,
+      "handler": "0x1400c7f47",
+      "operation": "load",
+      "width": 4,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 36,
+      "handler": "0x1400c92e7",
+      "operation": "load",
+      "width": 1,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "0008",
+        "expected": "0000",
+        "stack_delta": 6
+      }
+    },
+    {
+      "opcode": 36,
+      "handler": "0x1400c92e7",
+      "operation": "load",
+      "width": 2,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "0008",
+        "expected": "0000",
+        "stack_delta": 6
+      }
+    },
+    {
+      "opcode": 67,
+      "handler": "0x1400c7f91",
+      "operation": "load",
+      "width": 8,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 68,
+      "handler": "0x1400c7e88",
+      "operation": "load",
+      "width": 1,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "00a5",
+        "expected": "0000",
+        "stack_delta": 6
+      }
+    },
+    {
+      "opcode": 68,
+      "handler": "0x1400c7e88",
+      "operation": "load",
+      "width": 2,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 87,
+      "handler": "0x1400c81fa",
+      "operation": "store",
+      "width": 8,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 101,
+      "handler": "0x1400c8168",
+      "operation": "store",
+      "width": 4,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 123,
+      "handler": "0x1400ca79b",
+      "operation": "load",
+      "width": 1,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "00a5",
+        "expected": "0000",
+        "stack_delta": 6
+      }
+    },
+    {
+      "opcode": 123,
+      "handler": "0x1400ca79b",
+      "operation": "load",
+      "width": 2,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 126,
+      "handler": "0x1400ca927",
+      "operation": "load",
+      "width": 4,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 138,
+      "handler": "0x1400cad6f",
+      "operation": "load",
+      "width": 1,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "00a5",
+        "expected": "0000",
+        "stack_delta": 6
+      }
+    },
+    {
+      "opcode": 138,
+      "handler": "0x1400cad6f",
+      "operation": "load",
+      "width": 2,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 143,
+      "handler": "0x1400caf1d",
+      "operation": "load",
+      "width": 8,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 184,
+      "handler": "0x1400cc4ac",
+      "operation": "store",
+      "width": 8,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 193,
+      "handler": "0x1400cc7db",
+      "operation": "store",
+      "width": 8,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 216,
+      "handler": "0x1400cd269",
+      "operation": "load",
+      "width": 1,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "00a5",
+        "expected": "0000",
+        "stack_delta": 6
+      }
+    },
+    {
+      "opcode": 216,
+      "handler": "0x1400cd269",
+      "operation": "load",
+      "width": 2,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 228,
+      "handler": "0x1400cd833",
+      "operation": "load",
+      "width": 4,
+      "passed_32_cases": false,
+      "failure": {
+        "value": "0x0",
+        "actual": "ffffffff",
+        "expected": "00000000",
+        "stack_delta": 4
+      }
+    }
+  ]
+}

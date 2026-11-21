@@ -1,0 +1,9 @@
+{
+  "opcode": 36,
+  "operation": "shrd",
+  "width": 4,
+  "stack_operands": "value32, source32, count16",
+  "stack_delta": 6,
+  "verified_cases": 32,
+  "limitation": "Result and stack effects only; flags and indirect caller targets remain separate."
+}

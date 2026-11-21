@@ -1,0 +1,14 @@
+{
+  "verified_dispatches": 14891,
+  "operations": [
+    "xor encoded byte with previous key low byte",
+    "NOT8",
+    "ROL8 1",
+    "NOT8",
+    "ROL8 1",
+    "SUB8 0x9f",
+    "key low byte XOR opcode"
+  ],
+  "table": "0x1400ce3ec",
+  "limitation": "Verified on the observed INIT path; remaining bytecode paths need reachability analysis."
+}

@@ -1,0 +1,109 @@
+{
+  "limitation": "Private frame tests establish register/status-flag restore and return layout; how VM prepares each native target still needs caller analysis.",
+  "handlers": [
+    {
+      "vm": "application",
+      "opcode": 57,
+      "handler": "0x1400c93ef",
+      "verified_cases": 32,
+      "native_rsp_delta": 136,
+      "register_frame": {
+        "RDI": 0,
+        "R12": 8,
+        "RFLAGS": 16,
+        "R9": 24,
+        "RSI": 32,
+        "R14": 40,
+        "RAX": 48,
+        "R10": 56,
+        "R8": 64,
+        "R11": 72,
+        "RCX": 80,
+        "RBP": 88,
+        "RDX": 96,
+        "R15": 104,
+        "R13": 112,
+        "RBX": 120
+      },
+      "return_address_offset": 128
+    },
+    {
+      "vm": "application",
+      "opcode": 110,
+      "handler": "0x1400ca1ac",
+      "verified_cases": 32,
+      "native_rsp_delta": 136,
+      "register_frame": {
+        "RDI": 0,
+        "R12": 8,
+        "RFLAGS": 16,
+        "R9": 24,
+        "RSI": 32,
+        "R14": 40,
+        "RAX": 48,
+        "R10": 56,
+        "R8": 64,
+        "R11": 72,
+        "RCX": 80,
+        "RBP": 88,
+        "RDX": 96,
+        "R15": 104,
+        "R13": 112,
+        "RBX": 120
+      },
+      "return_address_offset": 128
+    },
+    {
+      "vm": "loader",
+      "opcode": 57,
+      "handler": "0x1401a5c06",
+      "verified_cases": 32,
+      "native_rsp_delta": 136,
+      "register_frame": {
+        "RDI": 0,
+        "R12": 8,
+        "RFLAGS": 16,
+        "R9": 24,
+        "RSI": 32,
+        "R14": 40,
+        "RAX": 48,
+        "R10": 56,
+        "R8": 64,
+        "R11": 72,
+        "RCX": 80,
+        "RBP": 88,
+        "RDX": 96,
+        "R15": 104,
+        "R13": 112,
+        "RBX": 120
+      },
+      "return_address_offset": 128
+    },
+    {
+      "vm": "loader",
+      "opcode": 110,
+      "handler": "0x1401a69c4",
+      "verified_cases": 32,
+      "native_rsp_delta": 136,
+      "register_frame": {
+        "RDI": 0,
+        "R12": 8,
+        "RFLAGS": 16,
+        "R9": 24,
+        "RSI": 32,
+        "R14": 40,
+        "RAX": 48,
+        "R10": 56,
+        "R8": 64,
+        "R11": 72,
+        "RCX": 80,
+        "RBP": 88,
+        "RDX": 96,
+        "R15": 104,
+        "R13": 112,
+        "RBX": 120
+      },
+      "return_address_offset": 128
+    }
+  ]
+}

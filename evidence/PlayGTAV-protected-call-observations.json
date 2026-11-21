@@ -1,0 +1,406 @@
+{
+  "limitation": "First observed native-range or API endpoint after a protected call. Not a restored import table: wrappers may execute more logic and endpoints may vary by state.",
+  "calls": [
+    {
+      "callsite": "0x140002199",
+      "thunk": "0x1400f4dbe",
+      "observed_endpoints": [
+        "shell32.dll!CommandLineToArgvW"
+      ]
+    },
+    {
+      "callsite": "0x14001df3f",
+      "thunk": "0x140097971",
+      "observed_endpoints": [
+        "ntdll.dll!RtlAllocateHeap"
+      ]
+    },
+    {
+      "callsite": "0x14001da77",
+      "thunk": "0x1400bd1a9",
+      "observed_endpoints": [
+        "kernel32.dll!HeapFree"
+      ]
+    },
+    {
+      "callsite": "0x140016bf5",
+      "thunk": "0x1400e14b4",
+      "observed_endpoints": [
+        "ntdll.dll!RtlLeaveCriticalSection"
+      ]
+    },
+    {
+      "callsite": "0x140016b74",
+      "thunk": "0x1400b1e02",
+      "observed_endpoints": [
+        "ntdll.dll!RtlEnterCriticalSection"
+      ]
+    },
+    {
+      "callsite": "0x1400158a6",
+      "thunk": "0x14005eec0",
+      "observed_endpoints": [
+        "ntdll.dll!RtlEnterCriticalSection"
+      ]
+    },
+    {
+      "callsite": "0x1400257c2",
+      "thunk": "0x14004f8d3",
+      "observed_endpoints": [
+        "ntdll.dll!RtlEnterCriticalSection"
+      ]
+    },
+    {
+      "callsite": "0x14002adcf",
+      "thunk": "0x1400d93d6",
+      "observed_endpoints": [
+        "kernel32.dll!CreateFileW"
+      ]
+    },
+    {
+      "callsite": "0x14002ae74",
+      "thunk": "0x1400a8e7c",
+      "observed_endpoints": [
+        "kernel32.dll!GetFileType"
+      ]
+    },
+    {
+      "callsite": "0x14001c819",
+      "thunk": "0x140063503",
+      "observed_endpoints": [
+        "kernel32.dll!GetLastError"
+      ]
+    },
+    {
+      "callsite": "0x14001c84c",
+      "thunk": "0x1400551e9",
+      "observed_endpoints": [
+        "kernel32.dll!SetLastError"
+      ]
+    },
+    {
+      "callsite": "0x14001cc05",
+      "thunk": "0x140091b7d",
+      "observed_endpoints": [
+        "ntdll.dll!RtlAllocateHeap"
+      ]
+    },
+    {
+      "callsite": "0x14002562e",
+      "thunk": "0x1400ac1cf",
+      "observed_endpoints": [
+        "ntdll.dll!RtlEnterCriticalSection"
+      ]
+    },
+    {
+      "callsite": "0x140021d3e",
+      "thunk": "0x1400c1a56",
+      "observed_endpoints": [
+        "kernel32.dll!ReadFile"
+      ]
+    },
+    {
+      "callsite": "0x14001dcfb",
+      "thunk": "0x140054caa",
+      "observed_endpoints": [
+        "kernel32.dll!CloseHandle"
+      ]
+    },
+    {
+      "callsite": "0x140002b3c",
+      "thunk": "0x1400a2d99",
+      "observed_endpoints": [
+        "kernel32.dll!CreateProcessW"
+      ]
+    },
+    {
+      "callsite": "0x1400aaac0",
+      "thunk": "0x1400bf8a7",
+      "observed_endpoints": [
+        "0x1400aaac5",
+        "kernel32.dll!WaitForSingleObject"
+      ]
+    },
+    {
+      "callsite": "0x1400aaac8",
+      "thunk": "0x1400eb63c",
+      "observed_endpoints": [
+        "0x1400aaacd"
+      ]
+    },
+    {
+      "callsite": "0x1400aaad1",
+      "thunk": "0x140063dd3",
+      "observed_endpoints": [
+        "0x140005ad0"
+      ]
+    },
+    {
+      "callsite": "0x1400aaad7",
+      "thunk": "0x1400c1472",
+      "observed_endpoints": [
+        "ntdll.dll!RtlEnterCriticalSection"
+      ]
+    },
+    {
+      "callsite": "0x1400aaaea",
+      "thunk": "0x14009a457",
+      "observed_endpoints": [
+        "0x14002dc00"
+      ]
+    },
+    {
+      "callsite": "0x1400aaaf0",
+      "thunk": "0x140101ab5",
+      "observed_endpoints": [
+        "0x14002d020"
+      ]
+    },
+    {
+      "callsite": "0x1400aaaf6",
+      "thunk": "0x1400d8b39",
+      "observed_endpoints": [
+        "ntdll.dll!RtlEnterCriticalSection"
+      ]
+    },
+    {
+      "callsite": "0x1400aab08",
+      "thunk": "0x140102689",
+      "observed_endpoints": [
+        "0x1400aab0d"
+      ]
+    },
+    {
+      "callsite": "0x1400aab3b",
+      "thunk": "0x1400e9b45",
+      "observed_endpoints": [
+        "0x14002dc00"
+      ]
+    },
+    {
+      "callsite": "0x1400aab41",
+      "thunk": "0x1400abc7e",
+      "observed_endpoints": [
+        "0x140005ad0"
+      ]
+    },
+    {
+      "callsite": "0x1400aab47",
+      "thunk": "0x1400e4955",
+      "observed_endpoints": [
+        "0x1400aab4c"
+      ]
+    },
+    {
+      "callsite": "0x1400aab4f",
+      "thunk": "0x1400e3fb7",
+      "observed_endpoints": [
+        "0x1400aab54"
+      ]
+    },
+    {
+      "callsite": "0x1400aab80",
+      "thunk": "0x1400b7826",
+      "observed_endpoints": [
+        "0x140005ad0"
+      ]
+    },
+    {
+      "callsite": "0x1400aab86",
+      "thunk": "0x1400d0acd",
+      "observed_endpoints": [
+        "0x140005a40"
+      ]
+    },
+    {
+      "callsite": "0x1400aab8c",
+      "thunk": "0x1400ae4e7",
+      "observed_endpoints": [
+        "0x14000d5ac"
+      ]
+    },
+    {
+      "callsite": "0x1400aaba5",
+      "thunk": "0x14004a7b3",
+      "observed_endpoints": [
+        "0x14002d120"
+      ]
+    },
+    {
+      "callsite": "0x1400aabdf",
+      "thunk": "0x1400c6935",
+      "observed_endpoints": [
+        "kernel32.dll!WriteFile"
+      ]
+    },
+    {
+      "callsite": "0x1400aabe5",
+      "thunk": "0x1400a7b5c",
+      "observed_endpoints": [
+        "0x14000d498"
+      ]
+    },
+    {
+      "callsite": "0x1400aabeb",
+      "thunk": "0x14006346e",
+      "observed_endpoints": [
+        "0x14000d498"
+      ]
+    },
+    {
+      "callsite": "0x1400aabf1",
+      "thunk": "0x140064843",
+      "observed_endpoints": [
+        "kernel32.dll!WaitForSingleObject"
+      ]
+    },
+    {
+      "callsite": "0x1400aac17",
+      "thunk": "0x1400fa8e2",
+      "observed_endpoints": [
+        "0x14002d7d0",
+        "kernel32.dll!CloseHandle"
+      ]
+    },
+    {
+      "callsite": "0x1400aaaba",
+      "thunk": "0x1400a1d61",
+      "observed_endpoints": [
+        "0x140002de0"
+      ]
+    },
+    {
+      "callsite": "0x140002dfa",
+      "thunk": "0x1400afff6",
+      "observed_endpoints": [
+        "kernel32.dll!ReadFile"
+      ]
+    },
+    {
+      "callsite": "0x1400aac1d",
+      "thunk": "0x1400d231a",
+      "observed_endpoints": [
+        "0x140002d78"
+      ]
+    },
+    {
+      "callsite": "0x140002d9c",
+      "thunk": "0x140092413",
+      "observed_endpoints": [
+        "kernel32.dll!CloseHandle"
+      ]
+    },
+    {
+      "callsite": "0x1400aac3c",
+      "thunk": "0x1400d37c6",
+      "observed_endpoints": [
+        "kernel32.dll!CloseHandle"
+      ]
+    },
+    {
+      "callsite": "0x1400aac4e",
+      "thunk": "0x1400d1f1e",
+      "observed_endpoints": [
+        "0x140002e52"
+      ]
+    },
+    {
+      "callsite": "0x14000dfa7",
+      "thunk": "0x14004f7f5",
+      "observed_endpoints": [
+        "kernel32.dll!GetModuleHandleW"
+      ]
+    },
+    {
+      "callsite": "0x140019213",
+      "thunk": "0x1400ed4da",
+      "observed_endpoints": [
+        "0x140002dff"
+      ]
+    },
+    {
+      "callsite": "0x140002e1e",
+      "thunk": "0x14005783d",
+      "observed_endpoints": [
+        "kernel32.dll!GetModuleHandleW"
+      ]
+    },
+    {
+      "callsite": "0x14002edbf",
+      "thunk": "0x140092b60",
+      "observed_endpoints": [
+        "ntdll.dll!RtlDecodePointer"
+      ]
+    },
+    {
+      "callsite": "0x14000d12a",
+      "thunk": "0x1400d7787",
+      "observed_endpoints": [
+        "ntdll.dll!RtlDeleteCriticalSection"
+      ]
+    },
+    {
+      "callsite": "0x1400202dc",
+      "thunk": "0x14004a8ac",
+      "observed_endpoints": [
+        "ntdll.dll!RtlDeleteCriticalSection"
+      ]
+    },
+    {
+      "callsite": "0x14001582d",
+      "thunk": "0x1400bb2e9",
+      "observed_endpoints": [
+        "ntdll.dll!RtlDeleteCriticalSection"
+      ]
+    },
+    {
+      "callsite": "0x14001f9e1",
+      "thunk": "0x14004a050",
+      "observed_endpoints": [
+        "kernel32.dll!LoadLibraryExW"
+      ]
+    },
+    {
+      "callsite": "0x14001f9f3",
+      "thunk": "0x140091cc3",
+      "observed_endpoints": [
+        "kernel32.dll!GetLastError"
+      ]
+    },
+    {
+      "callsite": "0x14001fa92",
+      "thunk": "0x1400a3c85",
+      "observed_endpoints": [
+        "kernel32.dll!VirtualProtect"
+      ]
+    },
+    {
+      "callsite": "0x14001fac3",
+      "thunk": "0x1400b944c",
+      "observed_endpoints": [
+        "kernel32.dll!VirtualProtect"
+      ]
+    },
+    {
+      "callsite": "0x140019326",
+      "thunk": "0x1400a7502",
+      "observed_endpoints": [
+        "kernel32.dll!GetModuleHandleExW"
+      ]
+    },
+    {
+      "callsite": "0x1400192f6",
+      "thunk": "0x1400bdeef",
+      "observed_endpoints": [
+        "0x140002e4d"
+      ]
+    },
+    {
+      "callsite": "0x140002e4d",
+      "thunk": "0x14008ff53",
+      "observed_endpoints": [
+        "kernel32.dll!FatalExit"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "limitation": "Bounded concrete arithmetic result/stack checks only; no proof of complete flag or side-effect semantics.",
+  "results": [
+    {
+      "opcode": 160,
+      "handler": "0x1400cba5a",
+      "operation": "shr",
+      "width": 8,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 215,
+      "handler": "0x1400cd229",
+      "operation": "shr",
+      "width": 8,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 75,
+      "handler": "0x1400c8f83",
+      "operation": "shr",
+      "width": 8,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 66,
+      "handler": "0x1400c8e90",
+      "operation": "shr",
+      "width": 1,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 66,
+      "handler": "0x1400c8e90",
+      "operation": "shr",
+      "width": 2,
+      "passed_32_cases": false,
+      "failure": {
+        "x": "0xffff",
+        "y": "0x0",
+        "expected": "0xffff",
+        "actual": "0xff",
+        "stack_delta": 2
+      }
+    },
+    {
+      "opcode": 66,
+      "handler": "0x1400c8e90",
+      "operation": "sar",
+      "width": 2,
+      "passed_32_cases": false,
+      "failure": {
+        "x": "0xffff",
+        "y": "0x0",
+        "expected": "0xffff",
+        "actual": "0xff",
+        "stack_delta": 2
+      }
+    },
+    {
+      "opcode": 233,
+      "handler": "0x1400cda58",
+      "operation": "shr",
+      "width": 2,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 42,
+      "handler": "0x1400c8e42",
+      "operation": "shl",
+      "width": 8,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 42,
+      "handler": "0x1400c8e42",
+      "operation": "rol",
+      "width": 8,
+      "passed_32_cases": false,
+      "failure": {
+        "x": "0xffffffffffffffff",
+        "y": "0x1",
+        "expected": "0xffffffffffffffff",
+        "actual": "0xfffffffffffffffe",
+        "stack_delta": 2
+      }
+    },
+    {
+      "opcode": 149,
+      "handler": "0x1400cb093",
+      "operation": "shr",
+      "width": 8,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 52,
+      "handler": "0x1400c8ed8",
+      "operation": "shr",
+      "width": 2,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 131,
+      "handler": "0x1400cab70",
+      "operation": "shl",
+      "width": 8,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 131,
+      "handler": "0x1400cab70",
+      "operation": "rol",
+      "width": 8,
+      "passed_32_cases": false,
+      "failure": {
+        "x": "0xffffffffffffffff",
+        "y": "0x1",
+        "expected": "0xffffffffffffffff",
+        "actual": "0xfffffffffffffffe",
+        "stack_delta": 2
+      }
+    },
+    {
+      "opcode": 121,
+      "handler": "0x1400ca70b",
+      "operation": "shr",
+      "width": 4,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 121,
+      "handler": "0x1400ca70b",
+      "operation": "sar",
+      "width": 4,
+      "passed_32_cases": false,
+      "failure": {
+        "x": "0xffffffff",
+        "y": "0x1",
+        "expected": "0xffffffff",
+        "actual": "0x7fffffff",
+        "stack_delta": 2
+      }
+    },
+    {
+      "opcode": 34,
+      "handler": "0x1400c8f35",
+      "operation": "shr",
+      "width": 4,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 34,
+      "handler": "0x1400c8f35",
+      "operation": "sar",
+      "width": 4,
+      "passed_32_cases": false,
+      "failure": {
+        "x": "0xffffffff",
+        "y": "0x1",
+        "expected": "0xffffffff",
+        "actual": "0x7fffffff",
+        "stack_delta": 2
+      }
+    },
+    {
+      "opcode": 137,
+      "handler": "0x1400cad3b",
+      "operation": "shl",
+      "width": 8,
+      "passed_32_cases": true,
+      "failure": null
+    },
+    {
+      "opcode": 137,
+      "handler": "0x1400cad3b",
+      "operation": "rol",
+      "width": 8,
+      "passed_32_cases": false,
+      "failure": {
+        "x": "0xffffffffffffffff",
+        "y": "0x1",
+        "expected": "0xffffffffffffffff",
+        "actual": "0xfffffffffffffffe",
+        "stack_delta": 2
+      }
+    },
+    {
+      "opcode": 197,
+      "handler": "0x1400cc9c1",
+      "operation": "shr",
+      "width": 2,
+      "passed_32_cases": true,
+      "failure": null
+    }
+  ]
+}
